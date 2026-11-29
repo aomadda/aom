@@ -74,10 +74,81 @@ export const specialCasualLeave = {
         explanation: "30, 9",
       },
       {
-        question:``,
-        options: ["", "", "", ""],
-        correct: 3,
-        explanation: "",
-      },
+        question: `Which dontation method did the Railway Board bring within the scope of SCL alongside whole blood donation?`,
+        options: [
+            "Apheresis",
+            "Autopsy",
+            "Blood grouping",
+            "Plasma collection"
+        ],
+        correct: 0,
+        explanation: "Apheresis (Railway Board 28.11.2024, Paragraph 3)",
+    },
+    {
+      question: `An employee donates on a rostered weekly rest day. Which statement follows from paragraph 3?`,
+      options: [
+          "SCL shifts to the next duty day",
+          "SCL shifts to the previous duty day",
+          "The employee may choose any later duty day",
+          "The working-day condition is unmet"
+      ],
+      correct: 3,
+      explanation: "The working-day condition is unmet (Railway Board 28.11.2024, Paragraph 3)",
+  },
+  {
+    question: `An employee donates on a working Tuesday. If SCL is granted under paragraph 3, which day does it cover?`,
+    options: [
+        "Tuesday only",
+        "Wednesday only",
+        "Both Tuesday and Wednesday",
+        "Any working day that week",
+    ],
+    correct: 0,
+    explanation: "Tuesday only (Railway Board 28.11.2024, Paragraph 3)",
+},
+{
+  question: `What is the maximum number of occastions in a year for which paragraph 3 allows SCL to be granted?`,
+  options: [
+      "4",
+      "6",
+      "8",
+      "10",
+  ],
+  correct: 0,
+  explanation: "4 (Railway Board 28.11.2024, Paragraph 3)",
+},
+{
+  question: `An employee has already received SCL twice for whole blood and twice for apheresis in the same year. What does paragraph 3 allow for a further donation that year?`,
+  options: [
+      "Two more grants for whole blood",
+      "Two more grants for apheresis",
+      "One grant under either category",
+      "The annual limit is reached"
+  ],
+  correct: 3,
+  explanation: "The annual limit is reached (Railway Board 28.11.2024, Paragraph 3)",
+},
+{
+  question: `Which phrase accurately describes the grant of SCL under paragraph 3?`,
+  options: [
+      "May be granted",
+      "Must be granted in every case",
+      "Is granted automatically",
+      "Is credited in advance"
+  ],
+  correct: 0,
+  explanation: "May be granted (Railway Board 28.11.2024, Paragraph 3)",
+},
+{
+  question: ``,
+  options: [
+      "",
+      "",
+      "",
+      ""
+  ],
+  correct: 0,
+  explanation: "",
+},
 ],
 }

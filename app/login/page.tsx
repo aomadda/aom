@@ -97,15 +97,14 @@ function LoginForm() {
   return (
     <div className="min-h-screen bg-linear-to-br from-blue-50 via-indigo-50 to-purple-50 px-4 py-10 sm:py-14">
       <div className="mx-auto max-w-lg">
-        {/* Logo — small devices only, top center rounded circle */}
-        <div className="mb-6 flex justify-center lg:hidden">
+        <div className="mb-6 flex justify-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/logo.jpeg"
-            alt="AOM Adda logo"
-            width={1254}
-            height={1254}
-            className="size-20 rounded-full border-4 border-purple-200 object-cover shadow-xl sm:size-24"
+            src="/aom-header.jpeg?v=3"
+            alt="AOM Adda"
+            width={1600}
+            height={533}
+            className="h-auto w-full rounded-2xl object-contain shadow-lg"
           />
         </div>
 

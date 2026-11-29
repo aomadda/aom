@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/logo.jpeg",
+        url: "/logo.jpeg?v=3",
         width: 1254,
         height: 1254,
         alt: "AOM Adda logo",
@@ -42,12 +42,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AOM Adda",
     description,
-    images: ["/logo.jpeg"],
+    images: ["/logo.jpeg?v=3"],
   },
   icons: {
-    icon: [{ url: "/favicon.png?v=2", type: "image/png" }],
-    shortcut: [{ url: "/favicon.png?v=2", type: "image/png" }],
-    apple: [{ url: "/favicon.png?v=2", type: "image/png" }],
+    icon: [{ url: "/favicon.jpeg?v=3", type: "image/jpeg", sizes: "1254x1254" }],
+    shortcut: [{ url: "/favicon.jpeg?v=3", type: "image/jpeg" }],
+    apple: [{ url: "/favicon.jpeg?v=3", type: "image/jpeg" }],
   },
 };
 

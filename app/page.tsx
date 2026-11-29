@@ -220,7 +220,7 @@ const Home = async () => {
             <div className="order-1 flex w-full justify-center lg:order-2 lg:w-auto lg:shrink-0 lg:justify-end">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/logo.jpeg"
+                src="/logo.jpeg?v=3"
                 alt="AOM Adda logo"
                 width={1254}
                 height={1254}

@@ -2237,6 +2237,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "circulars Circulars Railway Board Circulars",
   },
   {
+    href: "/topics/establishment-rules/irec/classification-of-services",
+    title: "Classification of Services",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules irec classification of services Classification of Services Rule 106 Rule 107 Rule 108 Group A Group B Group C Group D Gazetted Non-Gazetted Workshop Staff",
+  },
+  {
     href: "/topics/operating-material/classification-of-stations",
     title: "Classification of Stations",
     category: "Study Topics",

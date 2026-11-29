@@ -100,11 +100,11 @@ export default function RegisterPage() {
           <div className="mb-4 flex justify-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/logo.jpeg"
-              alt="AOM Adda logo"
-              width={1254}
-              height={1254}
-              className="size-20 rounded-full border-4 border-purple-200 object-cover shadow-xl sm:size-24"
+              src="/aom-header.jpeg?v=3"
+              alt="AOM Adda"
+              width={1600}
+              height={533}
+              className="h-auto w-full max-w-xl rounded-2xl object-contain shadow-lg"
             />
           </div>
           <h1 className="text-3xl font-bold text-gray-800 sm:text-4xl">Create Account</h1>

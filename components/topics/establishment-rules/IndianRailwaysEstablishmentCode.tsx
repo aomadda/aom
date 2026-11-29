@@ -1,6 +1,7 @@
 "use client"
 
 import React, { useState } from 'react'
+import Link from 'next/link'
 import { ChevronDown, ChevronUp } from 'lucide-react'
 
 const rules = [
@@ -9,9 +10,9 @@ const rules = [
   { num: 103, title: "Definitions" },
   { num: 104, title: "Pensionable Service" },
   { num: 105, title: "Non-pensionable Service" },
-  { num: 106, title: "" },
-  { num: 107, title: "" },
-  { num: 108, title: "Classification of Services" },
+  { num: 106, title: "Classification of Services", href: "/topics/establishment-rules/irec/classification-of-services" },
+  { num: 107, title: "Classification of Services", href: "/topics/establishment-rules/irec/classification-of-services" },
+  { num: 108, title: "Classification of Services/Posts", href: "/topics/establishment-rules/irec/classification-of-services" },
   { num: 109, title: "Scales of pay of Groups 'A' & 'B' Railway Servants" },
   { num: 110, title: "Sanctioned strength of Cadres" },
   { num: 111, title: "" },
@@ -633,19 +634,29 @@ const IndianRailwaysEstablishmentCode = () => {
 
                   {isExpanded && (
                     <div className="border-t border-teal-500/20 bg-slate-950/70 px-5 sm:px-6 py-5 space-y-2">
-                      {chapter.rules.map((rule) => (
-                        <div
-                          key={`${chapter.id}-${String(rule.num)}`}
-                          className="group flex items-center gap-4 sm:gap-6 py-4 px-5 sm:px-6 rounded-xl border border-slate-700/50 bg-slate-900/50 backdrop-blur-sm transition-all duration-300 hover:border-teal-500/30 hover:bg-slate-800/60"
-                        >
-                          <span className="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-lg bg-linear-to-br from-teal-600/30 to-emerald-700/30 border border-teal-500/30 flex items-center justify-center font-bold text-teal-200 text-sm sm:text-base">
-                            {rule.num}
-                          </span>
-                          <span className={`flex-1 ${rule.title ? "text-slate-200" : "text-slate-500 italic"}`}>
-                            {rule.title || "—"}
-                          </span>
-                        </div>
-                      ))}
+                      {chapter.rules.map((rule) => {
+                        const className = "group flex items-center gap-4 sm:gap-6 py-4 px-5 sm:px-6 rounded-xl border border-slate-700/50 bg-slate-900/50 backdrop-blur-sm transition-all duration-300 hover:border-teal-500/30 hover:bg-slate-800/60"
+                        const body = (
+                          <>
+                            <span className="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-lg bg-linear-to-br from-teal-600/30 to-emerald-700/30 border border-teal-500/30 flex items-center justify-center font-bold text-teal-200 text-sm sm:text-base">
+                              {rule.num}
+                            </span>
+                            <span className={`flex-1 ${rule.title ? "text-slate-200" : "text-slate-500 italic"}`}>
+                              {rule.title || "—"}
+                            </span>
+                          </>
+                        )
+                        const href = "href" in rule ? rule.href : undefined
+                        return href ? (
+                          <Link key={`${chapter.id}-${String(rule.num)}`} href={href} className={className}>
+                            {body}
+                          </Link>
+                        ) : (
+                          <div key={`${chapter.id}-${String(rule.num)}`} className={className}>
+                            {body}
+                          </div>
+                        )
+                      })}
                     </div>
                   )}
                 </div>
