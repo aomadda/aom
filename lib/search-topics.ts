@@ -2201,6 +2201,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness sports chess Chess",
   },
   {
+    href: "/topics/indian-railways-operating-manual/chief-controller",
+    title: "Chief Controller",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Chief Controller In-charge Movement Stock Punctuality Dy. Chief Controller Hedquarters",
+  },
+  {
     href: "/quizzes/establishment-rules/railway-servants-leave-rules-1949/child-adoption-leave",
     title: "Child Adoption Leave",
     category: "Quizzes",
@@ -2387,6 +2395,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Operating Material",
     keywords: "topics operating material control and responsibility for shunting Control and Responsibility for Shunting Control and Responsibility for Shunting shunting control responsibility station master guard",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/control-organization",
+    title: "Control Organization",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Control Organization Train Control Traffic Control Power Control Carriage and Wagon Commercial Traction Engineering Signal Security FOIS Master Charts",
   },
   {
     href: "/topics/information-technology-apps/coa",
@@ -2772,6 +2788,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material engine unable to haul the load Engine Unable to Haul the Load relief engine push back divided train working T/609 G.R. S.R. 6.09",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/engine-utilisation",
+    title: "Engine Utilisation:",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Engine Utilisation Engine Utilizations Master Charts Loco pilot Light Engines loosing time",
   },
   {
     href: "/topics/establishment-rules/engineering-time-allowance",
@@ -6892,6 +6916,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes professional subject operating statistics Operating Statistics",
   },
   {
+    href: "/topics/indian-railways-operating-manual/ordering-of-goods-train",
+    title: "Ordering of Goods Train",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Ordering of Goods Train Train Notice Train ID Load Locomotive Crew Guard Path FOIS Power Controller",
+  },
+  {
     href: "/general-awareness/awards/other-awards",
     title: "Other Awards",
     category: "General Awareness",
@@ -6941,6 +6973,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Professional Subject",
     keywords:
       "topics professional subject over dimensional consignment Over Dimensional Consignment ODC",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/over-dimensional-consignment",
+    title: "Over Dimensional Consignment",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Over Dimensional Consignment ODC Class A Class B Class C Net Clearance sanctioning movement",
   },
   {
     href: "/topics/operating-material/panel-become-blank",
@@ -7152,6 +7192,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Quizzes",
     parent: "Quizzes › Financial Rules",
     keywords: "quizzes financial rules plan heads Plan Heads capital works",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/planning-of-locomotives",
+    title: "Planning of Locomotives",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Planning of Locomotives Power Plan Loco Outage Loco Utilisation Engine Crew Guard Availability of Path Lobby System Master Charts",
   },
   {
     href: "/topics/operating-material/podanur-panel",
@@ -7400,6 +7448,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material protection of train Protection of Train GR 6.03 detonator single line double line TSL automatic block",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/public-and-staff-notices-for-exhibition",
+    title: "Public and Staff notices for exhibition",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual public and staff notices for exhibition Public and Staff notices for exhibition waiting hall goods booking wagons rest house first aid blood groups",
   },
   {
     href: "/topics/establishment-rules/public-complaints",
@@ -11058,6 +11114,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "acts indian railways act 1989 section 99 Responsibility of a railway administration after termination of transit Chapter XI - RESPONSIBILITIES OF RAILWAY ADMINISTRATIONS AS CARRIERS",
   },
   {
+    href: "/topics/indian-railways-operating-manual/section-controller",
+    title: "Section Controller:",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Section Controller Control graph Dy. Controller Engineering-blocks ART M/Van marshalling yards",
+  },
+  {
     href: "/general-awareness/important-days/september",
     title: "September",
     category: "General Awareness",
@@ -11165,6 +11229,14 @@ export const searchTopics: SearchTopic[] = [
     category: "General Awareness",
     parent: "General Awareness › States Information",
     keywords: "general awareness states information sikkim Sikkim",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/station-master-responsibility-for-assurance",
+    title: "SM's responsibility for assurance",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual SM's responsibility for assurance Station Master independent charge Certificate of Competency pickup period DRM(Safety) Refresher Training Sr.DOM",
   },
   {
     href: "/general-awareness/sports/snooker",
@@ -11760,11 +11832,27 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material visibility test object Visibility Test Object (VTO) VTP Fog signal post G.R S.R. 3.61",
   },
   {
+    href: "/topics/indian-railways-operating-manual/wagon-holding",
+    title: "Wagon Holding",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Wagon Holding Interchange Balance Load of trains Empty Running Block Rakes Wagon Turn Round WTR Engine Utilisation Average Speed of Goods Trains",
+  },
+  {
     href: "/quizzes/professional-subject/wagon-turn-round",
     title: "Wagon Turn Round",
     category: "Quizzes",
     parent: "Quizzes › Professional Subject",
     keywords: "quizzes professional subject wagon turn round Wagon Turn Round",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/wagon-turn-round",
+    title: "Wagon Turn Round:",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Wagon Turn Round WTR S L+R Transhipment Point midnight wagon balance",
   },
   {
     href: "/quizzes/professional-subject/wagons-data",
@@ -11867,6 +11955,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material working of siding Working of Siding APPENDIX XXVII Pilot Movement Register One Pilot Multiple Pilot push back",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/working-of-trains",
+    title: "WORKING OF TRAINS",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual WORKING OF TRAINS General Examination of Trains Classification of Trains Train Ordering Train Preparation certificate of competency feel test CTNL SR.DOM",
   },
   {
     href: "/manuals/working-time-table",

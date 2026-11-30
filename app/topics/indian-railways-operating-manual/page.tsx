@@ -1,6 +1,6 @@
 import React from 'react'
 import Link from 'next/link'
-import { BookOpen, ChevronRight, ClipboardList, Hammer } from 'lucide-react'
+import { BookOpen, ChevronRight, ClipboardList, Container, Fuel, Gauge, Hammer, Headset, ListOrdered, Megaphone, Radio, RotateCw, Ruler, ShieldCheck, TrainFront, UserRoundCog } from 'lucide-react'
 
 const manualTopics = [
   {
@@ -22,6 +22,149 @@ const manualTopics = [
     description: 'Most of these registers can be computerised, clubbed & some can be eliminated',
     icon: ClipboardList,
     accent: 'from-sky-500/20 via-indigo-500/10 to-transparent',
+    iconClassName: 'text-sky-200',
+    borderClassName: 'border-sky-500/25 hover:border-sky-400/45',
+    ringClassName: 'ring-sky-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/public-and-staff-notices-for-exhibition',
+    title: 'Public and Staff notices for exhibition',
+    subtitle: 'Notices and Publications',
+    description:
+      'The following Notices and Publications, besides those, which may be ordered from time to time, shall be exhibited at each station in conspicuous places.',
+    icon: Megaphone,
+    accent: 'from-violet-500/20 via-indigo-500/10 to-transparent',
+    iconClassName: 'text-violet-200',
+    borderClassName: 'border-violet-500/25 hover:border-violet-400/45',
+    ringClassName: 'ring-violet-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/station-master-responsibility-for-assurance',
+    title: "SM's responsibility for assurance",
+    subtitle: 'Independent charge',
+    description:
+      "Station Master's responsibility before allowing employees to take independent charge-",
+    icon: ShieldCheck,
+    accent: 'from-emerald-500/20 via-teal-500/10 to-transparent',
+    iconClassName: 'text-emerald-200',
+    borderClassName: 'border-emerald-500/25 hover:border-emerald-400/45',
+    ringClassName: 'ring-emerald-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/working-of-trains',
+    title: 'WORKING OF TRAINS',
+    subtitle: 'General',
+    description:
+      'No person shall drive a train unless he is in possession of a valid certificate of competency issued by an authorized officer.',
+    icon: TrainFront,
+    accent: 'from-rose-500/20 via-orange-500/10 to-transparent',
+    iconClassName: 'text-rose-200',
+    borderClassName: 'border-rose-500/25 hover:border-rose-400/45',
+    ringClassName: 'ring-rose-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/ordering-of-goods-train',
+    title: 'Ordering of Goods Train',
+    subtitle: 'Train Notice',
+    description:
+      'The message from Divisional Control that a train is scheduled to leave from a Station or Yard at a certain time. is known as the Train Notice.',
+    icon: ListOrdered,
+    accent: 'from-amber-500/20 via-yellow-500/10 to-transparent',
+    iconClassName: 'text-amber-200',
+    borderClassName: 'border-amber-500/25 hover:border-amber-400/45',
+    ringClassName: 'ring-amber-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/planning-of-locomotives',
+    title: 'Planning of Locomotives',
+    subtitle: 'Power Plan',
+    description:
+      'The power plan indicates the daily average number of locos required and planned for freight services section wise for each division',
+    icon: Gauge,
+    accent: 'from-cyan-500/20 via-teal-500/10 to-transparent',
+    iconClassName: 'text-cyan-200',
+    borderClassName: 'border-cyan-500/25 hover:border-cyan-400/45',
+    ringClassName: 'ring-cyan-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/wagon-holding',
+    title: 'Wagon Holding',
+    subtitle: 'Interchange Balance',
+    description:
+      'Proper estimation and projection of requirement, proper planning and working at various stages of freight operations is necessary for keeping wagon holding low.',
+    icon: Container,
+    accent: 'from-fuchsia-500/20 via-violet-500/10 to-transparent',
+    iconClassName: 'text-fuchsia-200',
+    borderClassName: 'border-fuchsia-500/25 hover:border-fuchsia-400/45',
+    ringClassName: 'ring-fuchsia-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/wagon-turn-round',
+    title: 'Wagon Turn Round:',
+    subtitle: 'S / (L+R)',
+    description:
+      'The interval between two successive loadings calculated from the time a wagon is placed for loading till the time it again becomes available for reloading is the actual turn round.',
+    icon: RotateCw,
+    accent: 'from-indigo-500/20 via-sky-500/10 to-transparent',
+    iconClassName: 'text-indigo-200',
+    borderClassName: 'border-indigo-500/25 hover:border-indigo-400/45',
+    ringClassName: 'ring-indigo-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/engine-utilisation',
+    title: 'Engine Utilisation:',
+    subtitle: 'Engine Utilizations',
+    description:
+      'Engines being costly resources their utilization have to be carefully monitored.',
+    icon: Fuel,
+    accent: 'from-orange-500/20 via-amber-500/10 to-transparent',
+    iconClassName: 'text-orange-200',
+    borderClassName: 'border-orange-500/25 hover:border-orange-400/45',
+    ringClassName: 'ring-orange-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/over-dimensional-consignment',
+    title: 'Over Dimensional Consignment',
+    subtitle: 'ODC',
+    description:
+      'Consignments, which when loaded upon a wagon, would infringe the maximum standard moving dimension, at any point, on the entire route, from the booking station to the destination, including via break of gauge is called an Over Dimensional Consignment (ODC).',
+    icon: Ruler,
+    accent: 'from-teal-500/20 via-cyan-500/10 to-transparent',
+    iconClassName: 'text-teal-200',
+    borderClassName: 'border-teal-500/25 hover:border-teal-400/45',
+    ringClassName: 'ring-teal-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/control-organization',
+    title: 'Control Organization',
+    subtitle: 'Train Control',
+    description:
+      'The Control Organization of Indian Railways is the nerve centre of train operations.',
+    icon: Radio,
+    accent: 'from-sky-500/20 via-indigo-500/10 to-transparent',
+    iconClassName: 'text-sky-200',
+    borderClassName: 'border-sky-500/25 hover:border-sky-400/45',
+    ringClassName: 'ring-sky-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/chief-controller',
+    title: 'Chief Controller',
+    subtitle: 'In-charge',
+    description:
+      'The Chief controller is in- overall charge of control office and is responsible for the total transportation of the Division on day to day basis.',
+    icon: UserRoundCog,
+    accent: 'from-teal-500/20 via-emerald-500/10 to-transparent',
+    iconClassName: 'text-teal-200',
+    borderClassName: 'border-teal-500/25 hover:border-teal-400/45',
+    ringClassName: 'ring-teal-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/section-controller',
+    title: 'Section Controller:',
+    subtitle: 'responsible for',
+    description: 'The Section Controller shall be responsible for:',
+    icon: Headset,
+    accent: 'from-sky-500/20 via-cyan-500/10 to-transparent',
     iconClassName: 'text-sky-200',
     borderClassName: 'border-sky-500/25 hover:border-sky-400/45',
     ringClassName: 'ring-sky-500/10',
