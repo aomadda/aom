@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState, type MouseEvent } from 'react'
+import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 
 import { getCurrentQuizUserId } from '@/lib/quiz-browser-storage'
@@ -97,10 +98,14 @@ export default function QuizAttemptFooter({
   href,
   colorClass,
   idleLabel = 'Open test',
+  resultQuery = 'view=answer-key',
+  linkIdle = true,
 }: {
   href: string
   colorClass: string
   idleLabel?: string
+  resultQuery?: string
+  linkIdle?: boolean
 }) {
   const router = useRouter()
   const attemptedIds = useAttemptedQuizIds()
@@ -109,13 +114,26 @@ export default function QuizAttemptFooter({
   const attempted = Boolean(storageId && attemptedIds.has(storageId))
 
   if (!attempted) {
-    return <OpenLabel colorClass={colorClass} label={idleLabel} />
+    if (!linkIdle) return <OpenLabel colorClass={colorClass} label={idleLabel} />
+    return (
+      <div className="mt-auto border-t border-gray-200 pt-4">
+        <Link
+          href={href}
+          className={`inline-flex items-center bg-linear-to-r ${colorClass} bg-clip-text text-sm font-semibold text-transparent`}
+        >
+          {idleLabel}
+          <svg className="ml-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+          </svg>
+        </Link>
+      </div>
+    )
   }
 
   const open = (event: MouseEvent<HTMLButtonElement>, mode: 'result' | 'reattempt') => {
     event.preventDefault()
     event.stopPropagation()
-    const query = mode === 'result' ? 'view=result' : 'reattempt=1'
+    const query = mode === 'result' ? resultQuery : 'reattempt=1'
     router.push(`${href}?${query}`)
   }
 

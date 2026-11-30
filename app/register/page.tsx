@@ -97,15 +97,21 @@ export default function RegisterPage() {
     <div className="min-h-screen bg-linear-to-br from-blue-50 via-indigo-50 to-purple-50 px-4 py-10 sm:py-14">
       <div className="mx-auto max-w-3xl">
         <div className="mb-8 text-center">
-          <div className="mb-4 flex justify-center">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/aom-header.jpeg?v=3"
-              alt="AOM Adda"
-              width={1600}
-              height={533}
-              className="h-auto w-full max-w-xl rounded-2xl object-contain shadow-lg"
-            />
+          <div className="mb-5 flex justify-center">
+            <div className="relative">
+              <div className="absolute -inset-3 rounded-full bg-amber-300/50 blur-md" />
+              <div className="absolute -inset-1.5 rounded-full bg-linear-to-br from-yellow-300 via-amber-400 to-orange-400 shadow-lg shadow-amber-400/40" />
+              <div className="relative rounded-full bg-white p-1.5">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/favicon.jpeg"
+                  alt="AOM Adda"
+                  width={512}
+                  height={512}
+                  className="h-32 w-32 rounded-full object-cover sm:h-36 sm:w-36"
+                />
+              </div>
+            </div>
           </div>
           <h1 className="text-3xl font-bold text-gray-800 sm:text-4xl">Create Account</h1>
           <p className="mt-2 text-sm text-gray-600 sm:text-base">

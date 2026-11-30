@@ -3,7 +3,6 @@
 import QuizAttemptFooter from '@/components/quizzes/QuizAttemptFooter'
 
 import React from 'react'
-import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
 const tests = [
@@ -435,9 +434,9 @@ const FinanceEstablishmentRulesPage = () => {
           {tests.map((test) => {
             const isActive = pathname === test.href
             return (
-              <Link key={test.href} href={test.href} className="group">
+              <div key={test.href}>
                 <div
-                  className={`flex h-full flex-col overflow-hidden rounded-xl border border-white/20 bg-white/90 shadow-lg backdrop-blur-sm transition-all duration-300 hover:scale-105 hover:shadow-2xl sm:rounded-2xl ${
+                  className={`flex h-full flex-col overflow-hidden rounded-xl border border-white/20 bg-white/90 shadow-lg backdrop-blur-sm transition-all duration-300 hover:shadow-2xl sm:rounded-2xl ${
                     isActive ? 'ring-2 ring-emerald-500 ring-offset-2' : ''
                   }`}
                 >
@@ -450,21 +449,6 @@ const FinanceEstablishmentRulesPage = () => {
                           {test.title}
                         </h3>
                       </div>
-                      <div className="ml-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                        <svg
-                          className="h-6 w-6 text-white/80"
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth={2}
-                            d="M9 5l7 7-7 7"
-                          />
-                        </svg>
-                      </div>
                     </div>
                   </div>
 
@@ -476,7 +460,7 @@ const FinanceEstablishmentRulesPage = () => {
                     <QuizAttemptFooter href={test.href} colorClass={test.color} />
                   </div>
                 </div>
-              </Link>
+              </div>
             )
           })}
         </div>

@@ -191,12 +191,11 @@ const Quizzes = () => {
           {quizzes.map((quiz) => {
             const isActive = pathname === quiz.href || pathname.startsWith(quiz.href + '/')
             return (
-              <Link
+              <div
                 key={quiz.href}
-                href={quiz.href}
                 className="group"
               >
-                <div className={`bg-white/95 backdrop-blur-sm rounded-xl sm:rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 border border-white/30 overflow-hidden h-full flex flex-col ${
+                <div className={`bg-white/95 backdrop-blur-sm rounded-xl sm:rounded-2xl shadow-lg border border-white/30 overflow-hidden h-full flex flex-col ${
                   isActive ? 'ring-2 ring-purple-500 ring-offset-2 shadow-purple-500/20' : ''
                 }`}>
                   {/* Header with Gradient */}
@@ -212,21 +211,6 @@ const Quizzes = () => {
                           {quiz.title}
                         </h3>
                       </div>
-                      <div className="ml-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform group-hover:translate-x-1">
-                        <svg
-                          className="w-6 h-6 text-white/90"
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth={2.5}
-                            d="M9 5l7 7-7 7"
-                          />
-                        </svg>
-                      </div>
                     </div>
                   </div>
 
@@ -238,10 +222,13 @@ const Quizzes = () => {
                     
                     {/* Footer */}
                     <div className="mt-auto pt-4 border-t border-gray-200">
-                      <div className={`inline-flex items-center text-sm font-bold bg-linear-to-r ${quiz.color} bg-clip-text text-transparent group-hover:scale-105 transition-all duration-300`}>
+                      <Link
+                        href={quiz.href}
+                        className={`inline-flex items-center text-sm font-bold bg-linear-to-r ${quiz.color} bg-clip-text text-transparent`}
+                      >
                         Start Quiz
                         <svg
-                          className="ml-2 w-4 h-4 transform group-hover:translate-x-2 transition-transform duration-300"
+                          className="ml-2 w-4 h-4"
                           fill="none"
                           stroke="currentColor"
                           viewBox="0 0 24 24"
@@ -253,11 +240,11 @@ const Quizzes = () => {
                             d="M9 5l7 7-7 7"
                           />
                         </svg>
-                      </div>
+                      </Link>
                     </div>
                   </div>
                 </div>
-              </Link>
+              </div>
             )
           })}
         </div>

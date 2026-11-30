@@ -1,7 +1,6 @@
 'use client'
 
 import React from 'react'
-import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import QuizAttemptFooter from '@/components/quizzes/QuizAttemptFooter'
 
@@ -144,51 +143,38 @@ const AOMPreviousYearsPapersPage = () => {
           {papers.map((paper) => {
             const isActive = pathname === paper.href
             return (
-              <Link key={paper.href} href={paper.href} className="group">
-                <div
-                  className={`flex h-full flex-col overflow-hidden rounded-xl border border-white/20 bg-white/90 shadow-lg backdrop-blur-sm transition-all duration-300 hover:scale-105 hover:shadow-2xl sm:rounded-2xl ${
-                    isActive ? 'ring-2 ring-rose-500 ring-offset-2' : ''
-                  }`}
-                >
-                  <div className={`relative overflow-hidden bg-linear-to-r ${paper.color} p-4 sm:p-6`}>
-                    <div className="absolute inset-0 bg-black/5" />
-                    <div className="relative z-10 flex items-start justify-between">
-                      <div className="flex-1">
-                        <div className="mb-2 text-3xl sm:text-4xl">{paper.icon}</div>
-                        <h3 className="mb-1 line-clamp-2 text-lg font-bold text-white sm:text-xl">
-                          {paper.title}
-                        </h3>
-                        <span className="inline-block rounded-md bg-white/20 px-2 py-1 text-xs font-semibold text-white/90 backdrop-blur-sm">
-                          {paper.year}
-                        </span>
-                      </div>
-                      <div className="ml-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                        <svg
-                          className="h-6 w-6 text-white/80"
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                        >
-                          <path
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                            strokeWidth={2}
-                            d="M9 5l7 7-7 7"
-                          />
-                        </svg>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="flex flex-1 flex-col p-4 sm:p-6">
-                    <p className="mb-4 flex-1 line-clamp-3 text-sm text-gray-600 sm:text-base">
-                      {paper.description}
-                    </p>
-
-                    <QuizAttemptFooter href={paper.href} colorClass={paper.color} />
+              <div
+                key={paper.href}
+                className={`flex h-full flex-col overflow-hidden rounded-xl border border-white/20 bg-white/90 shadow-lg backdrop-blur-sm sm:rounded-2xl ${
+                  isActive ? 'ring-2 ring-rose-500 ring-offset-2' : ''
+                }`}
+              >
+                <div className={`relative overflow-hidden bg-linear-to-r ${paper.color} p-4 sm:p-6`}>
+                  <div className="absolute inset-0 bg-black/5" />
+                  <div className="relative z-10">
+                    <div className="mb-2 text-3xl sm:text-4xl">{paper.icon}</div>
+                    <h3 className="mb-1 line-clamp-2 text-lg font-bold text-white sm:text-xl">
+                      {paper.title}
+                    </h3>
+                    <span className="inline-block rounded-md bg-white/20 px-2 py-1 text-xs font-semibold text-white/90 backdrop-blur-sm">
+                      {paper.year}
+                    </span>
                   </div>
                 </div>
-              </Link>
+
+                <div className="flex flex-1 flex-col p-4 sm:p-6">
+                  <p className="mb-4 flex-1 line-clamp-3 text-sm text-gray-600 sm:text-base">
+                    {paper.description}
+                  </p>
+
+                  <QuizAttemptFooter
+                    href={paper.href}
+                    colorClass={paper.color}
+                    resultQuery="view=answer-key"
+                    linkIdle
+                  />
+                </div>
+              </div>
             )
           })}
         </div>
