@@ -1,10 +1,10 @@
 import React from 'react'
 import Link from 'next/link'
-import { BookOpen, ChevronRight, Hammer } from 'lucide-react'
+import { BookOpen, ChevronRight, ClipboardList, Hammer } from 'lucide-react'
 
-const operatingManualTopics = [
+const manualTopics = [
   {
-    href: '/topics/operating-manual/track-machines',
+    href: '/topics/indian-railways-operating-manual/track-machines',
     title: 'Track Machines',
     subtitle: 'Block period & output',
     description:
@@ -15,9 +15,20 @@ const operatingManualTopics = [
     borderClassName: 'border-amber-500/25 hover:border-amber-400/45',
     ringClassName: 'ring-amber-500/10',
   },
+  {
+    href: '/topics/indian-railways-operating-manual/registers-and-records-preservation-period',
+    title: 'Normal period for which Station Operating Registers and Records are required to be preserved',
+    subtitle: 'Station Operating Registers and Records',
+    description: 'Most of these registers can be computerised, clubbed & some can be eliminated',
+    icon: ClipboardList,
+    accent: 'from-sky-500/20 via-indigo-500/10 to-transparent',
+    iconClassName: 'text-sky-200',
+    borderClassName: 'border-sky-500/25 hover:border-sky-400/45',
+    ringClassName: 'ring-sky-500/10',
+  },
 ]
 
-const OperatingManualPage = () => {
+export default function IndianRailwaysOperatingManualPage() {
   return (
     <section className="relative min-h-screen overflow-x-hidden bg-linear-to-b from-slate-950 via-slate-900 to-indigo-950/60 px-4 py-12 sm:px-6 lg:px-8">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_45%_at_50%_-15%,rgba(99,102,241,0.16),transparent)]" />
@@ -38,15 +49,15 @@ const OperatingManualPage = () => {
           </div>
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-indigo-300/80">Topics</p>
           <h1 className="mt-3 bg-linear-to-r from-indigo-100 via-sky-100 to-violet-100 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-4xl">
-            Operating Manual
+            Indian Railways Operating Manual
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
-            Exam-oriented Operating Manual notes — station working, train operations, and track machine working.
+            Exam-oriented Indian Railways Operating Manual notes.
           </p>
         </div>
 
         <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-          {operatingManualTopics.map((topic) => {
+          {manualTopics.map((topic) => {
             const Icon = topic.icon
 
             return (
@@ -91,5 +102,3 @@ const OperatingManualPage = () => {
     </section>
   )
 }
-
-export default OperatingManualPage

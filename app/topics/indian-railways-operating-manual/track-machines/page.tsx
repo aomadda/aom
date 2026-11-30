@@ -283,11 +283,11 @@ const TrackMachinesPage = () => {
 
       <div className="relative mx-auto max-w-7xl">
         <Link
-          href="/topics/operating-manual"
+          href="/topics/indian-railways-operating-manual"
           className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-amber-100/80 transition hover:text-white"
         >
           <ChevronRight className="h-4 w-4 rotate-180" />
-          Back to Operating Manual
+          Back to Indian Railways Operating Manual
         </Link>
 
         <header className="rounded-3xl border border-amber-500/30 bg-slate-900/70 px-6 py-8 text-center shadow-xl shadow-black/20 ring-1 ring-amber-500/15 backdrop-blur-sm sm:px-12 sm:py-10">

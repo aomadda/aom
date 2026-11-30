@@ -5913,6 +5913,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "acts indian railways act 1989 Indian Railways Act 1989",
   },
   {
+    href: "/topics/indian-railways-operating-manual",
+    title: "Indian Railways Operating Manual",
+    category: "Study Topics",
+    parent: "Topics",
+    keywords: "topics indian railways operating manual Indian Railways Operating Manual track machines Track Machines",
+  },
+  {
     href: "/manuals/indian-railways-operating-manual",
     title: "Indian Railways Operating Manual",
     category: "Manuals",
@@ -6515,6 +6522,14 @@ export const searchTopics: SearchTopic[] = [
       "topics operating material non-interlocked working Non-Interlocked Working NI Working RRI panel cable meggering Sr.DOM",
   },
   {
+    href: "/topics/indian-railways-operating-manual/registers-and-records-preservation-period",
+    title: "Normal period for which Station Operating Registers and Records are required to be preserved",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual registers and records preservation period Normal period for which Station Operating Registers and Records are required to be preserved Muster Roll Caution order Wagon Exchange Permanent Record Local Orders to be issued by DRM",
+  },
+  {
     href: "/general-awareness/world-information/north-american-countries",
     title: "North American Countries",
     category: "General Awareness",
@@ -6678,13 +6693,6 @@ export const searchTopics: SearchTopic[] = [
     category: "Quizzes",
     parent: "Quizzes",
     keywords: "quizzes operating manual Operating Manual",
-  },
-  {
-    href: "/topics/operating-manual",
-    title: "Operating Manual",
-    category: "Study Topics",
-    parent: "Topics",
-    keywords: "topics operating manual Operating Manual station working train operations",
   },
   {
     href: "/quizzes/operating-manual/chapter-1",
@@ -11566,10 +11574,10 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics information technology apps tdms TDMS Track Distribution Management System (TDMS)",
   },
   {
-    href: "/topics/operating-manual/track-machines",
+    href: "/topics/indian-railways-operating-manual/track-machines",
     title: "Track Machines",
     category: "Study Topics",
-    parent: "Topics › Operating Manual",
+    parent: "Topics › Indian Railways Operating Manual",
     keywords:
       "topics operating manual track machines Track Machines 09-3X CSM UNO DUO WST BCM FRM UNI DGS TRT PQRS T-28 UIV BRM tamping ballast block period",
   },

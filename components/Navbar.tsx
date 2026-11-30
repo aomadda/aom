@@ -18,7 +18,7 @@ const topicsLinksRaw: TopicNavLink[] = [
   { href: '/topics/indian-railways', label: 'Indian Railways', icon: '🇮🇳' },
   { href: '/topics/information-technology-apps', label: 'Information technology apps', icon: '💻' },
   { href: '/topics/master-circulars', label: 'Master circulars', icon: '📜' },
-  { href: '/topics/operating-manual', label: 'Operating Manual', icon: '📘' },
+  { href: '/topics/indian-railways-operating-manual', label: 'Indian Railways Operating Manual', icon: '📘' },
   { href: '/topics/operating-material', label: 'Operating material', icon: '📂' },
   { href: '/topics/professional-subject', label: 'Professional Subject', icon: '🚂' },
   { href: '/topics/railway-planning-schemes', label: 'Railway planning schemes', icon: '🗺️' },

@@ -104,7 +104,7 @@ function LoginForm() {
             <div className="relative rounded-full bg-white p-1.5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/favicon.jpeg"
+                src="/login-register.jpeg"
                 alt="AOM Adda"
                 width={512}
                 height={512}

@@ -4,7 +4,6 @@ import React from 'react'
 import Link from 'next/link'
 import {
   ArrowLeftRight,
-  BookOpen,
   Briefcase,
   Building2,
   ChevronRight,
@@ -121,15 +120,15 @@ const topicSections: { heading: string; blurb: string; items: TopicCard[] }[] = 
         iconBg: 'bg-rose-500/20',
       },
       {
-        href: '/topics/operating-manual',
-        title: 'Operating Manual',
-        subtitle: 'Station & train working',
+        href: '/topics/indian-railways-operating-manual',
+        title: 'Indian Railways Operating Manual',
+        subtitle: 'Operating Manual topics',
         description:
-          'Operating Manual study topics — station working, train operations, and examination-oriented reference.',
-        icon: BookOpen,
-        gradient: 'from-indigo-600 to-blue-800',
-        ring: 'ring-indigo-500/30',
-        iconBg: 'bg-indigo-500/20',
+          'Indian Railways Operating Manual study topics and examination-oriented reference.',
+        icon: ScrollText,
+        gradient: 'from-blue-700 to-indigo-900',
+        ring: 'ring-blue-500/30',
+        iconBg: 'bg-blue-500/20',
       },
       {
         href: '/topics/professional-subject',
