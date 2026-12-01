@@ -1994,6 +1994,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness books authors Books Authors",
   },
   {
+    href: "/topics/indian-railways-operating-manual/books-and-records-kept-in-control-office",
+    title: "Books/Documents and basic records to be kept in Control Office",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Books Documents basic records Control Office Station Working Rules OHE master charts",
+  },
+  {
     href: "/quizzes/general-awareness/botany",
     title: "Botany",
     category: "Quizzes",
@@ -2259,6 +2267,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material classification of stations Classification of Stations Classification of Stations (G.R./S.R. 1.03) G.R. S.R. 1.03 class A B C D block non-block special class",
   },
   {
+    href: "/topics/indian-railways-operating-manual/classification-of-yards",
+    title: "Classification of Yards",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Classification of Yards Terminal Yard Marshalling Yard Flat Yard Hump Yard Gravity Yard Transit Yards",
+  },
+  {
     href: "/topics/operating-material/closing-of-block-section-after-pushing-back-of-the-train",
     title: "Closing of Block Section After Pushing Back of the Train",
     category: "Study Topics",
@@ -2381,6 +2397,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Railway Planning Schemes",
     keywords: "topics railway planning schemes container rail terminals Container Rail Terminals CRT",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/container-train-operation",
+    title: "Container Train Operation",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Container Train Operation Concessionaire haulage CRT Block Rake Stabling Charges FOIS",
   },
   {
     href: "/quizzes/financial-rules/contracts",
@@ -2702,6 +2726,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Professional Subject",
     keywords:
       "topics professional subject double stack dwarf container Double Stack Dwarf Container",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/duties-of-commercial-staff-in-case-of-accident",
+    title: "Duties of Commercial Staff in case of Accident",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Duties of Commercial Staff in case of Accident CCM CCO ex-gratia enquiry offices Rescue",
   },
   {
     href: "/quizzes/establishment-rules/railway-servants-pass-rules-1986/duty-pass",
@@ -3141,6 +3173,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Quizzes › Establishment Rules",
     keywords:
       "quizzes establishment rules general departmental competitive exam General Departmental Competitive Exam GDCE age limit reservation",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/order-of-precedence-of-trains",
+    title: "General Order of Precedence of Trains",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual General Order of Precedence of Trains ARME ART Shatabdi Rajdhani COM precedence",
   },
   {
     href: "/topics/aom-special/general-rules-all",
@@ -5972,6 +6012,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics information technology apps Information Technology Applications (IT Apps)",
   },
   {
+    href: "/topics/indian-railways-operating-manual/schedule-and-inspection-quotas",
+    title: "Inspection Quotas",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Inspection Quotas Schedule of Inspections Sr.DOM AOM TI footplate ARME ART",
+  },
+  {
     href: "/topics/operating-material/integrated-block",
     title: "Integrated Block",
     category: "Study Topics",
@@ -6028,6 +6076,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Operating Material",
     keywords: "topics operating material isolation Isolation G.R. 1.02(32)",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/isolation",
+    title: "Isolation",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Isolation Snag Dead End sand hump trap points Scotch Block Hayes Derail Derailing Switch",
   },
   {
     href: "/topics/operating-material/isolator",
@@ -7352,6 +7408,14 @@ export const searchTopics: SearchTopic[] = [
       "topics operating material power block Power Block S.R. 17.04 OHE TPC SCOR Permit to Work collars E/Tr.D",
   },
   {
+    href: "/topics/indian-railways-operating-manual/traction-loco-controller",
+    title: "Power Controller/Traction Loco Controller:",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Power Controller Traction Loco Controller engine utilization crew RDIs diesel fuel Sr.DME Sr.DEE",
+  },
+  {
     href: "/topics/operating-material/precautions-before-detaching-engine-within-station-limits",
     title: "Precautions Before Detaching Engine Within Station Limits",
     category: "Study Topics",
@@ -7972,6 +8036,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Operating Material",
     keywords: "topics operating material reception signals Reception Signals Outer Home Routing",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/registers-maintained-in-control-office",
+    title: "Registers generally maintained in Control",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Registers generally maintained in Control Section controller Chief Controller Power Controller diary RD Caution Order",
   },
   {
     href: "/quizzes/professional-subject/registers-records-preserved",
@@ -11662,6 +11734,14 @@ export const searchTopics: SearchTopic[] = [
       "topics operating material track tamping machine Track Tamping Machine (TTM) S.R. 4.65 T/465 T/A465 JSC",
   },
   {
+    href: "/topics/indian-railways-operating-manual/traction-power-controller",
+    title: "Traction Power Controller:",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Traction Power Controller power block OHE Remote Control tower wagons Traffic Section Controller",
+  },
+  {
     href: "/acts/trade-union-act-1926",
     title: "Trade Union Act 1926",
     category: "Acts & Rules",
@@ -11759,6 +11839,22 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Financial Rules",
     keywords:
       "topics financial rules two packet tender system Two Packet Tender System GCC clause 7 A technical commercial financial offer SAG HAG",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/types-of-inspections",
+    title: "Types of Inspections",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Types of Inspections Regular Inspection Safety Surprise Night Footplate Ambush ART ARME",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/types-of-interlocking",
+    title: "Types of Interlocking",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Types of Interlocking Mechanical Panel Route Relay Solid State Interlocking SSI",
   },
   {
     href: "/general-awareness/unesco-world-heritage-sites",

@@ -836,8 +836,39 @@ any other accident, which in the opinion of the Chief Commissioner of Railway Sa
       term: "Internal Check",
       definition: "The check exercised by railway accounts office on financial transactions is called Internal Check.",
       reference: "--"
-    }
-    
+    },
+
+    {
+      number: 128,
+      term: "Terminal Yard",
+      definition: "Terminal Yard means the Yard attached to terminal goods sheds where large number of wagons are loaded and/or unloaded. This term is also used for every goods Yard, where a goods train terminates.",
+      reference: "--"
+    },
+    {
+      number: 129,
+      term: "Marshalling Yard",
+      definition: "Yards are nominated as Marshalling Yards on the basis of the work done and wagons dealt with.",
+      reference: "--"
+    },
+    {
+      number: 130,
+      term: "Transit Yard",
+      definition: `The yards which receive and despatch trains without any shunting on them are classified as
+Transit Yards`,
+      reference: "--"
+    },
+    {
+      number: 131,
+      term: "Indirect Interlocking",
+      definition: `Means that the points are set and locked from one place and the signals are operated from another place and another lever frame; the interlocking is effected by means of keys carried from one place to the other.`,
+      reference: "--"
+    },
+    {
+      number: 132,
+      term: "Direct Interlocking",
+      definition: `Means that all levers, viz. the point, the point locks and the signal levers are concentrated in one lever frame and worked therefrom; the interlocking is effected by means of rigid connections between levers without the use of keys.`,
+      reference: "--"
+    },
     
     
     

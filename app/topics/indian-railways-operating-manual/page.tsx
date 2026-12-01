@@ -1,6 +1,6 @@
 import React from 'react'
 import Link from 'next/link'
-import { BookOpen, ChevronRight, ClipboardList, Container, Fuel, Gauge, Hammer, Headset, ListOrdered, Megaphone, Radio, RotateCw, Ruler, ShieldCheck, TrainFront, UserRoundCog } from 'lucide-react'
+import { Binoculars, BookOpen, Briefcase, CalendarCheck, ChevronRight, ClipboardList, Container, Fence, Fuel, Gauge, Hammer, Headset, Library, ListOrdered, Medal, Megaphone, NotebookPen, PlugZap, Radio, RotateCw, Ruler, ShieldCheck, Ship, TrainFront, UserRoundCog, Warehouse, Waypoints, Zap } from 'lucide-react'
 
 const manualTopics = [
   {
@@ -168,6 +168,145 @@ const manualTopics = [
     iconClassName: 'text-sky-200',
     borderClassName: 'border-sky-500/25 hover:border-sky-400/45',
     ringClassName: 'ring-sky-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/traction-loco-controller',
+    title: 'Power Controller/Traction Loco Controller:',
+    subtitle: 'engine utilization',
+    description:
+      'Planning and directing engine movements so as to ensure efficient engine utilization and maintaining the prescribed charts, and regular statistics.',
+    icon: Zap,
+    accent: 'from-amber-500/20 via-yellow-500/10 to-transparent',
+    iconClassName: 'text-amber-200',
+    borderClassName: 'border-amber-500/25 hover:border-amber-400/45',
+    ringClassName: 'ring-amber-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/traction-power-controller',
+    title: 'Traction Power Controller:',
+    subtitle: 'responsible for',
+    description: 'Traction Power Controller shall be responsible for:',
+    icon: PlugZap,
+    accent: 'from-violet-500/20 via-fuchsia-500/10 to-transparent',
+    iconClassName: 'text-violet-200',
+    borderClassName: 'border-violet-500/25 hover:border-violet-400/45',
+    ringClassName: 'ring-violet-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/order-of-precedence-of-trains',
+    title: 'General Order of Precedence of Trains',
+    subtitle: 'COM',
+    description:
+      'Unless specific orders to the contrary are issued by the COM or by those acting on his behalf, the following general orders of precedence shall be observed by control and stations.',
+    icon: Medal,
+    accent: 'from-rose-500/20 via-pink-500/10 to-transparent',
+    iconClassName: 'text-rose-200',
+    borderClassName: 'border-rose-500/25 hover:border-rose-400/45',
+    ringClassName: 'ring-rose-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/books-and-records-kept-in-control-office',
+    title: 'Books/Documents and basic records to be kept in Control Office',
+    subtitle: 'Control Office',
+    description: 'Station Working Rules of all stations.',
+    icon: Library,
+    accent: 'from-emerald-500/20 via-teal-500/10 to-transparent',
+    iconClassName: 'text-emerald-200',
+    borderClassName: 'border-emerald-500/25 hover:border-emerald-400/45',
+    ringClassName: 'ring-emerald-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/registers-maintained-in-control-office',
+    title: 'Registers generally maintained in Control',
+    subtitle: 'Section controller',
+    description: 'By the Section controller:',
+    icon: NotebookPen,
+    accent: 'from-cyan-500/20 via-sky-500/10 to-transparent',
+    iconClassName: 'text-cyan-200',
+    borderClassName: 'border-cyan-500/25 hover:border-cyan-400/45',
+    ringClassName: 'ring-cyan-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/duties-of-commercial-staff-in-case-of-accident',
+    title: 'Duties of Commercial Staff in case of Accident',
+    subtitle: 'para no. 3',
+    description:
+      'Nominated Commercial officials (para no. 3) on receipt of information of train accident would proceed to the site of accident by the quickest available means.',
+    icon: Briefcase,
+    accent: 'from-rose-500/20 via-orange-500/10 to-transparent',
+    iconClassName: 'text-rose-200',
+    borderClassName: 'border-rose-500/25 hover:border-rose-400/45',
+    ringClassName: 'ring-rose-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/classification-of-yards',
+    title: 'Classification of Yards',
+    subtitle: 'Terminal Yard',
+    description: 'Yards can be classified as:',
+    icon: Warehouse,
+    accent: 'from-lime-500/20 via-emerald-500/10 to-transparent',
+    iconClassName: 'text-lime-200',
+    borderClassName: 'border-lime-500/25 hover:border-lime-400/45',
+    ringClassName: 'ring-lime-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/container-train-operation',
+    title: 'Container Train Operation',
+    subtitle: 'Concession Agreement',
+    description:
+      'The salient features of this Agreement as well as of related instructions with respect to train operations are given below.',
+    icon: Ship,
+    accent: 'from-sky-500/20 via-blue-500/10 to-transparent',
+    iconClassName: 'text-sky-200',
+    borderClassName: 'border-sky-500/25 hover:border-sky-400/45',
+    ringClassName: 'ring-sky-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/types-of-inspections',
+    title: 'Types of Inspections',
+    subtitle: 'six monthly',
+    description: 'The following inspections have to be carried out by operating and safety officials:-',
+    icon: Binoculars,
+    accent: 'from-fuchsia-500/20 via-violet-500/10 to-transparent',
+    iconClassName: 'text-fuchsia-200',
+    borderClassName: 'border-fuchsia-500/25 hover:border-fuchsia-400/45',
+    ringClassName: 'ring-fuchsia-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/schedule-and-inspection-quotas',
+    title: 'Inspection Quotas',
+    subtitle: 'tentative schedule',
+    description:
+      'The minimum number of regular, surprise, safety and night inspections will be carried out by officers and inspectors as per quota fixed from time to time.',
+    icon: CalendarCheck,
+    accent: 'from-orange-500/20 via-amber-500/10 to-transparent',
+    iconClassName: 'text-orange-200',
+    borderClassName: 'border-orange-500/25 hover:border-orange-400/45',
+    ringClassName: 'ring-orange-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/types-of-interlocking',
+    title: 'Types of Interlocking',
+    subtitle: 'SSI',
+    description:
+      'The era of interlocking started with mechanical frames.',
+    icon: Waypoints,
+    accent: 'from-violet-500/20 via-indigo-500/10 to-transparent',
+    iconClassName: 'text-violet-200',
+    borderClassName: 'border-violet-500/25 hover:border-violet-400/45',
+    ringClassName: 'ring-violet-500/10',
+  },
+  {
+    href: '/topics/indian-railways-operating-manual/isolation',
+    title: 'Isolation',
+    subtitle: 'Snag dead end',
+    description:
+      'A line is said to be isolated from the adjacent line or lines when no movement on the adjoining lines can foul it.',
+    icon: Fence,
+    accent: 'from-teal-500/20 via-emerald-500/10 to-transparent',
+    iconClassName: 'text-teal-200',
+    borderClassName: 'border-teal-500/25 hover:border-teal-400/45',
+    ringClassName: 'ring-teal-500/10',
   },
 ]
 
