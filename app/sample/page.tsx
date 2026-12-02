@@ -12,7 +12,7 @@ const Sample = () => {
 export default Sample
 
 
-// Design beautifully the provided content. (Dont skip the content that I provided and dont add any extra content other than what I provided). Design beautifully the list-item points (numbers, letters, etc.) if any.
+// Design beautifully the provided content. (Dont skip the content that I provided and dont add any extra content other than what I provided). Design beautifully the list-item points (numbers, letters, etc.) in step by step manner if any.
 
 
 

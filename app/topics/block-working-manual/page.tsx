@@ -2,7 +2,9 @@ import React from 'react'
 import Link from 'next/link'
 import {
   AlertTriangle,
+  BadgeCheck,
   BookMarked,
+  Ticket,
   ChevronRight,
   CircuitBoard,
   ClipboardList,
@@ -78,6 +80,29 @@ const blockWorkingManualTopics = [
     iconClassName: 'text-rose-200',
     borderClassName: 'border-rose-500/25 hover:border-rose-400/45',
     ringClassName: 'ring-rose-500/10',
+  },
+  {
+    href: '/topics/block-working-manual/block-competency-certificate',
+    title: 'Block Competency Certificate',
+    subtitle: '2.2',
+    description: 'Training, certification, and validity requirements for block working staff',
+    icon: BadgeCheck,
+    accent: 'from-violet-500/20 via-indigo-500/10 to-transparent',
+    iconClassName: 'text-violet-200',
+    borderClassName: 'border-violet-500/25 hover:border-violet-400/45',
+    ringClassName: 'ring-violet-500/10',
+  },
+  {
+    href: '/topics/block-working-manual/authority-to-proceed',
+    title: 'Authority to proceed (G.R. 14.08)',
+    subtitle: 'G.R. 14.08',
+    description:
+      "The Driver shall not take his train from a block station unless he has been given an 'Authority to proceed' on single line, either,",
+    icon: Ticket,
+    accent: 'from-amber-500/20 via-orange-500/10 to-transparent',
+    iconClassName: 'text-amber-200',
+    borderClassName: 'border-amber-500/25 hover:border-amber-400/45',
+    ringClassName: 'ring-amber-500/10',
   },
 ]
 

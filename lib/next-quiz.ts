@@ -65,6 +65,7 @@ const FINANCIAL_RULES: QuizLink[] = [
   ['finance', 'Finance'],
   ['government-e-marketplace', 'Government e-Marketplace'],
   ['plan-head', 'Plan Heads'],
+  ['primary-units', 'Primary Units'],
   ['tenders', 'Tenders'],
 ].map(([slug, title]) => ({
   href: `/quizzes/financial-rules/${slug}`,

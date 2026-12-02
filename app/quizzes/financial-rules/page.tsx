@@ -78,6 +78,15 @@ const rules = [
     hoverColor: 'from-rose-600 to-orange-700',
     description: 'Procurement of stock and non-stock items, scrap sales, warehousing, UDM, iMMS, IREPS, and tender limits'
   },
+  {
+    href: '/quizzes/financial-rules/primary-units',
+    title: 'Primary Units',
+    icon: '🔢',
+    color: 'from-fuchsia-500 to-pink-600',
+    hoverColor: 'from-fuchsia-600 to-pink-700',
+    description:
+      'A Primary Unit is a two-digit code representing the object or nature of expenditure, such as salaries, allowances, wages and materials.',
+  },
 ]
 
 const FinancialRules = () => {

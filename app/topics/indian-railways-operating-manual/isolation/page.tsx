@@ -114,7 +114,7 @@ const methods: Method[] = [
 export default function IsolationPage() {
   return (
     <div className="min-h-screen bg-slate-50 px-4 py-10 text-slate-800 sm:px-6">
-      <div className="mx-auto max-w-3xl">
+      <div className="mx-auto max-w-7xl">
         <Link
           href="/topics/indian-railways-operating-manual"
           className="text-sm font-semibold text-sky-700 hover:text-sky-800"

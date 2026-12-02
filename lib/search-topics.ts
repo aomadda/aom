@@ -45,6 +45,14 @@ export const searchTopics: SearchTopic[] = [
       "topics professional subject accident inquiries Accident Inquiries",
   },
   {
+    href: "/topics/accident-manual/accident-inquiries-schedule",
+    title: "Accident Inquiries Schedule",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Accident Inquiries Schedule Item No. 9 CRS CSO DRM DAR enquiry D+10",
+  },
+  {
     href: "/manuals/accident-manual",
     title: "Accident Manual",
     category: "Manuals",
@@ -136,11 +144,35 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes accident manual chapter 9 Accident Manual Chapter 9 exam",
   },
   {
+    href: "/topics/accident-manual/accident-medical-relief-train-and-equipment",
+    title: "Accident Medical Relief Train and Equipment",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Accident Medical Relief Train and Equipment Scale I Scale II POMKA 604.1 605.1 SPARMT MRT",
+  },
+  {
+    href: "/topics/accident-manual/accident-returns",
+    title: "Accident Returns",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Accident Returns Tables 1 to 7 423.1 NIL returns train accidents miscellaneous casualties",
+  },
+  {
     href: "/quizzes/professional-subject/accidents-classification",
     title: "Accidents Classification",
     category: "Quizzes",
     parent: "Quizzes › Professional Subject",
     keywords: "quizzes professional subject accidents classification Accidents Classification",
+  },
+  {
+    href: "/topics/accident-manual/accidents-siren-codes",
+    title: "Accidents Siren Codes",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Accidents Siren Codes 602.1 hooters ART MRT Accident Warning Test Push",
   },
   {
     href: "/quizzes/financial-rules/accounts",
@@ -1756,6 +1788,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material authority to proceed Authority to Proceed ATP G.R. 1.02(6)",
   },
   {
+    href: "/topics/block-working-manual/authority-to-proceed",
+    title: "Authority to proceed (G.R. 14.08)",
+    category: "Study Topics",
+    parent: "Topics › Block Working Manual",
+    keywords:
+      "topics block working manual Authority to proceed G.R. 14.08 token Paper Line Clear Ticket S.R. 6.02 single line",
+  },
+  {
     href: "/quizzes/professional-subject/authorization-permissions",
     title: "Authorization Permissions",
     category: "Quizzes",
@@ -1897,6 +1937,14 @@ export const searchTopics: SearchTopic[] = [
     category: "General Awareness",
     parent: "General Awareness",
     keywords: "general awareness biosphere reserves Biosphere Reserves",
+  },
+  {
+    href: "/topics/block-working-manual/block-competency-certificate",
+    title: "Block Competency Certificate",
+    category: "Study Topics",
+    parent: "Topics › Block Working Manual",
+    keywords:
+      "topics block working manual Block Competency Certificate 2.2 G.R.14.04 BCC ZRTI STTC Moula-Ali three years four years",
   },
   {
     href: "/topics/operating-material/block-forward",
@@ -2051,6 +2099,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material brake power certificate Brake Power Certificate BPC freight CC rake premium end-to-end TXR",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/brake-power-certificate",
+    title: "BRAKE POWER CERTIFICATE",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual BRAKE POWER CERTIFICATE Brake Power% Ordinary End to End Premium Air brake VOXN BCN BRN BOBRN Close circuit Container BLCA BLCB GDR PME 10FWUs",
   },
   {
     href: "/topics/operating-material/brake-van",
@@ -2217,6 +2273,14 @@ export const searchTopics: SearchTopic[] = [
       "topics indian railways operating manual Chief Controller In-charge Movement Stock Punctuality Dy. Chief Controller Hedquarters",
   },
   {
+    href: "/topics/accident-manual/chief-controller-duties-during-accedents",
+    title: "Chief Controller Duties During Accedents",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Chief Controller Duties During Accedents 314.1 Medical Relief Train MRV Accident Relief Train",
+  },
+  {
     href: "/quizzes/establishment-rules/railway-servants-leave-rules-1949/child-adoption-leave",
     title: "Child Adoption Leave",
     category: "Quizzes",
@@ -2251,6 +2315,22 @@ export const searchTopics: SearchTopic[] = [
     category: "Circulars",
     parent: "Circulars",
     keywords: "circulars Circulars Railway Board Circulars",
+  },
+  {
+    href: "/topics/accident-manual/classification-of-accidents",
+    title: "Classification of Accidents",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Classification of Accidents Train Accidents Yard Accidents Indicative Accidents Equipment Failures Unusual Incidents Averted Collision SabotageClass N",
+  },
+  {
+    href: "/topics/accident-manual/classification-of-routes",
+    title: "Classification of Routes",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Classification of Routes SOUTH CENTRAL RAILWAY Routes A B D E Meter Gauge R3 Vijayawada Balharshah Guntakal",
   },
   {
     href: "/topics/establishment-rules/irec/classification-of-services",
@@ -2368,6 +2448,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes establishment rules cga Compassionate Grounds Appointment (CGA)",
   },
   {
+    href: "/topics/accident-manual/compensation-for-death-injury-in-train-accident-untoward-incidents",
+    title: "Compensation for Death and Injury in Train Accidents and Untoward Incidents",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Compensation for Death and Injury in Train Accidents and Untoward Incidents Section 124 Section 124-A 803.1 803.2 803.3 Railway Claims Tribunal AS-4 AS-5 Form II",
+  },
+  {
     href: "/quizzes/establishment-rules/railway-servants-pass-rules-1986/complimentary-card-pass",
     title: "Complimentary Card Pass",
     category: "Quizzes",
@@ -2418,7 +2506,15 @@ export const searchTopics: SearchTopic[] = [
     title: "Control and Responsibility for Shunting",
     category: "Study Topics",
     parent: "Topics › Operating Material",
-    keywords: "topics operating material control and responsibility for shunting Control and Responsibility for Shunting Control and Responsibility for Shunting shunting control responsibility station master guard",
+    keywords:       "topics operating material control and responsibility for shunting Control and Responsibility for Shunting Control and Responsibility for Shunting shunting control responsibility station master guard",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/control-office-application",
+    title: "Control Office Application",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Control Office Application COA Control Charting FOIS NTES COIS CRIS Train Ordering Data Logger",
   },
   {
     href: "/topics/indian-railways-operating-manual/control-organization",
@@ -2434,6 +2530,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Information Technology Apps",
     keywords: "topics information technology apps coa COA Controle Office Application (COA)",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/crew-link-loco-link-power-plan",
+    title: "CREW LINKS, LOCO LINKS AND POWER PLAN",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual CREW LINKS LOCO LINKS AND POWER PLAN Crew requirement Loco pilot links Locomotive links Power Plan Bare POL PDD HOR PAD",
   },
   {
     href: "/topics/information-technology-apps/cms",
@@ -2584,6 +2688,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Operating Material",
     keywords: "topics operating material detonating signals Detonating Signals Detonators",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/diesel-loco-schedule-and-duration",
+    title: "DIESEL LOCO SCHEDULE & DURATION",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual DIESEL LOCO SCHEDULE & DURATION WAM4 WAP1 WAP4 WAP5 WAP6 WAP7 WAG5 WAG6 WAG7 WAG9 WCAM WCG2 Supply System Continuous HP Traction Motor",
   },
   {
     href: "/acts/disaster-management-act-2005",
@@ -2757,6 +2869,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics information technology apps ewss EWSS E-Working Software Solution (EWSS)",
   },
   {
+    href: "/topics/indian-railways-operating-manual/electric-locomotive-features",
+    title: "ELECTRIC LOCOMOTIVE FEATURES",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual ELECTRIC LOCOMOTIVE FEATURES WDM2 WDM3A WDG3A WDP1 T-1 T-2 M-2 M-4 M-12 M-24 MOH M-48 IOH M-96 POH As per link",
+  },
+  {
     href: "/general-awareness/elephant-reserves",
     title: "Elephant Reserves",
     category: "General Awareness",
@@ -2798,6 +2918,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Acts & Rules",
     parent: "Acts",
     keywords: "acts employees compensation act 1923 Employees' Compensation Act 1923",
+  },
+  {
+    href: "/topics/accident-manual/engine-crew-duties-during-accidents",
+    title: "Engine Crew Duties During Accidents",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Engine Crew Duties During Accidents Flasher Light adjacent line Assistant Loco Pilot coaches wagons",
   },
   {
     href: "/topics/railway-planning-schemes/engine-on-load",
@@ -2858,6 +2986,14 @@ export const searchTopics: SearchTopic[] = [
     category: "General Awareness",
     parent: "General Awareness › World Information",
     keywords: "general awareness world information europe countries European Countries",
+  },
+  {
+    href: "/topics/accident-manual/ex-gratia-for-accidents-relief",
+    title: "Ex-Gratia for Accidents Relief to Passengers Involved in Train Accidents",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Ex-Gratia for Accidents Relief to Passengers Involved in Train Accidents ex gratia Bonafide 50000 untoward DRM Sr.DCM G-1502",
   },
   {
     href: "/topics/operating-material/Exchange-of-all-right-signals",
@@ -2938,6 +3074,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material fire on train Fire on Passenger Coach in Mid-Section G.R. S.R. 6.10 CBC extinguisher",
+  },
+  {
+    href: "/topics/accident-manual/first-aid",
+    title: "First Aid",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual First Aid Appendix II DRABC asphyxia CPR POMKA Scale-I Scale-II burns fractures",
   },
   {
     href: "/topics/operating-material/fixed-signal",
@@ -3175,6 +3319,14 @@ export const searchTopics: SearchTopic[] = [
       "quizzes establishment rules general departmental competitive exam General Departmental Competitive Exam GDCE age limit reservation",
   },
   {
+    href: "/topics/indian-railways-operating-manual/electric-rolling-stock",
+    title: "GENERAL DESCRIPTION OF ELECTRIC ROLLING STOCK",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual GENERAL DESCRIPTION OF ELECTRIC ROLLING STOCK Electric Rolling Stock WAG WAP WAM EMU Pantograph Circuit Breaker Transformer Arno Amo Faively",
+  },
+  {
     href: "/topics/indian-railways-operating-manual/order-of-precedence-of-trains",
     title: "General Order of Precedence of Trains",
     category: "Study Topics",
@@ -3261,6 +3413,14 @@ export const searchTopics: SearchTopic[] = [
     category: "General Awareness",
     parent: "General Awareness › Sports",
     keywords: "general awareness sports golf Golf",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/goods-trains-performance",
+    title: "Goods Trains Performance",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Goods Trains Performance Average Speed of Goods Trains Net Train Loads Gross Train Loads Shunting Engine Kilometres Average Detention per Wagon",
   },
   {
     href: "/topics/financial-rules/government-accounts",
@@ -5708,6 +5868,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes professional subject gradients wise Gradients Wise",
   },
   {
+    href: "/topics/accident-manual/guard-of-the-train-involved-in-accident",
+    title: "Guard of The Train Involved in Accident",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Guard of The Train Involved in Accident duties adjoining line first aid 104/108 clues incharge",
+  },
+  {
     href: "/topics/operating-material/guidelines-to-station-master-after-going-to-station",
     title: "Guidelines to Station Master After Going to Station",
     category: "Study Topics",
@@ -6281,12 +6449,28 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness awards literature awards Literature Awards",
   },
   {
+    href: "/topics/indian-railways-operating-manual/loco-maintenance-schedule",
+    title: "LOCO MAINTENANCE SCHEDULE",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual LOCO MAINTENANCE SCHEDULE Trip Inspection IA IB IC AOH IOH POH MOH WAP5 WAP7 WAG9 WAG9H TAO Hitachi",
+  },
+  {
     href: "/topics/operating-material/loco-pilot-entered-without-atp",
     title: "Loco Pilot Entered Without ATP",
     category: "Study Topics",
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material loco pilot entered without atp Loco Pilot Entered Block Section Without ATP G.R. S.R. 6.06 PLCT",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/locomotive-performance",
+    title: "Locomotive Performance",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Locomotive Performance Engine Kilometres per Day engines in use eigine Fuel Consumed Gross Tonne Kilometres kwhs",
   },
   {
     href: "/quizzes/professional-subject/locos-data",
@@ -6427,6 +6611,14 @@ export const searchTopics: SearchTopic[] = [
     category: "General Awareness",
     parent: "General Awareness › Important Days",
     keywords: "general awareness important days may May",
+  },
+  {
+    href: "/topics/accident-manual/media-management-at-accident-site",
+    title: "Media Management at Accident Site",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Media Management at Accident Site 704.1 704.2 704.3 704.4 CPRO PRO media press XXR",
   },
   {
     href: "/general-awareness/states-information/meghalaya",
@@ -6972,6 +7164,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes professional subject operating statistics Operating Statistics",
   },
   {
+    href: "/topics/indian-railways-operating-manual/operating-statistics",
+    title: "Operating Statistics",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Operating Statistics Operating ratio workings expense Domestic statistics pamphlets",
+  },
+  {
     href: "/topics/indian-railways-operating-manual/ordering-of-goods-train",
     title: "Ordering of Goods Train",
     category: "Study Topics",
@@ -7039,6 +7239,14 @@ export const searchTopics: SearchTopic[] = [
       "topics indian railways operating manual Over Dimensional Consignment ODC Class A Class B Class C Net Clearance sanctioning movement",
   },
   {
+    href: "/topics/indian-railways-operating-manual/over-head-equipment",
+    title: "OVERHEAD EQUIPMENT",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual OVERHEAD EQUIPMENT Over Head Equipment OHE Catenary Contact Wire Stagger Overlaps Regulated Unregulated Section Insulator",
+  },
+  {
     href: "/topics/operating-material/panel-become-blank",
     title: "Panel Becomes Blank",
     category: "Study Topics",
@@ -7104,6 +7312,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Information Technology Apps",
     keywords: "topics information technology apps prs application PRS Application Passenger Reservation System (PRS) Application",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/passenger-train-performance",
+    title: "Passenger Train Performance",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Passenger Train Performance Punctuality RT NLT Vehicle Kilometres Average Speeds Shunting Kilometres loosing time",
   },
   {
     href: "/quizzes/establishment-rules/railway-servants-leave-rules-1949/paternity-leave",
@@ -7444,11 +7660,27 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes professional subject premium special trains Premium Special Trains",
   },
   {
+    href: "/topics/accident-manual/preserve-clues-and-evidence-at-accident-site",
+    title: "Preserve Clues and Evidence at Accident Site",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Preserve Clues and Evidence at Accident Site 501.1 501.2 AS-6 breathalyzer SPAD clues evidence",
+  },
+  {
     href: "/topics/financial-rules/primary-units",
     title: "Primary Units",
     category: "Study Topics",
     parent: "Topics › Financial Rules",
     keywords: "topics financial rules primary units Primary Units",
+  },
+  {
+    href: "/quizzes/financial-rules/primary-units",
+    title: "Primary Units",
+    category: "Quizzes",
+    parent: "Quizzes › Financial Rules",
+    keywords:
+      "quizzes financial rules primary units Primary Units PU revenue works expenditure salaries allowances",
   },
   {
     href: "/topics/professional-subject/private-freight-terminal",
@@ -7488,6 +7720,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Operating Material",
     keywords: "topics operating material procedure for obstructing block section for shunting Procedure for Obstructing Block Section for Shunting Procedure for Obstructing Block Section for Shunting (In Both Systems of Working). block section shunting block back block forward LSS",
+  },
+  {
+    href: "/topics/accident-manual/procedure-for-sending-accident-messages",
+    title: "Procedure for sending Accident Messages",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Procedure for sending Accident Messages 408.1 Workmen Compensation Explosives Military Postal Chambers of Commerce",
   },
   {
     href: "/quizzes/professional-subject",
@@ -7534,6 +7774,14 @@ export const searchTopics: SearchTopic[] = [
     category: "General Awareness",
     parent: "General Awareness › States Information",
     keywords: "general awareness states information puducherry Puducherry",
+  },
+  {
+    href: "/topics/accident-manual/punishment-norms-in-accident-cases",
+    title: "PUNISHMENT NORMS IN ACCIDENT CASES",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual PUNISHMENT NORMS IN ACCIDENT CASES APPENDIX-V WIP WIT dismissal removal",
   },
   {
     href: "/general-awareness/states-information/punjab",
@@ -7916,6 +8164,14 @@ export const searchTopics: SearchTopic[] = [
       "topics indian railways railway statistics Railway Statistics facts figures network traffic",
   },
   {
+    href: "/topics/indian-railways-operating-manual/railway-statistics",
+    title: "Railway Statistics",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Railway Statistics Primary Units Fundamental Units Derived Units tonne-kms",
+  },
+  {
     href: "/quizzes/railway-statistics/chapter-1",
     title: "Railway Statistics Chapter 1",
     category: "Quizzes",
@@ -8080,6 +8336,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Operating Material",
     keywords: "topics operating material repeating signal Repeating Signal G.R. 3.16 R marker",
+  },
+  {
+    href: "/topics/accident-manual/reportable-train-accidents",
+    title: "Reportable Train Accidents",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Reportable Train Accidents Reporting of Accidents 402.1 402.2 402.3 Zonal Railway Railway Board CSO DMCR",
   },
   {
     href: "/topics/operating-material/responsibility-and-functions-of-station-staff-in-working-of-trains",
@@ -11491,6 +11755,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material station master Station Master G.R. 1.02(53)",
   },
   {
+    href: "/topics/accident-manual/station-master-duties-during-accidents",
+    title: "Station Master Duties During Accidents",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Station Master Duties During Accidents Section Controller ART MRV siren A.R.M.E FIR GRP",
+  },
+  {
     href: "/topics/operating-material/station-section",
     title: "Station Section",
     category: "Study Topics",
@@ -11518,6 +11790,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material station working rules Station Working Rules (SWR) G.R. 5.06 Appendix XIV chapters appendices",
+  },
+  {
+    href: "/topics/accident-manual/stations-of-accident-relief-trains",
+    title: "Stations of Accident Relief Trains",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual Stations of Accident Relief Trains ART SPART 603.1 603.2 Secunderabad Vijayawada Guntakal",
   },
   {
     href: "/topics/operating-material/stop-and-examine-signal",
@@ -11630,6 +11910,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness states information tamil nadu Tamil Nadu",
   },
   {
+    href: "/topics/accident-manual/target-for-completion-of-crs-inquiries",
+    title: "TARGET FOR COMPLETION OF CRS INQUIRIES",
+    category: "Study Topics",
+    parent: "Topics › Accident Manual",
+    keywords:
+      "topics accident manual TARGET FOR COMPLETION OF CRS INQUIRIES CRS CCRS D+180 six months Safety Directorate",
+  },
+  {
     href: "/general-awareness/states-information/telangana",
     title: "Telangana",
     category: "General Awareness",
@@ -11724,6 +12012,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Indian Railways Operating Manual",
     keywords:
       "topics operating manual track machines Track Machines 09-3X CSM UNO DUO WST BCM FRM UNI DGS TRT PQRS T-28 UIV BRM tamping ballast block period",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/track-maintenance-machines",
+    title: "Track Maintenance Machines",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Track Maintenance Machines 09-3X CSM UNO DUO WST BCM FRM UNI DGS TRT PQRS T-28 UIV BRM Plain Track Tamping",
   },
   {
     href: "/topics/operating-material/track-tamping-machine",
@@ -11949,6 +12245,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Indian Railways Operating Manual",
     keywords:
       "topics indian railways operating manual Wagon Turn Round WTR S L+R Transhipment Point midnight wagon balance",
+  },
+  {
+    href: "/topics/indian-railways-operating-manual/wagon-usage",
+    title: "Wagon Usage",
+    category: "Study Topics",
+    parent: "Topics › Indian Railways Operating Manual",
+    keywords:
+      "topics indian railways operating manual Wagon Usage Average Starting Wagon Load lightmerchandise Wagon Kilometres Net Tonne Kilometres Wagon Turn Round Average Wagon Load during the Run",
   },
   {
     href: "/quizzes/professional-subject/wagons-data",
