@@ -15,12 +15,12 @@ const OperatingManualQuizzesPage = () => {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8 text-center sm:mb-12">
           <h1 className="mb-4 bg-linear-to-r from-sky-600 via-blue-600 to-indigo-600 bg-clip-text text-3xl font-bold text-transparent sm:mb-6 sm:text-4xl md:text-5xl lg:text-6xl">
-            Operating Manual
+            Indian Railways Operating Manual
           </h1>
 
           <div className="mx-auto max-w-3xl rounded-xl border border-white/20 bg-white/80 p-4 shadow-lg backdrop-blur-sm sm:rounded-2xl sm:p-6">
             <p className="mb-3 text-sm text-gray-600 sm:mb-4 sm:text-base md:text-lg">
-              Practice Operating Manual questions chapter-wise in exam mode
+              Practice Indian Railways Operating Manual questions chapter-wise in exam mode
             </p>
             <p className="text-xs text-gray-500 sm:text-sm">
               Choose a chapter below and attempt it with timer, palette, and answer key
@@ -68,7 +68,7 @@ const OperatingManualQuizzesPage = () => {
           <div className="inline-block rounded-xl border border-white/20 bg-white/60 p-6 shadow-lg backdrop-blur-sm">
             <p className="text-sm text-gray-600">
               <span className="font-semibold text-sky-600">{OPERATING_MANUAL_QUIZ_CHAPTERS.length}</span>{' '}
-              Operating Manual quizzes available
+              Indian Railways Operating Manual quizzes available
             </p>
           </div>
         </div>

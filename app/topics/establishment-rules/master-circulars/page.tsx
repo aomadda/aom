@@ -1,9 +1,10 @@
 import React from 'react'
+import MasterCirculars from '@/components/topics/MasterCirculars'
 
-const MasterCirculars = () => {
+const MasterCircularsPage = () => {
   return (
-    <div>MasterCirculars</div>
+    <MasterCirculars />
   )
 }
 
-export default MasterCirculars
+export default MasterCircularsPage

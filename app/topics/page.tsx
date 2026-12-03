@@ -199,7 +199,7 @@ const topicSections: { heading: string; blurb: string; items: TopicCard[] }[] = 
         iconBg: 'bg-indigo-500/20',
       },
       {
-        href: '/topics/master-circulars',
+        href: '/topics/establishment-rules/master-circulars',
         title: 'Master circulars',
         subtitle: 'Board & policy compilations',
         description: 'Key master circulars and consolidated instructions for railway administration.',

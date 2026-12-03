@@ -138,6 +138,17 @@ const establishmentTopics = [
     ringClassName: 'ring-emerald-500/10',
   },
   {
+    href: '/topics/establishment-rules/master-circulars',
+    title: 'Master Circulars',
+    subtitle: 'Board & policy compilations',
+    description: 'Key master circulars and consolidated instructions for railway administration.',
+    icon: ScrollText,
+    accent: 'from-violet-500/20 via-purple-500/10 to-transparent',
+    iconClassName: 'text-violet-200',
+    borderClassName: 'border-violet-500/25 hover:border-violet-400/45',
+    ringClassName: 'ring-violet-500/10',
+  },
+  {
     href: '/topics/establishment-rules/national-pension-scheme',
     title: 'National Pension Scheme',
     subtitle: 'NPS',

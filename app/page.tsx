@@ -15,10 +15,10 @@ const topicsLinks: NavBox[] = [
   { href: '/circulars', label: 'Circulars', icon: '📄' },
   { href: '/definitions', label: 'Definitions', icon: '📖' },
   { href: '/topics/establishment-rules', label: 'Establishment rules', icon: '📜' },
+  { href: '/topics/establishment-rules/master-circulars', label: 'Master circulars', icon: '📜' },
   { href: '/topics/financial-rules', label: 'Financial rules', icon: '💰' },
   { href: '/topics/indian-railways', label: 'Indian Railways', icon: '🇮🇳' },
   { href: '/topics/information-technology-apps', label: 'Information technology apps', icon: '💻' },
-  { href: '/topics/master-circulars', label: 'Master circulars', icon: '📜' },
   { href: '/topics/indian-railways-operating-manual', label: 'Indian Railways Operating Manual', icon: '📘' },
   { href: '/topics/operating-material', label: 'Operating material', icon: '📂' },
   { href: '/topics/railway-planning-schemes', label: 'Railway planning schemes', icon: '🗺️' },
@@ -45,15 +45,6 @@ const actsLinks: NavBox[] = [
   { href: '/acts/trade-union-act-1926', label: 'Trade Union Act, 1926' },
   { href: '/acts/workmen-compensation-act-1923', label: 'Workmen Compensation Act, 1923' },
 ]
-
-const manualsLinks: NavBox[] = [
-  { href: '/manuals/accident-manual', label: 'Accident Manual', icon: '⚠️' },
-  { href: '/manuals/block-working-manual', label: 'Block Working Manual', icon: '🔧' },
-  { href: '/manuals/indian-railways-operating-manual', label: 'Indian Railways Operating Manual', icon: '🚂' },
-  { href: '/manuals/working-time-table', label: 'Working Time Table', icon: '⏰' },
-]
-
-
 
 const generalAwarenessLinks: NavBox[] = [
   { href: '/general-awareness/abbreviations', label: 'Abbreviations', icon: '📝' },
@@ -102,7 +93,7 @@ const quizzesLinks: NavBox[] = [
   { href: '/quizzes/general-awareness', label: 'General Awareness', icon: '🌐' },
   { href: '/quizzes/general-subsidiary-rules', label: 'General Subsidiary Rules', icon: '📋' },
   { href: '/quizzes/operating-department', label: 'Operating Department', icon: '🚂' },
-  { href: '/quizzes/operating-manual', label: 'Operating Manual', icon: '📘' },
+  { href: '/quizzes/operating-manual', label: 'Indian Railways Operating Manual', icon: '📘' },
   { href: '/quizzes/rajabhasha', label: 'Rajabhasha', icon: '📝' },
   { href: '/quizzes/railway-current-affairs-2026', label: 'Railway Current Affairs 2026', icon: '📰' },
   { href: '/quizzes/railway-gk', label: 'RailwayGK', icon: '🧠' },
@@ -137,18 +128,11 @@ const exploreSections = [
     items: topicsLinks,
   },
   {
-    title: 'Acts & Rules',
+    title: 'Acts',
     href: '/acts',
     panel: 'from-blue-700 via-indigo-600 to-sky-500',
     items: actsLinks,
   },
-  {
-    title: 'Manuals',
-    href: '/manuals',
-    panel: 'from-violet-700 via-purple-600 to-fuchsia-500',
-    items: manualsLinks,
-  },
-  
   {
     title: 'General Awareness',
     href: '/general-awareness',

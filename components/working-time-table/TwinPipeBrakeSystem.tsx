@@ -57,7 +57,7 @@ const TwinPipeBrakeSystem = () => {
               </div>
             </div>
             <h1 className="lg:text-6xl text-2xl font-bold bg-linear-to-r from-white via-blue-100 to-purple-100 bg-clip-text text-transparent mb-6 animate-fade-in">
-              Joint Procedure Order for running freight trains with twin Pipe Brake System
+              Joint Procedure Order for running freight trains with Twin Pipe Brake System
             </h1>
             <div className="w-24 h-1 bg-linear-to-r from-blue-500 to-purple-600 mx-auto mb-6 rounded-full"></div>
             <div className="space-y-2 text-gray-200">

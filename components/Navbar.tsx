@@ -16,8 +16,7 @@ const topicsLinksRaw: TopicNavLink[] = [
   { href: '/topics/establishment-rules', label: 'Establishment rules', icon: '📜' },
   { href: '/topics/financial-rules', label: 'Financial rules', icon: '💰' },
   { href: '/topics/indian-railways', label: 'Indian Railways', icon: '🇮🇳' },
-  { href: '/topics/information-technology-apps', label: 'Information technology apps', icon: '💻' },
-  { href: '/topics/master-circulars', label: 'Master circulars', icon: '📜' },
+  { href: '/topics/information-technology-apps', label: 'Railway IT Applications', icon: '💻' },
   { href: '/topics/indian-railways-operating-manual', label: 'Indian Railways Operating Manual', icon: '📘' },
   { href: '/topics/operating-material', label: 'Operating material', icon: '📂' },
   { href: '/topics/professional-subject', label: 'Professional Subject', icon: '🚂' },
@@ -94,7 +93,6 @@ const Navbar = ({ user = null }: NavbarProps) => {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const [isActsDropdownOpen, setIsActsDropdownOpen] = useState(false)
-  const [isManualsDropdownOpen, setIsManualsDropdownOpen] = useState(false)
   const [isTopicsDropdownOpen, setIsTopicsDropdownOpen] = useState(false)
   const [isQuizzesDropdownOpen, setIsQuizzesDropdownOpen] = useState(false)
   const [isAomTestsDropdownOpen, setIsAomTestsDropdownOpen] = useState(false)
@@ -129,13 +127,6 @@ const Navbar = ({ user = null }: NavbarProps) => {
     { href: '/acts/workmen-compensation-act-1923', label: 'Workmen Compensation Act, 1923' },
   ]
 
-  const manualsLinks = [
-    { href: '/manuals/accident-manual', label: 'Accident Manual', icon: '⚠️' },
-    { href: '/manuals/block-working-manual', label: 'Block Working Manual', icon: '🔧' },
-    { href: '/manuals/indian-railways-operating-manual', label: 'Indian Railways Operating Manual', icon: '🚂' },
-    { href: '/manuals/working-time-table', label: 'Working Time Table', icon: '⏰' },
-  ]
-
   const quizzesLinks = [
     { href: '/quizzes/accident-manual', label: 'Accident Manual', icon: '⚠️' },
     { href: '/quizzes/block-working-manual', label: 'Block Working Manual', icon: '🔧' },
@@ -145,11 +136,11 @@ const Navbar = ({ user = null }: NavbarProps) => {
     { href: '/quizzes/general-awareness', label: 'General Awareness', icon: '🌐' },
     { href: '/quizzes/general-subsidiary-rules', label: 'General Subsidiary Rules', icon: '📋' },
     { href: '/quizzes/operating-department', label: 'Operating Department', icon: '🚂' },
-    { href: '/quizzes/operating-manual', label: 'Operating Manual', icon: '📘' },
+    { href: '/quizzes/operating-manual', label: 'Indian Railways Operating Manual', icon: '📘' },
     { href: '/quizzes/professional-subject', label: 'Professional Subject', icon: '🚂' },
     { href: '/quizzes/rajabhasha', label: 'Rajabhasha', icon: '📝' },
     { href: '/quizzes/railway-current-affairs-2026', label: 'Railway Current Affairs 2026', icon: '📰' },
-    { href: '/quizzes/railway-gk', label: 'RailwayGK', icon: '🧠' },
+    { href: '/quizzes/railway-gk', label: 'Railway GK', icon: '🧠' },
     { href: '/quizzes/railway-statistics', label: 'Railway Statistics', icon: '📊' },
   ]
 
@@ -260,6 +251,11 @@ const Navbar = ({ user = null }: NavbarProps) => {
                 Syllabus
               </Link>
 
+              {/* Circulars Link */}
+              <Link href="/circulars" className={desktopNavPillClass(pathname.startsWith('/circulars'))}>
+                Circulars
+              </Link>
+
             {/* Acts Dropdown */}
             <div 
               className="relative group"
@@ -267,7 +263,7 @@ const Navbar = ({ user = null }: NavbarProps) => {
               onMouseLeave={() => setIsActsDropdownOpen(false)}
             >
               <Link href="/acts" className={desktopNavPillClass(pathname.startsWith('/acts'))}>
-                Acts & Rules
+                Acts
                 <Chevron open={isActsDropdownOpen} />
               </Link>
               
@@ -279,9 +275,9 @@ const Navbar = ({ user = null }: NavbarProps) => {
                     <div className="flex items-center justify-between">
                       <h3 className="text-sm font-bold text-gray-700 uppercase tracking-wider flex items-center gap-2">
                         <span className="w-1.5 h-1.5 rounded-full bg-linear-to-r from-purple-500 to-blue-500"></span>
-                        Acts & Rules
+                        Acts
                       </h3>
-                      <span className="text-xs text-gray-500 font-medium">{actsLinks.length} Acts & Rules</span>
+                      <span className="text-xs text-gray-500 font-medium">{actsLinks.length} Acts</span>
                     </div>
                   </div>
                   
@@ -355,98 +351,6 @@ const Navbar = ({ user = null }: NavbarProps) => {
                 </DropdownShell>
               )}
             </div>
-
-            {/* Manuals Dropdown */}
-            <div 
-              className="relative group"
-              onMouseEnter={() => setIsManualsDropdownOpen(true)}
-              onMouseLeave={() => setIsManualsDropdownOpen(false)}
-            >
-              <Link href="/manuals" className={desktopNavPillClass(pathname.startsWith('/manuals'))}>
-                Manuals
-                <Chevron open={isManualsDropdownOpen} />
-              </Link>
-              
-              {/* Dropdown Menu */}
-              {isManualsDropdownOpen && (
-                <DropdownShell className="w-125">
-                  {/* Header */}
-                  <div className={dropdownHeaderClass}>
-                    <div className="flex items-center justify-between">
-                      <h3 className="text-sm font-bold text-gray-700 uppercase tracking-wider flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-linear-to-r from-purple-500 to-blue-500"></span>
-                        Manual Documents
-                      </h3>
-                      <span className="text-xs text-gray-500 font-medium">{manualsLinks.length} Manuals</span>
-                    </div>
-                  </div>
-                  
-                  {/* Content */}
-                  <div className="p-4 flex flex-col gap-2">
-                    {manualsLinks.map((manual) => {
-                      const isActive = pathname === manual.href
-                      return (
-                        <Link
-                          key={manual.href}
-                          href={manual.href}
-                          className={`group relative px-4 py-3 rounded-xl transition-all duration-200 ${
-                            isActive
-                              ? 'bg-linear-to-r from-purple-500/20 via-blue-500/20 to-indigo-500/20 text-purple-700 font-semibold shadow-lg shadow-purple-200/50 border-2 border-purple-300/60'
-                              : 'text-gray-700 hover:bg-linear-to-r hover:from-purple-50 hover:via-blue-50 hover:to-indigo-50 hover:text-purple-600 hover:shadow-md border border-gray-200/50 hover:border-purple-200/70'
-                          }`}
-                        >
-                          {/* Active indicator */}
-                          {isActive && (
-                            <span className="absolute left-0 top-0 bottom-0 w-1.5 bg-linear-to-b from-purple-500 via-blue-500 to-indigo-500 rounded-r-full"></span>
-                          )}
-                          
-                          {/* Content */}
-                          <div className="relative z-10 flex items-center gap-3">
-                            <span className="text-xl shrink-0">{manual.icon}</span>
-                            <span className="text-sm font-medium leading-snug flex-1">
-                              {manual.label}
-                            </span>
-                            
-                            {/* Hover arrow */}
-                            <svg
-                              className={`w-4 h-4 text-purple-400 opacity-0 group-hover:opacity-100 transition-all duration-200 transform group-hover:translate-x-0.5 shrink-0 ${
-                                isActive ? 'opacity-100' : ''
-                              }`}
-                              fill="none"
-                              stroke="currentColor"
-                              viewBox="0 0 24 24"
-                            >
-                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                            </svg>
-                          </div>
-                        </Link>
-                      )
-                    })}
-                  </div>
-                  
-                  {/* Footer */}
-                  <div className={dropdownFooterClass}>
-                    <Link
-                      href="/manuals"
-                      onClick={() => setIsManualsDropdownOpen(false)}
-                      className="text-xs font-semibold text-purple-600 hover:text-purple-700 flex items-center gap-2 group justify-center"
-                    >
-                      <span>View All Manuals</span>
-                      <svg className="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
-                    </Link>
-                  </div>
-                </DropdownShell>
-              )}
-            </div>
-
-            
-
-            {/* Circulars Link */}
-            <Link href="/circulars" className={desktopNavPillClass(pathname.startsWith('/circulars'))}>
-              Circulars
-            </Link>
 
             {/* Topics Dropdown */}
             <div 
@@ -618,14 +522,14 @@ const Navbar = ({ user = null }: NavbarProps) => {
               )}
             </div>
 
-            {/* AOM Tests Dropdown */}
+            {/* Tests Dropdown */}
             <div
               className="relative group"
               onMouseEnter={() => setIsAomTestsDropdownOpen(true)}
               onMouseLeave={() => setIsAomTestsDropdownOpen(false)}
             >
               <Link href="/aom-tests" className={desktopNavPillClass(pathname.startsWith('/aom-tests'))}>
-                AOM Tests
+                Tests
                 <Chevron open={isAomTestsDropdownOpen} />
               </Link>
 
@@ -635,7 +539,7 @@ const Navbar = ({ user = null }: NavbarProps) => {
                     <div className="flex items-center justify-between">
                       <h3 className="flex items-center gap-2 text-sm font-bold tracking-wider text-gray-700 uppercase">
                         <span className="h-1.5 w-1.5 rounded-full bg-linear-to-r from-purple-500 to-blue-500"></span>
-                        AOM Tests
+                        Tests
                       </h3>
                       <span className="text-xs font-medium text-gray-500">{aomTestsLinks.length} Tests</span>
                     </div>
@@ -682,7 +586,7 @@ const Navbar = ({ user = null }: NavbarProps) => {
                       onClick={() => setIsAomTestsDropdownOpen(false)}
                       className="group flex items-center justify-center gap-2 text-xs font-semibold text-purple-600 hover:text-purple-700"
                     >
-                      <span>View All AOM Tests</span>
+                      <span>View All Tests</span>
                       <svg
                         className="h-3.5 w-3.5 transform transition-transform duration-200 group-hover:translate-x-1"
                         fill="none"
@@ -850,13 +754,22 @@ const Navbar = ({ user = null }: NavbarProps) => {
               <span>Syllabus</span>
             </Link>
 
+            {/* Circulars Link */}
+            <Link
+              href="/circulars"
+              onClick={() => setIsMobileMenuOpen(false)}
+              className={mobileNavItemClass(pathname.startsWith('/circulars'))}
+            >
+              <span>Circulars</span>
+            </Link>
+
             {/* Acts Link with Accordion */}
             <div>
               <button
                 onClick={() => setIsActsDropdownOpen(!isActsDropdownOpen)}
                 className={mobileNavItemClass(pathname.startsWith('/acts'))}
               >
-                <span>Acts & Rules</span>
+                <span>Acts</span>
                 <Chevron open={isActsDropdownOpen} className="h-5 w-5" />
               </button>
               
@@ -886,55 +799,6 @@ const Navbar = ({ user = null }: NavbarProps) => {
                 </div>
               </div>
             </div>
-
-            {/* Manuals Link with Accordion */}
-            <div>
-              <button
-                onClick={() => setIsManualsDropdownOpen(!isManualsDropdownOpen)}
-                className={mobileNavItemClass(pathname.startsWith('/manuals'))}
-              >
-                <span>Manuals</span>
-                <Chevron open={isManualsDropdownOpen} className="h-5 w-5" />
-              </button>
-              
-              {/* Mobile Manuals Dropdown */}
-              <div
-                className={`overflow-y-auto transition-all duration-300 ease-in-out ${
-                  isManualsDropdownOpen ? 'max-h-100 opacity-100 mt-2' : 'max-h-0 opacity-0'
-                }`}
-              >
-                <div className="flex flex-col space-y-1 pl-4">
-                  {manualsLinks.map((manual) => {
-                    const isActive = pathname === manual.href
-                    return (
-                      <Link
-                        key={manual.href}
-                        href={manual.href}
-                        onClick={() => {
-                          setIsMobileMenuOpen(false)
-                          setIsManualsDropdownOpen(false)
-                        }}
-                        className={`${mobileChildLinkClass(isActive)} flex items-center gap-2`}
-                      >
-                        <span>{manual.icon}</span>
-                        <span>{manual.label}</span>
-                      </Link>
-                    )
-                  })}
-                </div>
-              </div>
-            </div>
-
-            
-
-            {/* Circulars Link */}
-            <Link
-              href="/circulars"
-              onClick={() => setIsMobileMenuOpen(false)}
-              className={mobileNavItemClass(pathname.startsWith('/circulars'))}
-            >
-              <span>Circulars</span>
-            </Link>
 
             {/* Topics Link with Accordion */}
             <div>
@@ -1021,7 +885,7 @@ const Navbar = ({ user = null }: NavbarProps) => {
                 onClick={() => setIsAomTestsDropdownOpen(!isAomTestsDropdownOpen)}
                 className={mobileNavItemClass(pathname.startsWith('/aom-tests'))}
               >
-                <span>AOM Tests</span>
+                <span>Tests</span>
                 <Chevron open={isAomTestsDropdownOpen} className="h-5 w-5" />
               </button>
 

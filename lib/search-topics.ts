@@ -53,13 +53,6 @@ export const searchTopics: SearchTopic[] = [
       "topics accident manual Accident Inquiries Schedule Item No. 9 CRS CSO DRM DAR enquiry D+10",
   },
   {
-    href: "/manuals/accident-manual",
-    title: "Accident Manual",
-    category: "Manuals",
-    parent: "Manuals",
-    keywords: "manuals accident manual Accident Manual",
-  },
-  {
     href: "/quizzes/accident-manual",
     title: "Accident Manual",
     category: "Quizzes",
@@ -1999,13 +1992,6 @@ export const searchTopics: SearchTopic[] = [
       "topics operating material block working Block Working line block power block integrated block shadow block TTM OHE",
   },
   {
-    href: "/manuals/block-working-manual",
-    title: "Block Working Manual",
-    category: "Manuals",
-    parent: "Manuals",
-    keywords: "manuals block working manual Block Working Manual",
-  },
-  {
     href: "/quizzes/block-working-manual",
     title: "Block Working Manual",
     category: "Quizzes",
@@ -2078,6 +2064,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness sports boxing Boxing",
   },
   {
+    href: "/topics/working-time-table/brake-continuity-test",
+    title: "Brake Continuity Test",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table Brake Continuity Test RDSO MC/AB BPC BP FP SLR A-9 RELAESE",
+  },
+  {
     href: "/topics/professional-subject/brake-feel-test-and-brake-power-test",
     title: "Brake Feel Test and Brake Power Test",
     category: "Study Topics",
@@ -2135,6 +2129,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Operating Material",
     keywords: "topics operating material cancel last signal Cancel Last Signal Cancel Last Signal cancel last signal",
+  },
+  {
+    href: "/topics/working-time-table/carrying-capacity-routes",
+    title: "Carrying Capacity Routes",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table Carrying Capacity Routes CC+8+2t CC+6+2t CTE/SC 5567.914 85.23 S.C.Railway",
   },
   {
     href: "/quizzes/establishment-rules/railway-servants-leave-rules-1949/casual-leave",
@@ -2660,6 +2662,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes financial rules demands Demands grants railway budget",
   },
   {
+    href: "/topics/working-time-table/departmental-material-trains",
+    title: "DEPARTMENTAL MATERIAL TRAINS (DMTs)",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table DEPARTMENTAL MATERIAL TRAINS DMTs DMT BOBYN JPO TMLP IRPWM ballast",
+  },
+  {
     href: "/topics/operating-material/departure-of-a-train-from-non-signalled-line",
     title: "Departure of a Train from Non-Signalled Line",
     category: "Study Topics",
@@ -2681,6 +2691,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Operating Material",
     keywords: "topics operating material despatch signals Despatch Signals Starter Advanced starter",
+  },
+  {
+    href: "/topics/working-time-table/detention-cost-of-rolling-stock",
+    title: "Detention Cost of Rolling Stock",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table Detention Cost of Rolling Stock WDM-2 WDG-3A WDG-4 WDM-3D WAP-7 WAM-4 WAG-9 BCN BOXN BCNHL BTPN",
   },
   {
     href: "/topics/operating-material/detonating-signals",
@@ -2867,6 +2885,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Information Technology Apps",
     keywords: "topics information technology apps ewss EWSS E-Working Software Solution (EWSS)",
+  },
+  {
+    href: "/topics/working-time-table/electric-locomotive-axle-loads",
+    title: "Electric Locomotive Axle Loads",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table Electric Locomotive Axle Loads WAM4 WAG5 WAG7 WAP1 WAP4 WAP5 WAP7 WAG 9 WAG 12B WCAM 3 WAG C3 Tonnes",
   },
   {
     href: "/topics/indian-railways-operating-manual/electric-locomotive-features",
@@ -3124,6 +3150,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Information Technology Apps",
     keywords: "topics information technology apps fois FOIS Freight Operations Information System (FOIS)",
+  },
+  {
+    href: "/topics/working-time-table/freight-train-examination",
+    title: "FREIGHT TRAIN EXAMINATION",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table FREIGHT TRAIN EXAMINATION RDM BPA SNF BZA GY PAU NLPD NZB RJY BTCS KVR",
   },
   {
     href: "/topics/aom-special/general-subsidiary-rules-appendix",
@@ -5904,6 +5938,22 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness states information haryana Haryana",
   },
   {
+    href: "/topics/working-time-table/haulage-of-dead-locomotives",
+    title: "Haulage of Dead Locomotives",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table Haulage of Dead Locomotives Duranto RDSO KZJ S.C.Railway MU2B piped vehicle",
+  },
+  {
+    href: "/topics/working-time-table/head-on-generation",
+    title: "Head on Generation",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table Head on Generation HOG EOG BLHO LSHO HOTEL LWSCNPP LWSPP LSLRDPP PUSH PULL",
+  },
+  {
     href: "/general-awareness/states-information/himachal-pradesh",
     title: "Himachal Pradesh",
     category: "General Awareness",
@@ -6150,13 +6200,6 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics",
     keywords: "topics indian railways operating manual Indian Railways Operating Manual track machines Track Machines",
-  },
-  {
-    href: "/manuals/indian-railways-operating-manual",
-    title: "Indian Railways Operating Manual",
-    category: "Manuals",
-    parent: "Manuals",
-    keywords: "manuals indian railways operating manual Indian Railways Operating Manual",
   },
   {
     href: "/acts/industrial-disputes-act-1947",
@@ -6547,13 +6590,6 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness states information manipur Manipur",
   },
   {
-    href: "/manuals",
-    title: "Manuals",
-    category: "Manuals",
-    parent: "Manuals",
-    keywords: "manuals Manuals",
-  },
-  {
     href: "/general-awareness/important-days/march",
     title: "March",
     category: "General Awareness",
@@ -6584,11 +6620,11 @@ export const searchTopics: SearchTopic[] = [
       "topics operating material marshalling Marshalling APPENDIX VIII explosives petroleum dead engines SLR saloons",
   },
   {
-    href: "/topics/master-circulars",
+    href: "/topics/establishment-rules/master-circulars",
     title: "Master Circulars",
     category: "Study Topics",
-    parent: "Topics",
-    keywords: "topics master circulars Master Circulars",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules master circulars Master Circulars",
   },
   {
     href: "/topics/operating-material/material-train",
@@ -11814,6 +11850,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material stop signals Stop Signals Reception Despatch Other",
   },
   {
+    href: "/topics/working-time-table/stoppage-cost-of-goods-express-coaching-trains",
+    title: "Stoppage Cost of Goods Express Coaching Trains",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table Stoppage Cost of Goods Express Coaching Trains Rajdhani Shatabdi Duronto Superfast Mail Double Stack freight",
+  },
+  {
     href: "/quizzes/financial-rules/stores-materials",
     title: "Stores & Materials",
     category: "Quizzes",
@@ -12129,6 +12173,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness states information tripura Tripura",
   },
   {
+    href: "/topics/working-time-table/twin-pipe-brake-system",
+    title: "Twin Pipe Brake System",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table Twin Pipe Brake System FP TP FOIS BPC GDR RDSO adopter kg/cm2",
+  },
+  {
     href: "/topics/financial-rules/two-packet-tender-system",
     title: "Two Packet Tender System",
     category: "Study Topics",
@@ -12276,6 +12328,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material warner signal Warner Signal GR 3.06 semaphore fish-tailed",
   },
   {
+    href: "/topics/working-time-table/weighbridges",
+    title: "WEIGHBRIDGES",
+    category: "Study Topics",
+    parent: "Topics › Working Time Table",
+    keywords:
+      "topics working time table WEIGHBRIDGES Electronic Rajahmundry Bitragunta Guntakal west Nadikudi parcel van #001",
+  },
+  {
     href: "/general-awareness/sports/weightlifting",
     title: "Weightlifting",
     category: "General Awareness",
@@ -12363,13 +12423,6 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Indian Railways Operating Manual",
     keywords:
       "topics indian railways operating manual WORKING OF TRAINS General Examination of Trains Classification of Trains Train Ordering Train Preparation certificate of competency feel test CTNL SR.DOM",
-  },
-  {
-    href: "/manuals/working-time-table",
-    title: "Working Time Table (WTT)",
-    category: "Manuals",
-    parent: "Manuals",
-    keywords: "manuals working time table Working Time Table (WTT)",
   },
   {
     href: "/topics/operating-material/working-time-table",
