@@ -21,20 +21,6 @@ const topics = [
     description: 'Practice Accidents Classification questions in exam mode',
   },
   {
-    href: '/quizzes/professional-subject/authority-forms',
-    title: 'Authority Forms',
-    icon: '📄',
-    color: 'from-sky-500 to-blue-600',
-    description: 'Practice Authority Forms questions in exam mode',
-  },
-  {
-    href: '/quizzes/professional-subject/authorization-permissions',
-    title: 'Authorization Permissions',
-    icon: '✅',
-    color: 'from-emerald-500 to-teal-600',
-    description: 'Practice Authorization Permissions questions in exam mode',
-  },
-  {
     href: '/quizzes/professional-subject/bell-whistle-codes',
     title: 'Bell Whistle Codes',
     icon: '🔔',
@@ -63,25 +49,11 @@ const topics = [
     description: 'Practice Dedicated Freight Corridors questions in exam mode',
   },
   {
-    href: '/quizzes/professional-subject/distance-wise',
-    title: 'Distance Wise',
-    icon: '📏',
-    color: 'from-cyan-500 to-sky-600',
-    description: 'Practice Distance Wise questions in exam mode',
-  },
-  {
     href: '/quizzes/professional-subject/gati-shakti-cargo-terminal',
     title: 'Gati Shakti Cargo Terminal',
     icon: '🏗️',
     color: 'from-lime-500 to-green-600',
     description: 'Practice Gati Shakti Cargo Terminal questions in exam mode',
-  },
-  {
-    href: '/quizzes/professional-subject/gradients-wise',
-    title: 'Gradients Wise',
-    icon: '📐',
-    color: 'from-teal-500 to-emerald-600',
-    description: 'Practice Gradients Wise questions in exam mode',
   },
   {
     href: '/quizzes/professional-subject/indian-railway-act-1989',
@@ -119,13 +91,6 @@ const topics = [
     description: 'Practice National Rail Plan questions in exam mode',
   },
   {
-    href: '/quizzes/professional-subject/numbers-wise',
-    title: 'Numbers Wise',
-    icon: '🔢',
-    color: 'from-blue-500 to-indigo-600',
-    description: 'Practice Numbers Wise questions in exam mode',
-  },
-  {
     href: '/quizzes/professional-subject/operating-statistics',
     title: 'Operating Statistics',
     icon: '📊',
@@ -138,13 +103,6 @@ const topics = [
     icon: '📦',
     color: 'from-amber-500 to-yellow-600',
     description: 'Practice Over Dimensional Consignment questions in exam mode',
-  },
-  {
-    href: '/quizzes/professional-subject/percentage-wise',
-    title: 'Percentage Wise',
-    icon: '📈',
-    color: 'from-purple-500 to-violet-600',
-    description: 'Practice Percentage Wise questions in exam mode',
   },
   {
     href: '/quizzes/professional-subject/preferential-traffic-order',
@@ -168,25 +126,11 @@ const topics = [
     description: 'Practice Registers Records Preserved questions in exam mode',
   },
   {
-    href: '/quizzes/professional-subject/speed-restrictions',
-    title: 'Speed Restrictions',
-    icon: '🚦',
-    color: 'from-red-500 to-orange-600',
-    description: 'Practice Speed Restrictions questions in exam mode',
-  },
-  {
     href: '/quizzes/professional-subject/station-working-rules',
     title: 'Station Working Rules',
     icon: '🚉',
     color: 'from-blue-500 to-cyan-600',
     description: 'Practice Station Working Rules questions in exam mode',
-  },
-  {
-    href: '/quizzes/professional-subject/timings-wise',
-    title: 'Timings Wise',
-    icon: '⏱️',
-    color: 'from-sky-500 to-indigo-600',
-    description: 'Practice Timings Wise questions in exam mode',
   },
   {
     href: '/quizzes/professional-subject/wagon-turn-round',
@@ -201,13 +145,6 @@ const topics = [
     icon: '🚚',
     color: 'from-orange-600 to-amber-700',
     description: 'Practice Wagons Data questions in exam mode',
-  },
-  {
-    href: '/quizzes/professional-subject/years-wise',
-    title: 'Years Wise',
-    icon: '📅',
-    color: 'from-violet-500 to-indigo-600',
-    description: 'Practice Years Wise questions in exam mode',
   },
 ]
 
@@ -261,7 +198,7 @@ const ProfessionalSubjectPage = () => {
                         {topic.description}
                       </p>
 
-                      <QuizAttemptFooter href={topic.href} colorClass={topic.color} idleLabel="Start Quiz" />
+                      <QuizAttemptFooter href={topic.href} colorClass={topic.color} />
                     </div>
                   </div>
                 </div>

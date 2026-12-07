@@ -550,6 +550,50 @@ export const accidentManualQuizzes = {
         correct: 2,
         explanation: "3 months is the correct answer.",
       },
+      {
+        question: "Regarding the duration and interval of accident siren calls, which of the following is CORRECT?",
+        options: [
+          "Long – 30 seconds; Short – 10 seconds; Interval – 30 seconds; Minimum 2 calls.",
+          "Long – 30 seconds; Short – 05 seconds; Interval – 30 seconds; Minimum 3 calls.",
+          "Long – 60 seconds; Short – 05 seconds; Interval – 15 seconds; Minimum 3 calls.",
+          "Long – 30 seconds; Short – 05 seconds; Interval – 60 seconds; Minimum 2 calls."
+        ],
+        correct: 1,
+        explanation: "Correct Answer: B) Long – 30 seconds; Short – 05 seconds; Interval – 30 seconds; Minimum 3 calls."
+      },
+      {
+        question: "The Accident Warning tumbler switch becomes defective during an emergency. What action should be taken to give the prescribed emergency call?",
+        options: [
+          "Wait until the Electrical Department repairs the tumbler switch.",
+          "Sound the engine whistle immediately, irrespective of siren availability.",
+          "Manually operate the Test Push check switch using the prescribed siren codes.",
+          "Give only one continuous blast through the Test Push switch."
+        ],
+        correct: 2,
+        explanation: "Correct Answer: C) Manually operate the Test Push check switch using the prescribed siren codes."
+      },
+      {
+        question: "In case of an accident, who is responsible for giving the emergency call in the division, and what is the expected action of nominated staff upon hearing it?",
+        options: [
+          "Sr. DSO; staff should report after receiving written instructions.",
+          "Station Master of the nearest station; staff should wait for confirmation from Control.",
+          "Dy. Chief Controller (Punctuality) on duty in divisional control; nominated staff must immediately take up their assigned positions and duties.",
+          "DRM; staff should assemble at the divisional headquarters."
+        ],
+        correct: 2,
+        explanation: "Correct Answer: C) Dy. Chief Controller (Punctuality) on duty in divisional control is responsible for giving the emergency call, and nominated staff must immediately take up their assigned positions and duties."
+      },
+      {
+        question: "If the long-range electric siren is out of order, which alternative is prescribed?",
+        options: [
+          "Telephone call only",
+          "Engine whistle using the same codes",
+          "One continuous hooter",
+          "Wait for repair"
+        ],
+        correct: 1,
+        explanation: "Correct Answer: B) Engine whistle using the same prescribed siren codes."
+      }
     ],
     'chapter-7': [
       {
@@ -2746,7 +2790,36 @@ export const accidentManualQuizzes = {
         ],
         "correct": 3,
         "explanation": "Reduction to a lower grade for a period of 02 years"
-      }
+      },
+
+
+
+
+
+
+      {
+        question: "When a train is stopped between stations on account of accident, failure, obstruction or other exceptional cuase, and the Loco Pilot finds that his train cannot proceed, he shall apprise the Guard of the fact by sounding the ______",
+        options: [
+            "Two short",
+            "Three short",
+            "Four short",
+            "Two short one long"
+        ],
+        correct: 2,
+        explanation: "Four short is the correct answer.",
+    },
+    {
+      question: 'Charges collected by Railways from container train operators for moving their wagons on Indian Railway network is __________.',
+      options: ['Freight charges', 'Haulage charges', 'Operating charges', 'Track access charges'],
+      correct: 1,
+      explanation: 'Charges collected by Railways from container train operators for moving their wagons on Indian Railway network is Haulage charges.',
+  },
+  {
+      question: 'Which organization handles booking of Full Tariff Rate (FTR) trains?',
+      options: ['IRCTC', 'IRFC', 'RVNL', 'CONCOR'],
+      correct: 0,
+      explanation: 'IRCTC (Indian Railway Catering and Tourism Corporation) handles booking of Full Tariff Rate (FTR) trains.',
+  },
     ]
   },
 };

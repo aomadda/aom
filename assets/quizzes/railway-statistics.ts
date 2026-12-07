@@ -123,6 +123,36 @@ export const railwayStatisticsQuizzes = {
                 correct: 3,
                 explanation: "The total number of Originating Passengers (in million) of Indian Railways for 2024-25 was 7293"
             },
+            {
+                question: "As on 31st March 2025, the total carrying capacity of Indian Railway (all gauges) in million tonnes is __________.",
+                options: ["19.65", "21.05", "21.50", "22.00"],
+                correct: 1,
+                explanation: "As on 31st March 2025, the total carrying capacity of Indian Railway (all gauges) in million tonnes is 21.05.",
+            },
+            {
+                question: "The Wagon Kilometer per Wagon Day (BG) of Indian Railway for 2024-25 was __________.",
+                options: ["176", "192", "208", "224"],
+                correct: 0,
+                explanation: "The Wagon Kilometer per Wagon Day (BG) of Indian Railway for 2024-25 was 176.",
+            },
+            {
+                question: "The Average Speed of Goods Train (BG) in kmph for all traction of Indian Railway for 2024-25 was __________.",
+                options: ["23.4", "24.5", "25.3", "26.2"],
+                correct: 0,
+                explanation: "The Average Speed of Goods Train (BG) in kmph for all traction of Indian Railway for 2024-25 was 23.4.",
+            },
+            {
+                question: "Operating Ratio of Indian Railway for 2024-25 was __________.",
+                options: ["94.5", "95.5", "96.5", "98.2"],
+                correct: 3,
+                explanation: "Operating Ratio of Indian Railway for 2024-25 was 98.2.",
+            },
+            {
+                question: 'In operating statistics, which of the following is a fundamental unit?',
+                options: ['Distance', 'Service', 'Wagon kilometer', 'Net tonne Kilometer per wagon day'],
+                correct: 2,
+                explanation: 'In operating statistics, Wagon kilometer is a fundamental unit.',
+            },
         ]
     }
 }

@@ -353,6 +353,12 @@ export const disasterManagementQuizzes = {
         correct: 3,
         explanation: 'Above very heavy rain',
       },
+      {
+        question: 'According to Disaster Management Plan, which is the nodal department for rewcue centric training of railway personnel?',
+        options: ['Engineering department', 'Mechanical department', 'Operating department', 'Safety department'],
+        correct: 1,
+        explanation: 'According to Disaster Management Plan, which is the nodal department for rewcue centric training of railway personnel is Mechanical department.',
+    },
     ],
   },
 };

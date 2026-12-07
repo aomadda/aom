@@ -2603,6 +2603,7 @@ export const generalSubsidiaryRulesQuizzes = {
         correct: 0,
         explanation: "brake-vans, is the correct answer.  Reference -GR 4.23 ",
       },
+      
       {
         question: "Provision of attaching ______ is not compulsory for rail cars, light engine or light engines coupled together",
         options: [
@@ -4664,6 +4665,175 @@ export const generalSubsidiaryRulesQuizzes = {
         correct: 1,
         explanation: "Height gauges is the correct answer.  Reference -GR 16.11",
       },
+
+    ],
+    'chapter-17': [
+      {
+        question: "Stations where line clear may be give for a train before the line has been cleared for the reception of train within the station section are called ______ stations",
+        options: [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        correct: 1,
+        explanation: "B is the correct answer.",
+    },
+    {
+      question: "When starter and advance starter both present, then on the authority of PLCT loco pilot can pass ______",
+      options: [
+          "Only advance starter",
+          "Only starter",
+          "Both starter and advance starter",
+          "None of the above"
+      ],
+      correct: 0,
+      explanation: "Only advance starter is the correct answer.",
+  },
+  {
+    question: "In which class of station line should be kept clear up to starter for granting line clear?",
+    options: [
+        "Class A station",
+        "Class B station",
+        "Class C station",
+        "Class D station"
+    ],
+    correct: 0,
+    explanation: "Class A station is the correct answer.",
+},
+{
+  question: "As soon as the Loco Pilot comes to know that his train has met with an accident, he shall at once switch ON the ______ and switch OFF the ______",
+  options: [
+      "Head light, Flasher light",
+      "Flasher light, Head light",
+      "Head light, Marker light",
+      "Flasher light, Marker light"
+  ],
+  correct: 1,
+  explanation: "Flasher light, Head light is the correct answer.",
+},
+{
+  question: "Isolation is _______ at stations, if the speed of the train is upto 110 km/h",
+  options: [
+      "Desirable",
+      "Required",
+      "Not required",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: "Required is the correct answer.",
+},
+{
+  question: "Double distant signal is _______ at stations, if the speed of the train is upto 50 km/h",
+  options: [
+      "Desirable",
+      "Required",
+      "Not required",
+      "None of the above"
+  ],
+  correct: 2,
+  explanation: "Not required is the correct answer.",
+},
+{
+  question: "Mobile Train Radio Communication (MTRC) or LTE or any other technology is _______ at stations, if the speed of the train is upto 140 km/h",
+  options: [
+      "Desirable",
+      "Required",
+      "Not required",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "Desirable is the correct answer.",
+},
+{
+  question: "Authority To Proceed (ATP) such as TCAS, TPWS is _______ at stations, if the speed of the train is upto 160 km/h",
+  options: [
+      "Desirable",
+      "Required",
+      "Not required",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: "Required is the correct answer.",
+},
+{
+                question: "Last Vehicle Verification (LVV) is _________ at stations with centralized operation if the speed of the train is upto 110 km/h.",
+                options: ["not required", "required", "desirable", "not compulsory"],
+                correct: 1,
+                explanation: "Last Vehicle Verification (LVV) is required at stations with centralized operation if the speed of the train is upto 110 km/h.",
+            },
+            {
+              question: "Passenger Warning Board is provided in _________ signalling section.",
+              options: ["TACL", "MACL", "Both", "None of these"],
+              correct: 0,
+              explanation: "Passenger Warning Board is provided in TACL signalling section.",
+          },
+          {
+            question: "Main purpose of provision of C class station is to increase the __________",
+            options: ["Line capacity", "Station section", "Station limit", "Through put"],
+            correct: 0,
+            explanation: "Main purpose of provision of C class station is to increase the Line capacity",
+        },
+        {
+            question: "What are the minimum signals at C class station in multiple aspect signalling territory?",
+            options: ["Distant, Home", "Distant, Home, Starter", "Outer, Home", "Warner, Home"],
+            correct: 0,
+            explanation: "The minimum signals at C class station in multiple aspect signalling territory are Distant, Home",
+        },
+        {
+            question: "What are the minimum signals at B class station in multiple aspect signalling territory?",
+            options: ["Distant, Home", "Distant, Home, Starter", "Outer, Home", "Warner, Home"],
+            correct: 1,
+            explanation: "The minimum signals at B class station in multiple aspect signalling territory are Distant, Home, Starter",
+        },
+        {
+            question: "Loco Pilot lit the flasher lght during temporary single line working on double line when ________",
+            options: ["Running from right line", "Running either right line or wrong line", "Only first train running from wrong line", "All trains running from wrong line"],
+            correct: 3,
+            explanation: "Loco Pilot lit the flasher lght during temporary single line working on double line when All trains running from wrong line",
+        },
+        {
+          question: "Before commissioning, the conflicting signals are test. This test is called as __________",
+          options: ["Correspondance Test", "Cross Sheet Test", "Negative Test", "System Integrity Test"],
+          correct: 1,
+          explanation: "Before commissioning, the conflicting signals are test. This test is called as Cross Sheet Test",
+      },
+      
+      {
+          question: "Under what condition can a 'Shunting Permitted Indicator' be used to pass a Stop signal at 'ON' position?",
+          options: ["A 'Proceed Hand Signal' must also be shown at the foot of the signal", "The Loco Pilot must first receive a verbal order from the Cabin Master", "The speed must not exceed 10 kmph", "The engine must be attached to at least one wagon"],
+          correct: 0,
+          explanation: "A 'Proceed Hand Signal' must also be shown at the foot of the signal",
+      },
+      {
+        question: 'For taking OFF the Home signal, Derailing switch can substitute for signal overlap.',
+        options: ['Under approved special instructions', 'Under approved instructions', 'Under approval of PCSTE', 'With speed restriction of 50 kmph'],
+        correct: 0,
+        explanation: 'For taking OFF the Home signal, Derailing switch can substitute for signal overlap under approved special instructions.',
+    },
+    {
+        question: 'Which is vital equipment for safety of passengers coaches?',
+        options: ['Alarm chain', 'FDAS', 'Emergency window', 'All the above'],
+        correct: 3,
+        explanation: 'All the above are vital equipment for safety of passengers coaches.',
+    },
+    {
+      question: 'According to GR 4.01, when is the correct time transmitted to all the stations everyday in prescribed manner?',
+      options: ['00:00 hrs', '12:00 hrs', '16:00 hrs', '20:00 hrs'],
+      correct: 2,
+      explanation: 'According to GR 4.01, the correct time is transmitted to all the stations everyday in prescribed manner at 16:00 hrs.',
+  },
+  {
+      question: 'Which is not a function of control office?',
+      options: ['Report accident to divisional officers', 'Permit engineering blocks', 'Registration of indents for loading', 'Movement of indents for unloading'],
+      correct: 2,
+      explanation: 'Which is not a function of control office is Registration of indents for loading.',
+  },
+
+
+
+
+
     ],
   },
 };

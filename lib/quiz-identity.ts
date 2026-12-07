@@ -34,6 +34,14 @@ export function quizIdentityFromHref(href: string): QuizIdentity | null {
 
   if (parts[0] !== 'quizzes') return null
 
+  if (parts[1] === 'railway-it-applications' && parts.length === 2) {
+    return { categoryId: 'railway-it-applications', quizId: 'railway-it-applications' }
+  }
+
+  if (parts[1] === 'aom-special' && parts.length === 3) {
+    return { categoryId: 'aom-special', quizId: parts[2] }
+  }
+
   if (parts[1] === 'professional-subject' && parts.length === 3) {
     if (TOPIC_INDEXES.has(parts[2])) return null
     return { categoryId: 'professional-subject', quizId: parts[2] }

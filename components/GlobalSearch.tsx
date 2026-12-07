@@ -7,13 +7,39 @@ import { ArrowRight, Search, X } from 'lucide-react'
 
 import { abbreviationSearchTopics } from '@/lib/abbreviation-topics'
 import { definitionSearchTopics } from '@/lib/definition-topics'
-import { searchTopics } from '@/lib/search-topics'
-import { filterTopics } from '@/lib/topic-search'
+import { searchTopics, type SearchTopic } from '@/lib/search-topics'
+import { filterTopics, highlightSearchText, type SearchHighlightPart } from '@/lib/topic-search'
 
 export const GLOBAL_SEARCH_OPEN_EVENT = 'aom:open-search'
 
 export function requestOpenGlobalSearch() {
   window.dispatchEvent(new Event(GLOBAL_SEARCH_OPEN_EVENT))
+}
+
+function suggestionMeta(topic: SearchTopic) {
+  if (topic.category === 'Definitions') return 'Definitions'
+  if (topic.category === 'Abbreviations') return topic.parent
+  if (topic.parent && topic.parent !== topic.category) {
+    return `${topic.category} · ${topic.parent}`
+  }
+  return topic.category
+}
+
+function HighlightedText({ text, query }: { text: string; query: string }) {
+  const parts: SearchHighlightPart[] = highlightSearchText(text, query)
+  return (
+    <>
+      {parts.map((part, index) =>
+        part.match ? (
+          <span key={`${index}-${part.text}`} className="text-pink-500">
+            {part.text}
+          </span>
+        ) : (
+          <span key={`${index}-${part.text}`}>{part.text}</span>
+        ),
+      )}
+    </>
+  )
 }
 
 const GlobalSearch = () => {
@@ -208,7 +234,7 @@ const GlobalSearch = () => {
                           <div className="min-w-0 flex-1">
                             <div className="flex min-w-0 items-center gap-2">
                               <div className="truncate text-sm font-semibold sm:text-base">
-                                {topic.title}
+                                <HighlightedText text={topic.title} query={query} />
                               </div>
                               {topic.category === 'Abbreviations' ? (
                                 <span className="shrink-0 text-xs font-medium text-violet-600">
@@ -217,15 +243,7 @@ const GlobalSearch = () => {
                               ) : null}
                             </div>
                             <div className="mt-0.5 truncate text-xs text-slate-500 sm:text-sm">
-                              {topic.category === 'Definitions'
-                                ? 'Definitions'
-                                : topic.category === 'Abbreviations'
-                                  ? topic.parent
-                                  : `${topic.category}${
-                                      topic.parent && topic.parent !== topic.category
-                                        ? ` · ${topic.parent}`
-                                        : ''
-                                    }`}
+                              <HighlightedText text={suggestionMeta(topic)} query={query} />
                             </div>
                           </div>
                           <ArrowRight

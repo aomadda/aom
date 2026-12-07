@@ -17,6 +17,14 @@ const Quizzes = () => {
       description: 'Test your knowledge of accident investigation procedures, reporting protocols, and safety regulations'
     },
     {
+      href: '/quizzes/aom-special',
+      title: 'AOM Special',
+      icon: '✨',
+      color: 'from-fuchsia-500 to-pink-600',
+      hoverColor: 'from-fuchsia-600 to-pink-700',
+      description: 'Practice AOM Special questions on distances, timings, percentages, speed restrictions, G&SR, and station working rules'
+    },
+    {
       href: '/quizzes/block-working-manual',
       title: 'Block Working Manual',
       icon: '🔧',
@@ -112,6 +120,14 @@ const Quizzes = () => {
       color: 'from-pink-500 to-rose-600',
       hoverColor: 'from-pink-600 to-rose-700',
       description: 'Test your general knowledge about Indian Railways, history, facts, and railway infrastructure'
+    },
+    {
+      href: '/quizzes/railway-it-applications',
+      title: 'Railway IT Applications',
+      icon: '💻',
+      color: 'from-indigo-500 to-violet-600',
+      hoverColor: 'from-indigo-600 to-violet-700',
+      description: 'Practice questions on ICMS, UMID, COFMOW weighbridges, and other railway IT applications'
     },
     {
       href: '/quizzes/railway-statistics',
@@ -226,7 +242,7 @@ const Quizzes = () => {
                         href={quiz.href}
                         className={`inline-flex items-center text-sm font-bold bg-linear-to-r ${quiz.color} bg-clip-text text-transparent`}
                       >
-                        Start Quiz
+                        Open Quiz
                         <svg
                           className="ml-2 w-4 h-4"
                           fill="none"

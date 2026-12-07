@@ -97,7 +97,7 @@ function OpenLabel({ colorClass, label }: { colorClass: string; label: string })
 export default function QuizAttemptFooter({
   href,
   colorClass,
-  idleLabel = 'Open test',
+  idleLabel = 'Open Quiz',
   resultQuery = 'view=answer-key',
   linkIdle = true,
 }: {

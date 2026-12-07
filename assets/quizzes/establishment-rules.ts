@@ -4,13 +4,7 @@ export const establishmentRulesQuizzes = {
 
         
 "miscelaneous": [
-  {
-    question:
-      "What mandatory details are required for an emaployee to register on the UMID portal?",
-    options: ["Aadhar & PF/PPO", "PF/PPO & DOB", "Railway ID and PF", "Any Government Issued ID"],
-    correct: 1,
-    explanation: "PF/PPO & DOB is the correct answer.",
-  },
+  
   
 
   
@@ -24,13 +18,7 @@ export const establishmentRulesQuizzes = {
   
   
   
-  {
-    question:
-      "Which part of Model SOP 2018 contains provision of Establishment matter?",
-    options: ["Part C", "Part D", "Part E", "Part F"],
-    correct: 3,
-    explanation: "Part F is the correct answer.",
-  },
+ 
   
   
   
@@ -58,13 +46,7 @@ export const establishmentRulesQuizzes = {
   
   
   
-  {
-    question:
-      "Own request transfers, if NOC issued shall have a validity of ______ for relase of the staff",
-    options: ["6 months", "12 months", "18 months", "24 months"],
-    correct: 1,
-    explanation: "12 months is the correct answer.",
-  },
+  
   
   
   

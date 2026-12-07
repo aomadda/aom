@@ -394,5 +394,17 @@ export const gatiShaktiCargoTerminal = {
     correct: 1,
     explanation: "10 years.",
   },
+  {
+    question: "Under what condition is a GCTO entitled to a 10% freight discount as reimbursement for capital lost?",
+    options: ["If the GCTO opts to bear the cost of CUF normally borne by Railways", "If the GCT is located entirely on Non-Railway land", "If the handle more than 2 million tonnes of cargo annually", "If the GCTO provides their own rollig stock for all operators"],
+    correct: 0,
+    explanation: "If the GCTO opts to bear the cost of CUF normally borne by Railways",
+},
+{
+    question: "In case of theft of any railway asset on Non-Railway land or Railway land leased/lecensed to GCTO, the maintenance of which is with Railway, the cost of such restoration shall be borne by __________",
+    options: ["GCTO", "Railway", "Both", "None of these"],
+    correct: 0,
+    explanation: "In case of theft of any railway asset on Non-Railway land or Railway land leased/lecensed to GCTO, the maintenance of which is with Railway, the cost of such restoration shall be borne by GCTO.",
+},
 ],
 }

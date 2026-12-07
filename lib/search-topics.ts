@@ -1654,6 +1654,14 @@ export const searchTopics: SearchTopic[] = [
       "aom tests aom professional subject tests AOM Professional Subject Tests operating G&SR manuals signalling",
   },
   {
+    href: "/quizzes/aom-special",
+    title: "AOM Special",
+    category: "Quizzes",
+    parent: "Quizzes",
+    keywords:
+      "quizzes aom special AOM Special distances timings percentages G&SR SWR speed restrictions exam",
+  },
+  {
     href: "/topics/aom-special",
     title: "AOM Special",
     category: "Study Topics",
@@ -1767,11 +1775,11 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material authorities issued to loco pilot and guard in automatic block system Authorities Issued to Loco Pilot and Guard in Automatic Block System IX Authoritiesissued to Loco Pilot and Guard in Automatic Block system automatic block T/806 semi-automatic shunt key private number",
   },
   {
-    href: "/quizzes/professional-subject/authority-forms",
+    href: "/quizzes/aom-special/authority-forms",
     title: "Authority Forms",
     category: "Quizzes",
-    parent: "Quizzes › Professional Subject",
-    keywords: "quizzes professional subject authority forms Authority Forms",
+    parent: "Quizzes › AOM Special",
+    keywords: "quizzes aom special authority forms Authority Forms written authority paper line clear",
   },
   {
     href: "/topics/operating-material/authority-to-proceed",
@@ -1789,11 +1797,11 @@ export const searchTopics: SearchTopic[] = [
       "topics block working manual Authority to proceed G.R. 14.08 token Paper Line Clear Ticket S.R. 6.02 single line",
   },
   {
-    href: "/quizzes/professional-subject/authorization-permissions",
+    href: "/quizzes/aom-special/authorization-permissions",
     title: "Authorization Permissions",
     category: "Quizzes",
-    parent: "Quizzes › Professional Subject",
-    keywords: "quizzes professional subject authorization permissions Authorization Permissions",
+    parent: "Quizzes › AOM Special",
+    keywords: "quizzes aom special authorization permissions Authorization Permissions sanction authorise permit",
   },
   {
     href: "/topics/operating-material/automatic-block-system",
@@ -2828,11 +2836,11 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material disconnection reconnection Disconnection and Reconnection SR 3.51.6 APP XIII T.351",
   },
   {
-    href: "/quizzes/professional-subject/distance-wise",
+    href: "/quizzes/aom-special/distance-wise",
     title: "Distance Wise",
     category: "Quizzes",
-    parent: "Quizzes › Professional Subject",
-    keywords: "quizzes professional subject distance wise Distance Wise",
+    parent: "Quizzes › AOM Special",
+    keywords: "quizzes aom special distance wise Distance Wise Distances clearance ODC detonators signal overlap",
   },
   {
     href: "/topics/aom-special/distance-wise",
@@ -5895,11 +5903,11 @@ export const searchTopics: SearchTopic[] = [
     keywords: "acts general and subsidiary rules general rules GR 9.16 Illustrative diagrams Chapter IX - THE AUTOMATIC BLOCK SYSTEM",
   },
   {
-    href: "/quizzes/professional-subject/gradients-wise",
+    href: "/quizzes/aom-special/gradients-wise",
     title: "Gradients Wise",
     category: "Quizzes",
-    parent: "Quizzes › Professional Subject",
-    keywords: "quizzes professional subject gradients wise Gradients Wise",
+    parent: "Quizzes › AOM Special",
+    keywords: "quizzes aom special gradients wise Gradients Wise steep gradient shunting roller bearings",
   },
   {
     href: "/topics/accident-manual/guard-of-the-train-involved-in-accident",
@@ -6831,11 +6839,11 @@ export const searchTopics: SearchTopic[] = [
   },
   {
     href: "/topics/indian-railways-operating-manual/registers-and-records-preservation-period",
-    title: "Normal period for which Station Operating Registers and Records are required to be preserved",
+    title: "Registers and Records Preservation Period",
     category: "Study Topics",
     parent: "Topics › Indian Railways Operating Manual",
     keywords:
-      "topics indian railways operating manual registers and records preservation period Normal period for which Station Operating Registers and Records are required to be preserved Muster Roll Caution order Wagon Exchange Permanent Record Local Orders to be issued by DRM",
+      "Registers and Records Preservation Period R&R Preservation Period Normal period for which Station Operating Registers and Records are required to be preserved Muster Roll Caution order Wagon Exchange Permanent Record Local Orders to be issued by DRM",
   },
   {
     href: "/general-awareness/world-information/north-american-countries",
@@ -6852,11 +6860,11 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness important days november November",
   },
   {
-    href: "/quizzes/professional-subject/numbers-wise",
+    href: "/quizzes/aom-special/numbers-wise",
     title: "Numbers Wise",
     category: "Quizzes",
-    parent: "Quizzes › Professional Subject",
-    keywords: "quizzes professional subject numbers wise Numbers Wise",
+    parent: "Quizzes › AOM Special",
+    keywords: "quizzes aom special numbers wise Numbers Wise wagon limits dead engines",
   },
   {
     href: "/topics/aom-special/numbers-wise",
@@ -7388,11 +7396,11 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness awards peace service awards Peace Service Awards",
   },
   {
-    href: "/quizzes/professional-subject/percentage-wise",
+    href: "/quizzes/aom-special/percentage-wise",
     title: "Percentage Wise",
     category: "Quizzes",
-    parent: "Quizzes › Professional Subject",
-    keywords: "quizzes professional subject percentage wise Percentage Wise",
+    parent: "Quizzes › AOM Special",
+    keywords: "quizzes aom special percentage wise Percentage Wise brake power allowances",
   },
   {
     href: "/topics/aom-special/percentage-wise",
@@ -8022,6 +8030,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Quizzes",
     parent: "Quizzes › Railway GK",
     keywords: "quizzes railway gk chapter 7 Railway GK Chapter 7 exam",
+  },
+  {
+    href: "/quizzes/railway-it-applications",
+    title: "Railway IT Applications",
+    category: "Quizzes",
+    parent: "Quizzes",
+    keywords:
+      "quizzes railway it applications Railway IT Applications ICMS UMID COFMOW PAM weighbridge detention code",
   },
   {
     href: "/quizzes/establishment-rules/railway-online-services",
@@ -11660,11 +11676,11 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes establishment rules railway servants pass rules 1986 special pass Special Pass",
   },
   {
-    href: "/quizzes/professional-subject/speed-restrictions",
+    href: "/quizzes/aom-special/speed-restrictions",
     title: "Speed Restrictions",
     category: "Quizzes",
-    parent: "Quizzes › Professional Subject",
-    keywords: "quizzes professional subject speed restrictions Speed Restrictions",
+    parent: "Quizzes › AOM Special",
+    keywords: "quizzes aom special speed restrictions Speed Restrictions TSR PSR caution",
   },
   {
     href: "/topics/aom-special/speed-restrictions",
@@ -12020,11 +12036,11 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness tiger reserves Tiger Reserves",
   },
   {
-    href: "/quizzes/professional-subject/timings-wise",
+    href: "/quizzes/aom-special/timings-wise",
     title: "Timings Wise",
     category: "Quizzes",
-    parent: "Quizzes › Professional Subject",
-    keywords: "quizzes professional subject timings wise Timings Wise",
+    parent: "Quizzes › AOM Special",
+    keywords: "quizzes aom special timings wise Timings Wise time limits notice validity",
   },
   {
     href: "/topics/aom-special/timings-wise",
@@ -12476,11 +12492,11 @@ export const searchTopics: SearchTopic[] = [
       "quizzes establishment rules railway servants pass rules 1986 year ending pass pto Year Ending Pass / PTO",
   },
   {
-    href: "/quizzes/professional-subject/years-wise",
+    href: "/quizzes/aom-special/years-wise",
     title: "Years Wise",
     category: "Quizzes",
-    parent: "Quizzes › Professional Subject",
-    keywords: "quizzes professional subject years wise Years Wise",
+    parent: "Quizzes › AOM Special",
+    keywords: "quizzes aom special years wise Years Wise acts rules timelines",
   },
   {
     href: "/topics/aom-special/years-wise",

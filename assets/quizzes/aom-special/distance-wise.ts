@@ -1,0 +1,91 @@
+export const distanceWise = {
+    "distance-wise":
+[
+  
+  
+{
+    question: "During movement of Tower Wagons in a group in a block section, these Tower Wagons to maintain a minimum clear distance of ______ from each other.",
+    options: [
+        "50 m",
+        "100 m",
+        "150 m",
+        "250 m"
+    ],
+    correct: 3,
+    explanation: "250 m is the correct answer.",
+},
+{
+    question: "During accident in absolute block system, when the Guard is recladded from the protection site in rear of the train , he shall pick up the detonator/detonators placed at ______ while returning back.",
+    options: [
+        "600 meters",
+        "1200 meters",
+        "600 meters, 1200 meters, 1210 meters, 1220 meters",
+        "1200 meters, 1210 meters, 1220 meters"
+    ],
+    correct: 0,
+    explanation: "600 metersis the correct answer.",
+},
+{
+    question: "The service breaking distance for a train formation with WAG7 + 59 BOX wagon loaded when running at a speed of 100 km/h is ______",
+    options: [
+        "1205 meters",
+        "1308 meters",
+        "1404 meters",
+        "1508 meters"
+    ],
+    correct: 2,
+    explanation: "1404 meters is the correct answer.",
+},
+{
+    question: "At a \"A\" class station distance to be kept free beyond Home signal, before granting line clear is.......",
+    options: [
+      "180 m",
+      "200 m",
+      "300 m",
+      "400 m",
+    ],
+    correct: 3,
+    explanation: "400 m is the correct answer. Reference: GR 1.03(2)",
+  },
+  {
+    question: "During single line working on double line in Automatic block system, the subsequent train in the right direction may be started following the previous train after ensuring the clearance of the first signaling section and an adequate distance beyond it. The adequate distance beyond it is __________.",
+    options: ["Less than 120 m", "Not less than 120 m", "Less than 180 m", "Not less than 180 m"],
+    correct: 3,
+    explanation: "During single line working on double line in Automatic block system, the subsequent train in the right direction may be started following the previous train after ensuring the clearance of the first signaling section and an adequate distance beyond it. The adequate distance beyond it is Not less than 180 m.",
+},
+{
+    question: "A lorry shall ordinary be run only by day and when the weather is sufficiently clear for a signal to be distinctly seen from an adequate distance, which shall never be less than _________ meters.",
+    options: ["800", "500", "600", "400"],
+    correct: 0,
+    explanation: "A lorry shall ordinary be run only by day and when the weather is sufficiently clear for a signal to be distinctly seen from an adequate distance, which shall never be less than 800 meters.",
+},
+{
+    question: "Passenger Warning Board placed at ________ meters before first stop signal/gate stop signal.",
+    options: ["600", "670", "1400", "None of these"],
+    correct: 3,
+    explanation: "None of these",
+},
+{
+    question: "When attaching or detaching an engine to a train, at what distance must the locomotive first come to a complete halt before proceeding further?",
+    options: ["20 meters", "25 meters", "30 meters", "35 meters"],
+    correct: 0,
+    explanation: "When attaching or detaching an engine to a train, at what distance must the locomotive first come toa complete halt before proceeding further? 20 meters",
+},
+
+
+
+
+{
+    question: ``,
+    options: [
+        "",
+        "",
+        "",
+        ""
+    ],
+    correct: 0,
+    explanation: "",
+},
+  
+],
+}

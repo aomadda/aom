@@ -5,6 +5,7 @@ import { useParams } from 'next/navigation'
 
 import { kavachQuizzes } from '@/assets/quizzes/professional-subject/kavach'
 import AomExamTest from '@/components/aom-tests/AomExamTest'
+import { toAomExamQuestions } from '@/lib/aom-exam'
 import { getKavachQuizChapter } from '@/lib/kavach-quiz-chapters'
 
 export default function KavachChapterQuizPage() {
@@ -29,12 +30,7 @@ export default function KavachChapterQuizPage() {
     )
   }
 
-  const questions = (kavachQuizzes[chapter.quizId] ?? []).map((question) => ({
-    question: question.question,
-    options: question.options,
-    correct: question.correctAnswer,
-    explanation: question.explanation,
-  }))
+  const questions = toAomExamQuestions(kavachQuizzes[chapter.quizId] ?? [])
 
   return (
     <AomExamTest

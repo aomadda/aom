@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { useRouter } from 'next/navigation'
+import { usePathname, useRouter } from 'next/navigation'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   Check,
@@ -63,6 +63,7 @@ type AomExamTestProps = {
   sectionNoun?: string
   backHref: string
   backLabel: string
+  eyebrow?: string | null
 }
 
 const STATUS_STYLES: Record<AomQuestionStatus, string> = {
@@ -403,8 +404,12 @@ export default function AomExamTest({
   sectionNoun = 'paper',
   backHref,
   backLabel,
+  eyebrow,
 }: AomExamTestProps) {
   const router = useRouter()
+  const pathname = usePathname()
+  const resolvedEyebrow =
+    eyebrow !== undefined ? eyebrow : pathname.startsWith('/quizzes') ? null : 'AOM Tests'
   const resultsKey = `${categoryId}_${quizId}_results`
   const sessionKey = `${categoryId}_${quizId}_session`
 
@@ -924,10 +929,12 @@ export default function AomExamTest({
         <div className="mx-auto max-w-4xl">
           <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
             <div className="bg-indigo-600 px-6 py-8 text-center text-white sm:px-10">
-              <p className="text-xs font-semibold tracking-[0.2em] text-indigo-100 uppercase">
-                AOM Tests
-              </p>
-              <h1 className="mt-2 text-2xl font-bold sm:text-3xl">{title}</h1>
+              {resolvedEyebrow ? (
+                <p className="text-xs font-semibold tracking-[0.2em] text-indigo-100 uppercase">
+                  {resolvedEyebrow}
+                </p>
+              ) : null}
+              <h1 className={`${resolvedEyebrow ? 'mt-2' : ''} text-2xl font-bold sm:text-3xl`}>{title}</h1>
               <p className="mx-auto mt-2 max-w-2xl text-sm text-indigo-100 sm:text-base">
                 Read the instructions carefully before you start. The timer begins only after you
                 begin the exam.

@@ -3,12 +3,16 @@ export const stationWorkingRules = {
 [
   
   {
-    question:
-      "What is the capital of France?",
-    options: ["2015", "2016", "2017", "2018"],
-    correct: 0,
-    explanation: "2015 is the correct answer.",
-  },
+    question: "Record of use of detonator is mentioned in ______ part of fog signal register",
+    options: [
+        "Part I",
+        "Part II",
+        "Part III",
+        "Part IV"
+    ],
+    correct: 2,
+    explanation: "Part III is the correct answer.",
+},
   
   
 ],

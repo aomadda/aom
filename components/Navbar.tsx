@@ -129,6 +129,7 @@ const Navbar = ({ user = null }: NavbarProps) => {
 
   const quizzesLinks = [
     { href: '/quizzes/accident-manual', label: 'Accident Manual', icon: '⚠️' },
+    { href: '/quizzes/aom-special', label: 'AOM Special', icon: '✨' },
     { href: '/quizzes/block-working-manual', label: 'Block Working Manual', icon: '🔧' },
     { href: '/quizzes/commercial-department', label: 'Commercial Department', icon: '💼' },
     { href: '/quizzes/establishment-rules', label: 'Establishment Rules', icon: '📜' },
@@ -141,6 +142,7 @@ const Navbar = ({ user = null }: NavbarProps) => {
     { href: '/quizzes/rajabhasha', label: 'Rajabhasha', icon: '📝' },
     { href: '/quizzes/railway-current-affairs-2026', label: 'Railway Current Affairs 2026', icon: '📰' },
     { href: '/quizzes/railway-gk', label: 'Railway GK', icon: '🧠' },
+    { href: '/quizzes/railway-it-applications', label: 'Railway IT Applications', icon: '💻' },
     { href: '/quizzes/railway-statistics', label: 'Railway Statistics', icon: '📊' },
   ]
 

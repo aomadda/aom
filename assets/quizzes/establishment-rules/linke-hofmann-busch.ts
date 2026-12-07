@@ -252,6 +252,18 @@ export const linkeHofmannBusch = {
     correct: 1,
     explanation: "4 hours is the correct answer.",
   },
+  {
+    question: 'What is the code for LHB, vestibuled, air conditioned executive chair car?',
+    options: ['LWFCZAC', 'WSCZAC', 'LWFAC', 'LWSCZAC'],
+    correct: 0,
+    explanation: 'The code for LHB, vestibuled, air conditioned executive chair car is LWFCZAC.',
+},
+{
+    question: 'What is the periodicity of POH (SS-II) of LHB coaches?',
+    options: ['2 years + 60 days', '18 months + 60 days', '36 months/ 12 lakh km earned whichever is earlier', '3 years + 60 days'],
+    correct: 2,
+    explanation: 'The periodicity of POH (SS-II) of LHB coaches is 36 months/ 12 lakh km earned whichever is earlier.',
+},
   
   
   

@@ -64,6 +64,69 @@ function scoreTopic(topic: SearchTopic, query: string, tokens: string[], railway
   return score
 }
 
+export type SearchHighlightPart = {
+  text: string
+  match: boolean
+}
+
+function searchNeedles(rawQuery: string) {
+  const tokens = rawQuery.trim().split(/\s+/).filter(Boolean)
+  const unique = new Set<string>()
+
+  for (const token of tokens) {
+    unique.add(token)
+    const compact = token.replace(/[^a-z0-9]/gi, '')
+    if (compact && compact.toLowerCase() !== token.toLowerCase()) {
+      unique.add(compact)
+    }
+  }
+
+  return [...unique].sort((left, right) => right.length - left.length)
+}
+
+export function highlightSearchText(text: string, rawQuery: string): SearchHighlightPart[] {
+  const needles = searchNeedles(rawQuery)
+  if (!needles.length || !text) return [{ text, match: false }]
+
+  const lower = text.toLowerCase()
+  const ranges: Array<[number, number]> = []
+
+  for (const needle of needles) {
+    const target = needle.toLowerCase()
+    if (!target) continue
+    let from = 0
+    while (from < lower.length) {
+      const index = lower.indexOf(target, from)
+      if (index === -1) break
+      ranges.push([index, index + target.length])
+      from = index + target.length
+    }
+  }
+
+  if (!ranges.length) return [{ text, match: false }]
+
+  ranges.sort((left, right) => left[0] - right[0] || right[1] - left[1])
+  const merged: Array<[number, number]> = []
+  for (const range of ranges) {
+    const last = merged[merged.length - 1]
+    if (!last || range[0] > last[1]) {
+      merged.push([range[0], range[1]])
+    } else if (range[1] > last[1]) {
+      last[1] = range[1]
+    }
+  }
+
+  const parts: SearchHighlightPart[] = []
+  let cursor = 0
+  for (const [start, end] of merged) {
+    if (cursor < start) parts.push({ text: text.slice(cursor, start), match: false })
+    parts.push({ text: text.slice(start, end), match: true })
+    cursor = end
+  }
+  if (cursor < text.length) parts.push({ text: text.slice(cursor), match: false })
+  return parts
+}
+
 export function filterTopics(rawQuery: string, limit = 40): SearchTopic[] {
   const query = normalize(rawQuery)
   if (!query) return []

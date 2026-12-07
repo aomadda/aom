@@ -89,5 +89,17 @@ export const overDimensionalConsignment = {
     correct: 3,
     explanation: "Sectional Speed",
   },
+  {
+    question: 'A consignment has a gross clearance of 23 cm from minimum fixed structure profile. What will be its ODC class?',
+    options: ['A', 'B', 'C', 'Not permitted as ODC'],
+    correct: 0,
+    explanation: 'A consignment has a gross clearance of 23 cm from minimum fixed structure profile. It will be class A.',
+},
+{
+  question: 'Horizontal distance from center of track to signal post, OHE mast etc, is called as __________',
+  options: ['Clear distance', 'Gross clearance', 'Implantation distance', 'Stagger distance'],
+  correct: 2,
+  explanation: 'Horizontal distance from center of track to signal post, OHE mast etc, is called as Implantation distance.',
+},
 ],
 }

@@ -600,6 +600,27 @@ export const kavachQuizzes = {
               explanation: `The radio communication channels are in a dual arrangement which are used in
         alternate time cycles with a separate cable and antenna for each radio, which also acts as a
         hot standby`
-          }
+          },
+          {
+            question: "If the Kavach system is working in Locomotive and the signal is at danger, which mode shall be selected by the Loco Pilot after receiving the proper paper authority.",
+            options: [
+                "On sight mode",
+                "Override mode",
+                "Standby mode",
+                "Staff responsible mode"
+            ],
+            correct: 1,
+            explanation: "Override mode is the correct answer.",
+        },{
+          question: "In Kavach system, the distance upto which the train si permitted to travel safety is called ______",
+          options: [
+              "Adequate Distance",
+              "Line clear",
+              "Movement authority",
+              "Safety distance"
+          ],
+          correct: 2,
+          explanation: "Movement authority is the correct answer.",
+      },
     ]
 }

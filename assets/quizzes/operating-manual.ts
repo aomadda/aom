@@ -1748,6 +1748,96 @@ export const operatingManualQuizzes = {
         ],
         "correct": 0,
         "explanation": "Rule 125"
+      },
+      {
+        question: "Which of the following correctly distinguishes a Transit Yard from other Marshalling Yards?",
+        options: [
+          "A yard where wagons are sorted using an artificial hump.",
+          "A yard which receives and dispatches trains without shunting, generally involving crew/engine change or C&W examination.",
+          "A yard where goods trains necessarily terminate.",
+          "A yard where wagons are sorted exclusively by natural gradients."
+        ],
+        correct: 1,
+        explanation: "A Transit Yard receives and dispatches trains without shunting. Generally, only crew/engine change, C&W examination and formation of a few loads take place."
+      },
+      
+      {
+        question: "In a Hump Yard, which of the following statements is INCORRECT?",
+        options: [
+          "An artificial hump is constructed by providing suitable gradients.",
+          "Wagons roll down from the summit (apex) towards specified sorting lines.",
+          "The load is pushed towards the hump by a shunting engine before uncoupling.",
+          "Hump Yards are more economical in shunting engine hours than Gravity Yards."
+        ],
+        correct: 3,
+        explanation: "Hump Yards are more economical than Gravity Yards. This statement is incorrect. Hump Yards are economical compared with Flat Yards, whereas Gravity Yards are more economical than Flat Yards and minimise the use of engine power."
+      },
+      {
+        question: "Which of the following correctly describes the arrangement generally provided in a Hump Yard?",
+        options: [
+          "Two humps – one for reception and another for despatch.",
+          "Two humps – one for goods trains and another for passenger trains.",
+          "Two humps – one for Down Yard and another for Up Yard.",
+          "Two humps – one for loaded wagons and another for empty wagons."
+        ],
+        correct: 2,
+        explanation: "Two humps – one for Down Yard and another for Up Yard. Generally, two humps are provided in Hump Yards."
+      },
+      {
+        question: "A railway yard is constructed on naturally sloping land having a suitable falling gradient extending over sufficient length. Wagon marshalling is performed by utilising this natural gradient, minimising engine power. Identify the yard.",
+        options: [
+          "Flat Yard",
+          "Terminal Yard",
+          "Hump Yard",
+          "Gravity Yard"
+        ],
+        correct: 3,
+        explanation: "Gravity Yard. Gravity Yards utilise the natural contour of land to obtain a suitable falling gradient. They are more economical than Flat Yards but require suitable topography."
+      },
+      {
+        question: "A yard receives and dispatches trains without shunting. What is it?",
+        options: [
+          "Terminal Yard",
+          "Transit Yard",
+          "Hump Yard",
+          "Gravity Yard"
+        ],
+        correct: 1,
+        explanation: " Transit Yard. Transit Yards receive and dispatch trains without shunting."
+      },
+      {
+        question: "Which yard is economical in space but wasteful in shunting engine hours?",
+        options: [
+          "Flat Yard",
+          "Hump Yard",
+          "Gravity Yard",
+          "Transit Yard"
+        ],
+        correct: 0,
+        explanation: "Flat Yard. Flat Yards are economical in space but slow in working and wasteful in shunting engine hours."
+      },
+      
+      {
+        question: "Which yard depends on natural topography?",
+        options: [
+          "Flat Yard",
+          "Terminal Yard",
+          "Hump Yard",
+          "Gravity Yard"
+        ],
+        correct: 3,
+        explanation: "Gravity Yard. Gravity Yards are constructed where the natural contour of land permits a suitable falling gradient."
+      },
+      {
+        question: "Generally, how many humps are provided in a Hump Yard?",
+        options: [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        correct: 1,
+        explanation: "Generally, there are two humps in a Hump Yard: one for the Down Yard and one for the Up Yard."
       }
     ],
     'chapter-6': [
@@ -5546,6 +5636,17 @@ export const operatingManualQuizzes = {
           explanation:
             "Full powers is the correct answer. If a wightbridge becomes non-functional, the Divisional Railway Manager can grant full powers to the train to proceed.",
         },
+
+
+
+
+
+        {
+          question: "The minimum number of _________ rope ladders in the Brave Van of a Coaching train and the department responsible for it maintaince is __________.",
+          options: ["1, C&W", "2, C&W", "1, Electrical", "2, Electrical"],
+          correct: 1,
+          explanation: "The minimum number of 2 rope ladders in the Brave Van of a Coaching train and the department responsible for it maintaince is 2, C&W.",
+      },
       ],
       
       

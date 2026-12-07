@@ -172,6 +172,7 @@ const AOMPreviousYearsPapersPage = () => {
                     colorClass={paper.color}
                     resultQuery="view=answer-key"
                     linkIdle
+                    idleLabel="Open test"
                   />
                 </div>
               </div>

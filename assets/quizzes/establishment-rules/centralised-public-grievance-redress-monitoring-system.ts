@@ -317,15 +317,26 @@ export const centralisedPublicGrievanceRedressMonitoringSystem = {
     explanation: "Executive Director PG",
   },
   {
-    question: ``,
+    question: `Which of the following correctly represents the grievance redressal hierarchy mentioned for Indian Railways?`,
     options: [
-        "",
-        "",
-        "",
-        ""
+        "ADRM → AGM → EDPG",
+        "DRM → GM → ADRM",
+        "ADRM → DRM → PCOM",
+        "Sr.DCM → DRM → EDPG"
     ],
     correct: 0,
-    explanation: "",
+    explanation: "ADRM → AGM → EDPG",
+  },
+  {
+    question: `Which of the following combinations is CORRECT under the general CPGRAMS guidelines?`,
+    options: [
+        "Grievance disposal – 30 days; Appeal filing – 21 days; Appeal disposal – 45 days",
+        "Grievance disposal – 21 days; Appeal filing – 30 days; Appeal disposal – 30 days",
+        "Grievance disposal – 15 days; Appeal filing – 21 days; Appeal disposal – 30 days",
+        "Grievance disposal – 21 days; Appeal filing – 45 days; Appeal disposal – 15 days"
+    ],
+    correct: 1,
+    explanation: "Grievance disposal – 21 days; Appeal filing – 30 days; Appeal disposal – 30 days",
   },
         ]
     }

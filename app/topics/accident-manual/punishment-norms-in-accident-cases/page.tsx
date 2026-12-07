@@ -70,13 +70,11 @@ function Card({ children }: { children: ReactNode }) {
 }
 
 function Topic({
-  emoji,
   mark,
   title,
   color,
   children,
 }: {
-  emoji: string
   mark: string
   title: string
   color: string
@@ -85,7 +83,6 @@ function Topic({
   return (
     <div className="mt-5 border-t border-slate-100 pt-5 first:mt-0 first:border-0 first:pt-0">
       <div className="flex items-start gap-2">
-        <Badge mark={emoji} color={color} />
         <Badge mark={mark} color={color} />
         <h2 className="text-[15px] font-semibold leading-7 text-slate-900">{title}</h2>
       </div>
@@ -149,7 +146,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
 
         <Card>
           <div className="flex items-start gap-3">
-            <Badge mark="📋" color={colors[1]} />
             <div className="min-w-0">
               <h2 className="text-[15px] font-semibold leading-7 text-slate-900">NOTE:</h2>
               <Items
@@ -174,7 +170,7 @@ export default function PunishmentNormsInAccidentCasesPage() {
         </Card>
 
         <Card>
-          <Topic emoji="🚂" mark="1" title="Collisions involving a train" color={colors[0]}>
+          <Topic mark="1" title="Collisions involving a train" color={colors[0]}>
             <Items
               items={[
                 {
@@ -200,14 +196,14 @@ export default function PunishmentNormsInAccidentCasesPage() {
             />
           </Topic>
 
-          <Topic emoji="⚠️" mark="2" title="Averted collisions involving a train" color={colors[7]}>
+          <Topic mark="2" title="Averted collisions involving a train" color={colors[7]}>
             <Dots
               lines={["'D' Staff – Removal from service", "'S' Staff – Major penalty (v) or (vi)"]}
               dot="bg-orange-600"
             />
           </Topic>
 
-          <Topic emoji="🚦" mark="3" title="Train passing signal at danger" color={colors[3]}>
+          <Topic mark="3" title="Train passing signal at danger" color={colors[3]}>
             <Dots
               lines={[
                 'Removal or compulsory retirement where entirely due to neglect of Loco Pilot;',
@@ -218,7 +214,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="💨"
             mark="4"
             title="Over speeding by Loco Pilots (in case other than collisions, averted collisions and passing signals at danger for which penalties have been prescribed in items 1 to 3 above)"
             color={colors[5]}
@@ -272,7 +267,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="🔥"
             mark="5"
             title="Failure to detect hot axle or other defective wagon resulting in derailment for which Loco Pilot / Guard can be held responsible, if it is within range of visibility."
             color={colors[9]}
@@ -287,7 +281,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="🏢"
             mark="6"
             title="Failure to detect hot axle or other defective wagon resulting in derailment for which station staff / cabin staff can be held responsible or failure to stop the train on information regarding hot axle being given by the previous station for control."
             color={colors[6]}
@@ -301,7 +294,7 @@ export default function PunishmentNormsInAccidentCasesPage() {
             />
           </Topic>
 
-          <Topic emoji="🛤️" mark="7" title="Station derailments while shunting" color={colors[8]}>
+          <Topic mark="7" title="Station derailments while shunting" color={colors[8]}>
             <Items
               items={[
                 {
@@ -322,7 +315,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="🚧"
             mark="8"
             title="Breach of Block Rules: (not resulting in collision or averted collision) such as train entering the section without proper Line Clear, receiving trains on wrong line blocked for engineering work etc. Placing material trolley on line without block protection and so on."
             color={colors[3]}
@@ -330,7 +322,7 @@ export default function PunishmentNormsInAccidentCasesPage() {
             <Dots lines={['Reduction to a lower stage in the time scale.']} dot="bg-amber-600" />
           </Topic>
 
-          <Topic emoji="🚦" mark="9" title="Accidents at Manned Level crossings" color={colors[2]}>
+          <Topic mark="9" title="Accidents at Manned Level crossings" color={colors[2]}>
             <Items
               items={[
                 {
@@ -370,7 +362,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="🚧"
             mark="10"
             title="Accident at unmanned level crossings due to lack of vigilance on the part of Loco Pilot or failure to whistle on approaching the whistle board."
             color={colors[7]}
@@ -395,7 +386,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="🚛"
             mark="11"
             title="Carriage & Wagon defects or improper securing of loads or failure to detect improper securing of loads by TXR."
             color={colors[4]}
@@ -430,7 +420,7 @@ export default function PunishmentNormsInAccidentCasesPage() {
             />
           </Topic>
 
-          <Topic emoji="🔧" mark="12" title="Locomotive defects" color={colors[6]}>
+          <Topic mark="12" title="Locomotive defects" color={colors[6]}>
             <Items
               items={[
                 {
@@ -461,7 +451,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="👥"
             mark="13"
             title="Traffic staff failure, resulting in accidents other than collisions or averted collisions"
             color={colors[5]}
@@ -498,7 +487,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="🚦"
             mark="14"
             title="Signal & Interlocking failures, signal and inter locking defects for which maintenance staff are held responsible resulting:"
             color={colors[0]}
@@ -558,10 +546,8 @@ export default function PunishmentNormsInAccidentCasesPage() {
 
         <Card>
           <h2 className="text-lg font-bold leading-7 text-teal-800">CIVIL ENGINEERING DEPARTMENT</h2>
-          <div className="mt-4 flex items-start gap-3">
-            <Badge mark="📋" color={colors[8]} />
-            <div className="min-w-0">
-              <h3 className="text-[15px] font-semibold leading-7">NOTES:</h3>
+          <div className="mt-4">
+            <h3 className="text-[15px] font-semibold leading-7">NOTES:</h3>
               <Items
                 items={[
                   {
@@ -579,11 +565,9 @@ export default function PunishmentNormsInAccidentCasesPage() {
                 ]}
                 color={colors[8]}
               />
-            </div>
           </div>
 
           <Topic
-            emoji="🛤️"
             mark="1"
             title="Major track defects such as buckling, worn-out switches and crossings and spread of guage."
             color={colors[8]}
@@ -650,7 +634,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="🔧"
             mark="2"
             title="Other track defects like cross levels or low joints and defective alignment in curves etc."
             color={colors[6]}
@@ -712,7 +695,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="⚠️"
             mark="3"
             title="Miscellaneous cause like infringement of track by irregular unloading of ballast, track materials etc., due to neglect of P. Way staff or failure to protect track in case of destruction, opening of track, breach etc."
             color={colors[7]}
@@ -728,7 +710,6 @@ export default function PunishmentNormsInAccidentCasesPage() {
           </Topic>
 
           <Topic
-            emoji="🚂"
             mark="4"
             title="In respect of accidents during shunting operations in sidings and other non-running lines due to track defects."
             color={colors[1]}
@@ -744,10 +725,10 @@ export default function PunishmentNormsInAccidentCasesPage() {
 
         <Card>
           <h2 className="text-lg font-bold leading-7 text-sky-800">STAFF OF ELECTRICAL DEPARTMENT</h2>
-          <Topic emoji="🚂" mark="a" title="Accidents to passenger train involving loss of human life." color={colors[1]}>
+          <Topic mark="a" title="Accidents to passenger train involving loss of human life." color={colors[1]}>
             <Dots lines={['Removal from service.']} dot="bg-sky-600" />
           </Topic>
-          <Topic emoji="🚂" mark="b" title="Accidents to passenger train not involving loss of human life" color={colors[5]}>
+          <Topic mark="b" title="Accidents to passenger train not involving loss of human life" color={colors[5]}>
             <Items
               items={[
                 { mark: 'i', text: 'Reduction to lower grade.' },
@@ -756,10 +737,10 @@ export default function PunishmentNormsInAccidentCasesPage() {
               color={colors[5]}
             />
           </Topic>
-          <Topic emoji="🔥" mark="c" title="Fire accidents involving loss of human life." color={colors[0]}>
+          <Topic mark="c" title="Fire accidents involving loss of human life." color={colors[0]}>
             <Dots lines={['Removal from service.']} dot="bg-rose-600" />
           </Topic>
-          <Topic emoji="🔥" mark="d" title="Fire accidents without loss of human life." color={colors[7]}>
+          <Topic mark="d" title="Fire accidents without loss of human life." color={colors[7]}>
             <Items
               items={[
                 { mark: 'i', text: 'Reduction to lower grade.' },
@@ -772,26 +753,17 @@ export default function PunishmentNormsInAccidentCasesPage() {
 
         <Card>
           <h2 className="text-lg font-bold leading-7 text-violet-800">PENALTIES FOR SERVING RAILWAY EMPLOYEES</h2>
-          <div className="mt-4 flex items-start gap-3">
-            <Badge mark="📋" color={colors[4]} />
-            <p className="text-[15px] leading-7">
-              The Penalties are classified into two categories - Minor and Major. There are six minor penalties and five
-              major penalties, as listed below: —
-            </p>
+          <p className="mt-4 text-[15px] leading-7">
+            The Penalties are classified into two categories - Minor and Major. There are six minor penalties and five
+            major penalties, as listed below: —
+          </p>
+          <div className="mt-4">
+            <h3 className="text-[15px] font-semibold leading-7">Minor Penalties:</h3>
+            <Items items={minorPenalties} color={colors[3]} />
           </div>
-          <div className="mt-4 flex items-start gap-3">
-            <Badge mark="⚠️" color={colors[3]} />
-            <div className="min-w-0">
-              <h3 className="text-[15px] font-semibold leading-7">Minor Penalties:</h3>
-              <Items items={minorPenalties} color={colors[3]} />
-            </div>
-          </div>
-          <div className="mt-4 flex items-start gap-3">
-            <Badge mark="🚫" color={colors[0]} />
-            <div className="min-w-0">
-              <h3 className="text-[15px] font-semibold leading-7">Major Penalties:</h3>
-              <Items items={majorPenalties} color={colors[0]} />
-            </div>
+          <div className="mt-4">
+            <h3 className="text-[15px] font-semibold leading-7">Major Penalties:</h3>
+            <Items items={majorPenalties} color={colors[0]} />
           </div>
         </Card>
       </div>

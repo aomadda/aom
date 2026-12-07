@@ -457,7 +457,7 @@ const GKRajabhashaPage = () => {
                       {test.description}
                     </p>
 
-                    <QuizAttemptFooter href={test.href} colorClass={test.color} />
+                    <QuizAttemptFooter href={test.href} colorClass={test.color} idleLabel="Open test" />
                   </div>
                 </div>
               </div>
