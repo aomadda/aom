@@ -135,6 +135,36 @@ export const indianRailwayAct1989 = {
     correct: 2,
     explanation: "Imprisonment for a term which may extend to 3 months, or with fine which may extend to one 500/- or with both.",
   },
+  {
+    question: 'For freight traffic the issue of RR (Railway Receipt) is mandated by section ________ of the Railway Act, 1989.',
+    options: ['62', '63', '64', '65'],
+    correct: 3,
+    explanation: '65',
+},
+{
+  question: 'According to Railway Act 1989, which particulars shall be mentioned on ticket supplied to passengers on payment of fare?',
+  options: ['Date of issue', 'Class of travel', 'Amount of fare', 'All of the above'],
+  correct: 3,
+  explanation: 'All the above',
+},
+{
+  question: 'Inquiry by CRS into accidents involving passenger carrying trains resulting in loss of human lives is conducted under Section _______ of the Railway Act 1989.',
+  options: ['114', '115', '116', '117'],
+  correct: 0,
+  explanation: 'Inquiry by CRS into accidents involving passenger carrying trains resulting in loss of human lives is conducted under Section 114 of the Railway Act 1989.',
+},
+{
+  question: 'Which section of the Railway Act 1989 authorizes the central government to fix the maximum carrying capacity of wagons?',
+  options: ['72', '73', '74', '75'],
+  correct: 0,
+  explanation: 'Section 72 of the Railway Act 1989 authorizes the central government to fix the maximum carrying capacity of wagons.',
+},
+{
+  question: 'Under which section of the Railway Act 1989 provision of Alarm Chain is made in the passenger carrying trains?',
+  options: ['57', '58', '59', '60'],
+  correct: 2,
+  explanation: 'Provision of Alarm Chain is made in the passenger carrying trains under Section 59 of the Railway Act 1989.',
+},
   
 ],
 }

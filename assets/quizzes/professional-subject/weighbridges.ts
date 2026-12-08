@@ -14,6 +14,12 @@ export const weighbridges = {
         correct: 2,
         explanation: 'According to guidelines for procurement of new weighbridges, the capacity of all new weighbridges shall be 120 tonnes.',
     },
+    {
+        question: 'Which department is responsible for the maintenance of Weighbridges?',
+        options: ['Commercial', 'Engineering', 'Mechanical', 'Operating'],
+        correct: 2,
+        explanation: 'Mechanical department is responsible for the maintenance of Weighbridges.',
+    },
   
 ],
 }

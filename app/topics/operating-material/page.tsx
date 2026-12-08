@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import Link from 'next/link'
 import { ScrollToTopButton } from '@/components/topics/operating-material/ScrollToTopButton'
 import { AlertTriangle, ArrowLeftRight, BadgeCheck, BetweenHorizontalEnd, BetweenHorizontalStart, Bike, Bell, Bomb, BookMarked, BrickWall, Building2, CalendarClock, CarFront, ChevronsRight, CircuitBoard, CircleCheck, CircleDashed, CircleDot, CirclePlay, ClipboardCheck, ClipboardList, Combine, Container, Copy, CornerDownRight, Eclipse, Eye, FileBadge, FileCheck, FileWarning, Flame, Forward, GitBranch, GitFork, GitMerge, Hammer, Hand, Handshake, HardHat, House, KeyRound, Layers, LifeBuoy, LightbulbOff, LogIn, LogOut, Milestone, MoreHorizontal, MoveHorizontal, MoveRight, OctagonX, Package, PackageX, PanelTop, PhoneCall, PhoneOff, Play, Repeat, Route, Ruler, ShieldAlert, ShieldCheck, Signal, SignalHigh, SignalLow, SignalMedium, Signpost, Siren, Spline, Split, SquareParking, Ticket, TrainFront, TriangleAlert, Truck, Unlink, Unplug, UserRoundCog, Waves, Waypoints, Weight, Workflow, Wrench, Zap, ZapOff } from 'lucide-react'
@@ -784,49 +784,13 @@ const topics = [
   },
 ]
 
-const cardTones = [
-  {
-    shell: 'border-amber-400/35 hover:border-amber-300/70 hover:shadow-amber-950/50',
-    wash: 'bg-linear-to-br from-amber-400/25 via-orange-500/5 to-transparent',
-    bar: 'bg-linear-to-r from-amber-300 via-orange-400 to-amber-500',
-    icon: 'border-amber-300/40 bg-amber-400/15 text-amber-200',
-    cta: 'text-amber-200',
-  },
-  {
-    shell: 'border-sky-400/35 hover:border-sky-300/70 hover:shadow-sky-950/50',
-    wash: 'bg-linear-to-br from-sky-400/25 via-blue-500/5 to-transparent',
-    bar: 'bg-linear-to-r from-sky-300 via-blue-400 to-indigo-500',
-    icon: 'border-sky-300/40 bg-sky-400/15 text-sky-200',
-    cta: 'text-sky-200',
-  },
-  {
-    shell: 'border-emerald-400/35 hover:border-emerald-300/70 hover:shadow-emerald-950/50',
-    wash: 'bg-linear-to-br from-emerald-400/25 via-teal-500/5 to-transparent',
-    bar: 'bg-linear-to-r from-emerald-300 via-teal-400 to-emerald-500',
-    icon: 'border-emerald-300/40 bg-emerald-400/15 text-emerald-200',
-    cta: 'text-emerald-200',
-  },
-  {
-    shell: 'border-violet-400/35 hover:border-violet-300/70 hover:shadow-violet-950/50',
-    wash: 'bg-linear-to-br from-violet-400/25 via-fuchsia-500/5 to-transparent',
-    bar: 'bg-linear-to-r from-violet-300 via-fuchsia-400 to-purple-500',
-    icon: 'border-violet-300/40 bg-violet-400/15 text-violet-200',
-    cta: 'text-violet-200',
-  },
-  {
-    shell: 'border-rose-400/35 hover:border-rose-300/70 hover:shadow-rose-950/50',
-    wash: 'bg-linear-to-br from-rose-400/25 via-pink-500/5 to-transparent',
-    bar: 'bg-linear-to-r from-rose-300 via-pink-400 to-rose-500',
-    icon: 'border-rose-300/40 bg-rose-400/15 text-rose-200',
-    cta: 'text-rose-200',
-  },
-  {
-    shell: 'border-cyan-400/35 hover:border-cyan-300/70 hover:shadow-cyan-950/50',
-    wash: 'bg-linear-to-br from-cyan-400/25 via-teal-500/5 to-transparent',
-    bar: 'bg-linear-to-r from-cyan-300 via-teal-400 to-sky-500',
-    icon: 'border-cyan-300/40 bg-cyan-400/15 text-cyan-200',
-    cta: 'text-cyan-200',
-  },
+const cardColors = [
+  'from-amber-500 to-orange-600',
+  'from-sky-500 to-blue-600',
+  'from-emerald-500 to-teal-600',
+  'from-violet-500 to-fuchsia-600',
+  'from-rose-500 to-pink-600',
+  'from-cyan-500 to-sky-600',
 ]
 
 const OperatingMaterialPage = () => {
@@ -842,103 +806,101 @@ const OperatingMaterialPage = () => {
 
   return (
     <>
-    <section className="relative min-h-screen bg-[#0b1020] px-4 py-12 sm:px-6 lg:px-8">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_42%_at_12%_-8%,rgba(56,189,248,0.18),transparent)]" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_55%_40%_at_100%_0%,rgba(167,139,250,0.16),transparent)]" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_50%_35%_at_50%_100%,rgba(251,191,36,0.1),transparent)]" />
-      <div className="relative mx-auto max-w-5xl">
-        <div className="rounded-xl border border-white/10 bg-linear-to-r from-indigo-950/80 via-slate-900/85 to-amber-950/70 px-8 py-6 text-center shadow-xl shadow-black/30 ring-1 ring-white/10 backdrop-blur-sm sm:px-12 sm:py-8">
-          <h1 className="bg-linear-to-r from-sky-100 via-amber-100 to-violet-100 bg-clip-text text-xl font-extrabold tracking-tight text-transparent lg:text-4xl uppercase">
-            Operating Material
-          </h1>
-        </div>
+      <div className="min-h-screen bg-linear-to-br from-sky-50 via-indigo-50 to-violet-50 py-8 sm:py-12">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-8 text-center sm:mb-12">
+            <h1 className="mb-4 bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 bg-clip-text text-3xl font-bold text-transparent sm:mb-6 sm:text-4xl md:text-5xl lg:text-6xl">
+              Operating Material
+            </h1>
 
-        <div className="sticky top-20 z-40 mt-8">
-          <div className="relative">
-            <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4">
-              <svg className="h-5 w-5 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+            <div className="mx-auto max-w-3xl rounded-xl border border-white/20 bg-white/80 p-4 shadow-lg backdrop-blur-sm sm:rounded-2xl sm:p-6">
+              <div className="relative">
+                <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4">
+                  <svg className="h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                    />
+                  </svg>
+                </div>
+                <input
+                  type="text"
+                  placeholder="Search topics, for example Starter Signal"
+                  value={searchTerm}
+                  onChange={(event) => setSearchTerm(event.target.value)}
+                  className="w-full rounded-full border border-gray-200 bg-white py-3 pr-12 pl-12 text-sm text-gray-800 shadow-sm transition-all duration-300 placeholder:text-gray-400 focus:border-transparent focus:ring-2 focus:ring-indigo-400 focus:outline-none lg:text-base"
                 />
-              </svg>
+                {searchTerm ? (
+                  <button
+                    type="button"
+                    aria-label="Clear search"
+                    onClick={() => setSearchTerm('')}
+                    className="absolute inset-y-0 right-0 flex items-center pr-4 text-gray-400 focus:ring-2 focus:ring-indigo-400 focus:outline-none"
+                  >
+                    <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                  </button>
+                ) : null}
+              </div>
+              <p className="mt-4 text-xs text-gray-500 sm:text-sm">
+                Showing <span className="font-semibold text-indigo-600">{visibleTopics.length}</span> of{' '}
+                <span className="font-semibold text-indigo-600">{topics.length}</span> topics
+              </p>
             </div>
-            <input
-              type="text"
-              placeholder="Search topics, for example Starter Signal"
-              value={searchTerm}
-              onChange={(event) => setSearchTerm(event.target.value)}
-              className="w-full rounded-full border border-white/25 bg-slate-900 py-3 pr-12 pl-12 text-sm text-white shadow-2xl shadow-violet-950/40 transition-all duration-300 placeholder:text-slate-400 focus:border-transparent focus:ring-2 focus:ring-violet-300 focus:outline-none lg:text-base"
-            />
-            {searchTerm ? (
-              <button
-                type="button"
-                aria-label="Clear search"
-                onClick={() => setSearchTerm('')}
-                className="absolute inset-y-0 right-0 flex items-center pr-4 text-slate-300 focus:ring-2 focus:ring-violet-300 focus:outline-none"
-              >
-                <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-                </svg>
-              </button>
-            ) : null}
           </div>
-        </div>
 
-        <p className="mt-6 text-center text-slate-400">
-          Showing <span className="font-semibold text-white">{visibleTopics.length}</span> of{' '}
-          <span className="font-semibold text-white">{topics.length}</span> topics
-        </p>
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 sm:gap-6 lg:gap-8">
+            {visibleTopics.map(({ topic, index }) => {
+              const Icon = topic.icon
+              const color = cardColors[index % cardColors.length]
 
-        <div className="mt-8 grid gap-5 sm:grid-cols-2">
-          {visibleTopics.map(({ topic, index }) => {
-            const Icon = topic.icon
-            const tone = cardTones[index % cardTones.length]
-            return (
-              <Link
-                key={topic.href}
-                href={topic.href}
-                className={`group relative overflow-hidden rounded-lg border bg-slate-950/75 p-6 shadow-xl shadow-black/25 ring-1 ring-white/5 backdrop-blur-sm transition duration-200 hover:-translate-y-1 hover:bg-slate-900/85 ${tone.shell}`}
-              >
-                <div className={`pointer-events-none absolute inset-x-0 top-0 h-1 ${tone.bar}`} />
-                <div className={`pointer-events-none absolute inset-0 ${tone.wash}`} />
-                <div className="relative flex h-full flex-col">
-                  <div className="flex items-start justify-between gap-4">
-                    <div className={`rounded-full border p-3 shadow-lg shadow-black/20 ${tone.icon}`}>
-                      <Icon className="lg:h-7 lg:w-7 h-5 w-5" strokeWidth={2.2} />
+              return (
+                <div key={topic.href}>
+                  <div className="flex h-full flex-col overflow-hidden rounded-xl border border-white/20 bg-white/90 shadow-lg backdrop-blur-sm transition-all duration-300 hover:shadow-2xl sm:rounded-2xl">
+                    <div className={`relative overflow-hidden bg-linear-to-r ${color} p-4 sm:p-6`}>
+                      <div className="absolute inset-0 bg-black/5" />
+                      <div className="relative z-10">
+                        <Icon className="mb-2 h-9 w-9 text-white sm:h-10 sm:w-10" strokeWidth={1.75} />
+                        <h3 className="mb-1 text-lg font-bold text-white sm:text-xl">{topic.title}</h3>
+                      </div>
                     </div>
-                    <span className={`lg:text-xl text-base leading-none transition-transform duration-200 group-hover:translate-x-1 ${tone.cta}`}>
-                      →
-                    </span>
-                  </div>
 
-                  <div className="mt-6">
-                    <h2 className="lg:text-2xl text-lg font-semibold tracking-tight text-white">{topic.title}</h2>
-                  </div>
-
-                  <div className={`mt-6 flex items-center gap-2 text-sm font-medium ${tone.cta}`}>
-                    <span>Open topic</span>
-                    <span className="transition-transform duration-200 group-hover:translate-x-1" aria-hidden>
-                      →
-                    </span>
+                    <div className="flex flex-1 flex-col p-4 sm:p-6">
+                      <div className="mt-auto border-t border-gray-200 pt-4">
+                        <Link
+                          href={topic.href}
+                          className={`inline-flex items-center bg-linear-to-r ${color} bg-clip-text text-sm font-semibold text-transparent`}
+                        >
+                          Open topic
+                          <svg className="ml-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              strokeWidth={2}
+                              d="M9 5l7 7-7 7"
+                            />
+                          </svg>
+                        </Link>
+                      </div>
+                    </div>
                   </div>
                 </div>
-              </Link>
-            )
-          })}
-        </div>
-
-        {visibleTopics.length === 0 ? (
-          <div className="py-8 text-center">
-            <h2 className="mb-2 text-lg font-bold text-white lg:text-2xl">No topics found</h2>
-            <p className="text-sm text-slate-400 lg:text-base">Try a topic name such as Starter Signal</p>
+              )
+            })}
           </div>
-        ) : null}
+
+          {visibleTopics.length === 0 ? (
+            <div className="py-8 text-center">
+              <h2 className="mb-2 text-lg font-bold text-gray-800 lg:text-2xl">No topics found</h2>
+              <p className="text-sm text-gray-500 lg:text-base">Try a topic name such as Starter Signal</p>
+            </div>
+          ) : null}
+        </div>
       </div>
-    </section>
-    <ScrollToTopButton />
+      <ScrollToTopButton />
     </>
   )
 }

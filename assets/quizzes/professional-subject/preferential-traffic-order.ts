@@ -73,5 +73,17 @@ export const preferentialTrafficOrder = {
     correct: 0,
     explanation: "Railway Board, Manufacturers/Importers",
   },
+  {
+    question: 'Which of the following commodities has the highest classification rate?',
+    options: ['Cement', 'Coal', 'Fertilizers', 'POL Products'],
+    correct: 3,
+    explanation: 'Which of the following commodities has the highest classification rate is POL Products.',
+},
+{
+  question: 'According to the Preferentail Traffic Order, levy sugar for PDS sponsored by FCI is under ___________ priority',
+  options: ['A', 'B', 'C', 'D'],
+  correct: 1,
+  explanation: 'According to the Preferentail Traffic Order, levy sugar for PDS sponsored by FCI is under B priority.',
+},
 ],
 }

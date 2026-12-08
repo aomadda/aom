@@ -43,6 +43,12 @@ export const authorizationPermissions = {
     correct: 0,
     explanation: 'The General Manager is nominated by the Railway Board under disaster management plan to declare an untoward incident as railway disaster.',
 },
+{
+    question: 'Who is the plan head coordinator for PH 53 works?',
+    options: ['PCCM', 'PCOM', 'PCE', 'PCME'],
+    correct: 0,
+    explanation: 'Who is the plan head coordinator for PH 53 works is PCCM.',
+},
 
 
 {

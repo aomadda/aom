@@ -27,6 +27,24 @@ export const railwayItApplications = {
         correct: 1,
         explanation: "PF/PPO & DOB is the correct answer.",
       },
+      {
+        question: 'Which of the following is a GPS based tracking system used by Control Office for tracking locomotives?',
+        options: ['COA', 'RTIS', 'SASTANG', 'SFOORTI'],
+        correct: 1,
+        explanation: 'Which of the following is a GPS based tracking system used by Control Office for tracking locomotives is RTIS.',
+    },
+    {
+        question: 'Revenue Freight Traffic Statistics is detailed in which group of statements generated form FOIS?',
+        options: ['1-A, 1-B', '4-A, 4-B', '7-A, 7-B', '10-A, 10-B'],
+        correct: 2,
+        explanation: 'Revenue Freight Traffic Statistics is detailed in 7-A, 7-B group of statements generated form FOIS.',
+    },
+    {
+        question: 'In planning process, what is eDAS portal used for?',
+        options: ['Approval of ESP', 'Scrutiny of estimates', 'Uploading DPRs', 'Executing siding agreements'],
+        correct: 0,
+        explanation: 'Approval of ESP is done on eDAS portal.',
+    },
 
   
 ],

@@ -5647,6 +5647,24 @@ export const operatingManualQuizzes = {
           correct: 1,
           explanation: "The minimum number of 2 rope ladders in the Brave Van of a Coaching train and the department responsible for it maintaince is 2, C&W.",
       },
+      {
+        question: 'In a division having diesel and electric loco operation, Control office can prepare loco outage based on ________',
+        options: ['Type of traction', 'Type of service', 'Home shed', 'All of the above'],
+        correct: 3,
+        explanation: 'In a division having diesel and electric loco operation, Control office can prepare loco outage based on All of the above.',
+    },
+    {
+      question: 'Which of the following parameters is not included in revenue freight traffic statement?',
+      options: ['Number of rakes', 'Number of wagons', 'NTKM', 'Average load'],
+      correct: 2,
+      explanation: 'Freight traffic by destination is not included in revenue freight traffic statement.',
+  },
+  {
+      question: 'Revenue freight traffic statstics is based on which source document?',
+      options: ['Classification Rate Tables', 'Electronic RR', 'Weightment reports', 'None of the above'],
+      correct: 1,
+      explanation: 'Revenue freight traffic statstics is based on Electronic RR.',
+  },
       ],
       
       

@@ -4829,7 +4829,66 @@ export const generalSubsidiaryRulesQuizzes = {
       correct: 2,
       explanation: 'Which is not a function of control office is Registration of indents for loading.',
   },
-
+  {
+    question: 'For the main line at a station, Clear Standing Length (CSL) means the distance between __________',
+    options: ['Fouling marks at both ends', 'Foot of the starter signal to the fouling marking in rear', 'Starter signals at both sides', 'None of the above'],
+    correct: 1,
+    explanation: 'For the main line at a station, Clear Standing Length (CSL) means the distance between Foot of the starter signal to the fouling marking in rear.',
+},
+{
+  question: 'A fixed signal can be placed on the right side of the line to which it refers with _______',
+  options: ['Special instructions', 'Approved special instructions', 'Approval of Railway Board', 'Approval of GR'],
+  correct: 0,
+  explanation: 'A fixed signal can be placed on the right side of the line to which it refers with Special instructions.',
+},
+{
+  question: 'Which of the following is mandatory equipment of each Train manager of passenger carrying trains?',
+  options: ['Stock of detonators', 'First aid box', 'A watch', 'All of the above'],
+  correct: 3,
+  explanation: 'All of the above',
+},
+{
+  question: 'In absolute block section, a station master has noticed that a passing a train without a tail lamp on the last vehicle. What action should be taken?',
+  options: ['Withhold closing of the block section and advice station in advance to confirm the train is complete', 'Close the block section and advice the station in advance to remedy the defect', 'Withhold closing of the block section, and advice the station in advance to stop the train to remedy the defect and to advise whether or not the train is complete', 'None of the above'],
+  correct: 2,
+  explanation: 'Withhold closing of the block section, and advice the station in advance to stop the train to remedy the defect and to advise whether or not the train is complete.',
+},
+{
+  question: 'In case of speedometer/recorder becoming defective during the run the train should run at a speed prescribed by the _______',
+  options: ['Special instructions', 'Approved special instructions', 'PCEE', 'RDSO'],
+  correct: 0,
+  explanation: 'Special instructions are prescribed by the Special Instructions.',
+},
+{
+  question: 'According to GR 4.14(2), an engine employed exclusively on shunting at station shall, at night exhibit in addition to head light _______',
+  options: ['Two white marker lights in front and in rear', 'A flashing red light in front and in rear', 'Two red marker lights in front and in rear', 'None of the above'],
+  correct: 2,
+  explanation: 'Two red marker lights in front and in rear are required to be exhibited in addition to head light.',
+},
+{
+  question: 'Which of the following types of indications are available on the station control panel?',
+  options: ['Power supply', 'Track circuit', 'Route', 'All of the above'],
+  correct: 3,
+  explanation: 'All of the above types of indications are available on the station control panel.',
+},
+{
+  question: 'According to GR 3.32(1) at class B station over a single line section worked on absolute block system, where obstructing the line outside the Home signal is permitted under special instructions, ___________ is provided.',
+  options: ['Shunting Limit Board', 'Block section limit board', 'Indication Board', 'None of the above'],
+  correct: 0,
+  explanation: 'Shunting Limit Board is provided according to GR 3.32(1) at class B station over a single line section worked on absolute block system, where obstructing the line outside the Home signal is permitted under special instructions.',
+},
+{
+  question: 'Is sanction of CRS required for closing of manned LC gate after approval of district administration?',
+  options: ['Yes', 'No', 'Yes, only if TVU is more than 1000', 'Yes, only for main line'],
+  correct: 1,
+  explanation: 'No, sanction of CRS is not required for closing of manned LC gate after approval of district administration.',
+},
+{
+  question: 'Will the provision of electrical lifting barrier at an already interlocked level crossing gate require approval of CRS?',
+  options: ['Yes', 'No', 'No, only if it si in siding', 'Yes, only if TVU is more than 1000 '],
+  correct: 1,
+  explanation: 'No, sanction of CRS is not required for closing of manned LC gate after approval of district administration.',
+},
 
 
 

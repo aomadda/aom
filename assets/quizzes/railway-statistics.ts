@@ -153,6 +153,12 @@ export const railwayStatisticsQuizzes = {
                 correct: 2,
                 explanation: 'In operating statistics, Wagon kilometer is a fundamental unit.',
             },
+            {
+                question: 'Which member of the Railway Board is responsible for compilation of operating and other types of railway statistics?',
+                options: ['Member, Operations, and Business department', 'Member, Infrastructure', 'Member, Traction and Rolling stock', 'Member, Finance'],
+                correct: 3,
+                explanation: 'Which member of the Railway Board is responsible for compilation of operating and other types of railway statistics is Member, Finance.',
+            },
         ]
     }
 }

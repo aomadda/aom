@@ -359,6 +359,18 @@ export const disasterManagementQuizzes = {
         correct: 1,
         explanation: 'According to Disaster Management Plan, which is the nodal department for rewcue centric training of railway personnel is Mechanical department.',
     },
+    {
+      question: 'According to the Disaster Management Plan, who is the Chirperson of the National Crisis Management Committee?',
+      options: ['Cabinet Secretary', 'Home Secretary', 'Director General of NDRF', 'NDMA Secretary'],
+      correct: 0,
+      explanation: 'According to the Disaster Management Plan, who is the Chirperson of the National Crisis Management Committee is Cabinet Secretary.',
+  },
+  {
+    question: 'Which of the following is the primary objective of Railway Protection Force?',
+    options: ['To protect railway property', 'To protect railway employees', 'To protect railway passengers', 'To protect railway infrastructure'],
+    correct: 0,
+    explanation: 'To protect railway property is the primary objective of Railway Protection Force.',
+},
     ],
   },
 };

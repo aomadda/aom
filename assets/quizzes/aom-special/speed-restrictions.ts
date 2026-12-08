@@ -56,6 +56,18 @@ export const speedRestrictions = {
     correct: 1,
     explanation: 'The maximum speed (in kmph) of BOXNHL in loaded condition over the network of Indian Railway subject to other temporary and permanent speed restrictions is 75 kmph.',
 },
+{
+    question: 'According to GR 5.13(3), the speed during shunting operations shall not exceed _______ unless otherwise authorized by special instructions.',
+    options: ['10 km/h', '15 km/h', '20 km/h', '25 km/h'],
+    correct: 1,
+    explanation: 'According to GR 5.13(3), the speed during shunting operations shall not exceed 15 km/h unless otherwise authorized by special instructions.',
+},
+{
+    question: 'What speed is presecribed in GR 9.02, when an automatic stop signal on double line is to be passed at ON in clear visibility?',
+    options: ['15 km/h', '20 km/h', '25 km/h', 'No specific speed is prescribed'],
+    correct: 3,
+    explanation: 'No specific speed is prescribed in GR 9.02, when an automatic stop signal on double line is to be passed at ON in clear visibility.',
+},
 
 
   

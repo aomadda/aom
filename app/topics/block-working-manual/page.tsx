@@ -1,16 +1,13 @@
-import React from 'react'
 import Link from 'next/link'
 import {
   AlertTriangle,
   BadgeCheck,
   BookMarked,
   Ticket,
-  ChevronRight,
   CircuitBoard,
   ClipboardList,
   FileWarning,
   KeyRound,
-  Wrench,
 } from 'lucide-react'
 
 const blockWorkingManualTopics = [
@@ -20,10 +17,7 @@ const blockWorkingManualTopics = [
     subtitle: 'Token & tokenless',
     description: 'Block instruments used for line clear, interlocking with signals, and PLCT when defective.',
     icon: CircuitBoard,
-    accent: 'from-sky-500/20 via-blue-500/10 to-transparent',
-    iconClassName: 'text-sky-200',
-    borderClassName: 'border-sky-500/25 hover:border-sky-400/45',
-    ringClassName: 'ring-sky-500/10',
+    color: 'from-sky-500 to-blue-600',
   },
   {
     href: '/topics/block-working-manual/plct-working',
@@ -31,10 +25,7 @@ const blockWorkingManualTopics = [
     subtitle: 'Paper Line Clear Ticket',
     description: 'Paper Line Clear Ticket working — forms, procedure, and examination-oriented reference.',
     icon: FileWarning,
-    accent: 'from-amber-500/20 via-orange-500/10 to-transparent',
-    iconClassName: 'text-amber-200',
-    borderClassName: 'border-amber-500/25 hover:border-amber-400/45',
-    ringClassName: 'ring-amber-500/10',
+    color: 'from-amber-500 to-orange-600',
   },
   {
     href: '/topics/block-working-manual/private-numbers',
@@ -42,10 +33,7 @@ const blockWorkingManualTopics = [
     subtitle: 'PN exchange',
     description: 'Private numbers — exchange, verification, and related block working practice.',
     icon: KeyRound,
-    accent: 'from-emerald-500/20 via-teal-500/10 to-transparent',
-    iconClassName: 'text-emerald-200',
-    borderClassName: 'border-emerald-500/25 hover:border-emerald-400/45',
-    ringClassName: 'ring-emerald-500/10',
+    color: 'from-emerald-500 to-teal-600',
   },
   {
     href: '/topics/block-working-manual/station-diary',
@@ -53,10 +41,7 @@ const blockWorkingManualTopics = [
     subtitle: 'Daily station records',
     description: 'Station diary — entries, responsibilities, and examination-oriented notes.',
     icon: ClipboardList,
-    accent: 'from-cyan-500/20 via-sky-500/10 to-transparent',
-    iconClassName: 'text-cyan-200',
-    borderClassName: 'border-cyan-500/25 hover:border-cyan-400/45',
-    ringClassName: 'ring-cyan-500/10',
+    color: 'from-cyan-500 to-sky-600',
   },
   {
     href: '/topics/block-working-manual/train-signal-register',
@@ -64,10 +49,7 @@ const blockWorkingManualTopics = [
     subtitle: 'TSR records',
     description: 'Train Signal Register — recording train movements, signals, and related working notes.',
     icon: BookMarked,
-    accent: 'from-indigo-500/20 via-blue-500/10 to-transparent',
-    iconClassName: 'text-indigo-200',
-    borderClassName: 'border-indigo-500/25 hover:border-indigo-400/45',
-    ringClassName: 'ring-indigo-500/10',
+    color: 'from-indigo-500 to-blue-600',
   },
   {
     href: '/topics/block-working-manual/vehicles-running-away-into-the-block-section',
@@ -76,10 +58,7 @@ const blockWorkingManualTopics = [
     description:
       'Protection when vehicles escape into the block section — bell codes, relief engine, and clearance.',
     icon: AlertTriangle,
-    accent: 'from-rose-500/20 via-orange-500/10 to-transparent',
-    iconClassName: 'text-rose-200',
-    borderClassName: 'border-rose-500/25 hover:border-rose-400/45',
-    ringClassName: 'ring-rose-500/10',
+    color: 'from-rose-500 to-orange-600',
   },
   {
     href: '/topics/block-working-manual/block-competency-certificate',
@@ -87,10 +66,7 @@ const blockWorkingManualTopics = [
     subtitle: '2.2',
     description: 'Training, certification, and validity requirements for block working staff',
     icon: BadgeCheck,
-    accent: 'from-violet-500/20 via-indigo-500/10 to-transparent',
-    iconClassName: 'text-violet-200',
-    borderClassName: 'border-violet-500/25 hover:border-violet-400/45',
-    ringClassName: 'ring-violet-500/10',
+    color: 'from-violet-500 to-indigo-600',
   },
   {
     href: '/topics/block-working-manual/authority-to-proceed',
@@ -99,85 +75,84 @@ const blockWorkingManualTopics = [
     description:
       "The Driver shall not take his train from a block station unless he has been given an 'Authority to proceed' on single line, either,",
     icon: Ticket,
-    accent: 'from-amber-500/20 via-orange-500/10 to-transparent',
-    iconClassName: 'text-amber-200',
-    borderClassName: 'border-amber-500/25 hover:border-amber-400/45',
-    ringClassName: 'ring-amber-500/10',
+    color: 'from-amber-500 to-orange-600',
   },
 ]
 
+
 const BlockWorkingManual = () => {
   return (
-    <section className="relative min-h-screen overflow-x-hidden bg-linear-to-b from-slate-950 via-slate-900 to-sky-950/60 px-4 py-12 sm:px-6 lg:px-8">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_45%_at_50%_-15%,rgba(56,189,248,0.14),transparent)]" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_55%_30%_at_80%_0%,rgba(14,165,233,0.10),transparent)]" />
-
-      <div className="relative mx-auto max-w-7xl">
-        <Link
-          href="/topics"
-          className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-sky-100/80 transition hover:text-white"
-        >
-          <ChevronRight className="h-4 w-4 rotate-180" />
-          Back to topics
-        </Link>
-
-        <div className="rounded-3xl border border-sky-500/30 bg-slate-900/70 px-8 py-8 text-center shadow-xl shadow-black/20 ring-1 ring-sky-500/15 backdrop-blur-sm sm:px-12 sm:py-10">
-          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border border-white/10 bg-white/5">
-            <Wrench className="h-7 w-7 text-sky-200" strokeWidth={1.75} />
-          </div>
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-sky-300/80">Topics</p>
-          <h1 className="mt-3 bg-linear-to-r from-sky-100 via-cyan-100 to-blue-100 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-4xl">
+    <div className="min-h-screen bg-linear-to-br from-sky-50 via-cyan-50 to-blue-50 py-8 sm:py-12">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mb-8 text-center sm:mb-12">
+          <h1 className="mb-4 bg-linear-to-r from-sky-600 via-cyan-600 to-blue-600 bg-clip-text text-3xl font-bold text-transparent sm:mb-6 sm:text-4xl md:text-5xl lg:text-6xl">
             Block Working Manual
           </h1>
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
-            Browse block working study topics — instruments, PLCT, private numbers, station diary, and TSR.
-          </p>
+
+          <div className="mx-auto max-w-3xl rounded-xl border border-white/20 bg-white/80 p-4 shadow-lg backdrop-blur-sm sm:rounded-2xl sm:p-6">
+            <p className="mb-3 text-sm text-gray-600 sm:mb-4 sm:text-base md:text-lg">
+              Browse block working study topics — instruments, PLCT, private numbers, station diary, and TSR.
+            </p>
+            <p className="text-xs text-gray-500 sm:text-sm">Choose a topic below</p>
+          </div>
         </div>
 
-        <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 sm:gap-6 lg:gap-8">
           {blockWorkingManualTopics.map((topic) => {
             const Icon = topic.icon
 
             return (
-              <Link
-                key={topic.href}
-                href={topic.href}
-                className={`group relative overflow-hidden rounded-3xl border bg-slate-900/65 p-6 shadow-xl shadow-black/20 ring-1 backdrop-blur-sm transition duration-200 hover:-translate-y-1 hover:bg-slate-900/80 ${topic.borderClassName} ${topic.ringClassName}`}
-              >
-                <div className={`pointer-events-none absolute inset-0 bg-linear-to-br ${topic.accent}`} />
-                <div className="relative flex h-full flex-col">
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="rounded-2xl border border-white/10 bg-white/5 p-3 shadow-lg shadow-black/10">
-                      <Icon className={`h-7 w-7 ${topic.iconClassName}`} strokeWidth={2.2} />
+              <div key={topic.href}>
+                <div className="flex h-full flex-col overflow-hidden rounded-xl border border-white/20 bg-white/90 shadow-lg backdrop-blur-sm transition-all duration-300 hover:shadow-2xl sm:rounded-2xl">
+                  <div className={`relative overflow-hidden bg-linear-to-r ${topic.color} p-4 sm:p-6`}>
+                    <div className="absolute inset-0 bg-black/5" />
+                    <div className="relative z-10 flex items-start justify-between">
+                      <div className="flex-1">
+                        <Icon className="mb-2 h-9 w-9 text-white sm:h-10 sm:w-10" strokeWidth={1.75} />
+                        <h3 className="mb-1 text-lg font-bold text-white sm:text-xl">{topic.title}</h3>
+                      </div>
                     </div>
-                    <span className="text-xl leading-none text-slate-400 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-white">
-                      →
-                    </span>
                   </div>
 
-                  <div className="mt-6">
-                    <p className="text-xs font-semibold uppercase tracking-[0.22em] text-slate-400">
+                  <div className="flex flex-1 flex-col p-4 sm:p-6">
+                    <p className="mb-2 text-xs font-semibold tracking-wide text-gray-500 uppercase">
                       {topic.subtitle}
                     </p>
-                    <h2 className="mt-2 text-2xl font-bold tracking-tight text-white">{topic.title}</h2>
-                    <p className="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
-                      {topic.description}
-                    </p>
-                  </div>
+                    <p className="mb-4 flex-1 text-sm text-gray-600 sm:text-base">{topic.description}</p>
 
-                  <div className="mt-6 flex items-center gap-2 text-sm font-medium text-slate-200">
-                    <span>Open topic</span>
-                    <span className="transition-transform duration-200 group-hover:translate-x-1" aria-hidden>
-                      →
-                    </span>
+                    <div className="mt-auto border-t border-gray-200 pt-4">
+                      <Link
+                        href={topic.href}
+                        className={`inline-flex items-center bg-linear-to-r ${topic.color} bg-clip-text text-sm font-semibold text-transparent`}
+                      >
+                        Open topic
+                        <svg className="ml-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={2}
+                            d="M9 5l7 7-7 7"
+                          />
+                        </svg>
+                      </Link>
+                    </div>
                   </div>
                 </div>
-              </Link>
+              </div>
             )
           })}
         </div>
+
+        <div className="mt-12 text-center">
+          <div className="inline-block rounded-xl border border-white/20 bg-white/60 p-6 shadow-lg backdrop-blur-sm">
+            <p className="text-sm text-gray-600">
+              <span className="font-semibold text-sky-600">{blockWorkingManualTopics.length}</span> Block Working Manual{' '}
+              topics available
+            </p>
+          </div>
+        </div>
       </div>
-    </section>
+    </div>
   )
 }
 

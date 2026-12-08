@@ -56,6 +56,25 @@ export const timingsWise = {
     correct: 1,
     explanation: "12 months is the correct answer.",
   },
+  {
+    question: 'The target time for turning out ARMV from the sounding of the siren is __________ minutes',
+    options: ['10', '15', '20', '25'],
+    correct: 2,
+    explanation: 'The target time for turning out ARMV from the sounding of the siren is 20 minutes.',
+},
+{
+    question: 'According to Schedule of Dimensions, 2022, what is the minimum center to center distance between two adjacent straight tracks (in mm) in case of new works?',
+    options: ['4265', '4675', '4750', '5300'],
+    correct: 3,
+    explanation: 'According to Schedule of Dimensions, 2022, the minimum center to center distance between two adjacent straight tracks (in mm) in case of new works is 5300.',
+},
+{
+    question: 'Warning boards are provided at what distance before a neutral section?',
+    options: ['500 m and 250 m', '800 m and 400 m', '180 m and 120 m', 'None of the above'],
+    correct: 0,
+    explanation: 'Warning boards are provided at 500 m and 250 m before a neutral section.',
+},
+
 
 
 

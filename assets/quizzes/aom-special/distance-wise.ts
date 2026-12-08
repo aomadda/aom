@@ -71,6 +71,36 @@ export const distanceWise = {
     correct: 0,
     explanation: "When attaching or detaching an engine to a train, at what distance must the locomotive first come toa complete halt before proceeding further? 20 meters",
 },
+{
+    question: 'The Electrified Broad Gauge route on Indian Railway (including DFCCIL) as on 31.03.2026 was ________',
+    options: ['65,510 km', '67,230 km', '68,439 km', '69,873 km'],
+    correct: 3,
+    explanation: 'The Electrified Broad Gauge route on Indian Railway (including DFCCIL) as on 31.03.2026 was 69,873 km.',
+},
+{
+    question: 'At an intermediate station with MACLS on double line, what is the adequate distance beyond the starter that must be kept clear for taking OFF the Home signal?',
+    options: ['120 m', '180 m', '300 m', '400 m'],
+    correct: 0,
+    explanation: 'At an intermediate station with MACLS on double line, the adequate distance beyond the starter that must be kept clear for taking OFF the Home signal is 120 m.',
+},
+{
+    question: 'According to RPC-4, what is the validity limit (in km) of Mail/Express train with LHB rake with round trip BPC?',
+    options: ['3500', '4000', '4500', '5000'],
+    correct: 1,
+    explanation: 'According to RPC-4, what is the validity limit (in km) of Mail/Express train with LHB rake with round trip BPC is 4000.',
+},
+{
+    question: 'In MACLS territory, Goods warnig board to warn the Loco Pilot of approaching a stop signal is provided at a distance of ________ meters in rear of the First stop signal of a station.',
+    options: ['1200', '1400', '1500', '1600'],
+    correct: 1,
+    explanation: 'In MACLS territory, Goods warnig board to warn the Loco Pilot of approaching a stop signal is provided at a distance of 1400 meters in rear of the First stop signal of a station.',
+},
+{
+    question: 'In single distant territory, the adequate distance between the distant signal and the first stop signal should not be less than _______',
+    options: ['1000 m', '1500 m', '2000 m', '2500 m'],
+    correct: 0,
+    explanation: '1000 m is the adequate distance between the distant signal and the first stop signal.',
+},
 
 
 
