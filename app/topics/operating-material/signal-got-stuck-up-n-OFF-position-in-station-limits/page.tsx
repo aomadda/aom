@@ -22,12 +22,12 @@ const SignalGotStuckUpInOFFPositionInStationLimitsPage = () => {
         {stuckOff.map((text) => (
           <li
             key={text}
-            className="flex gap-3.5 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 shadow-sm ring-1 ring-white/4 transition-all duration-300 hover:border-amber-500/30 hover:bg-slate-900/60 hover:shadow-md hover:shadow-amber-950/20 sm:gap-5 sm:p-5"
+            className="flex gap-3.5 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:border-slate-300 hover:bg-slate-50 hover:shadow-md hover:shadow-amber-950/20 sm:gap-5 sm:p-5"
           >
             <span className="mt-0.5 shrink-0 text-amber-300" aria-hidden>
               →
             </span>
-            <p className="text-[15px] leading-[1.75] text-slate-300 sm:text-base">{text}</p>
+            <p className="text-[15px] leading-[1.75] text-slate-800 sm:text-base">{text}</p>
           </li>
         ))}
       </ul>

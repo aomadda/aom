@@ -24,12 +24,12 @@ const DepartureSignalGotStuckUpInOFFPositionAtAnAdvanceStationPage = () => {
         {departureStuckOff.map((text, index) => (
           <li
             key={text}
-            className="flex gap-3.5 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 shadow-sm ring-1 ring-white/4 transition-all duration-300 hover:border-amber-500/30 hover:bg-slate-900/60 hover:shadow-md hover:shadow-amber-950/20 sm:gap-5 sm:p-5"
+            className="flex gap-3.5 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:border-slate-300 hover:bg-slate-50 hover:shadow-md hover:shadow-amber-950/20 sm:gap-5 sm:p-5"
           >
-            <span className="mt-0.5 inline-flex h-9 min-w-9 shrink-0 items-center justify-center rounded-xl bg-linear-to-br from-amber-400/25 to-orange-600/25 px-2 text-sm font-bold text-amber-100 ring-1 ring-amber-400/35">
+            <span className="mt-0.5 inline-flex h-9 min-w-9 shrink-0 items-center justify-center rounded-full bg-sky-600 px-2 text-sm font-bold text-white">
               {index + 1}
             </span>
-            <p className="pt-1 text-[15px] leading-[1.75] text-slate-300 sm:text-base">{text}</p>
+            <p className="pt-1 text-[15px] leading-[1.75] text-slate-800 sm:text-base">{text}</p>
           </li>
         ))}
       </ul>

@@ -1,88 +1,149 @@
-import React from 'react'
+import Link from 'next/link'
 
-const objectiveItems = [
-  '1. Optimum and effective utilization of crew by maintaining inventory of all crews at home stations and at out stations.',
-  '2. Effective scheduling and assignment of train crew by receiving information of train call and depending upon the type of traction and sections to be covered, assign the most suitable crew.',
-  '3. Manpower planning for ensuring availability of appropriate crew by monitoring road learning and training of crew to operate the locomotive of different traction and gauges.',
-  '4. Schedule periodic rests of the crew based on total duty hours completed from the beginning of the fortnight.',
-  '5. Serve as a tool for giving calls to crew in a most effective manner.',
-  '6. Monitoring of training of staff due for promotion and refresher courses and also the staff whose competency certificate is due for renewal.',
-  '7. Monitoring of the crew productivity by calculating total hours of duty worked, total kilometers earned by each staff',
-  '8. Monitor 10 Hrs duty and HOER rules by providing prior information of the crew and past trend analysis of the sections.',
-  '9. To server as a tool for controlling payment of the over time and kilometer allowance.',
-  '10. Act as a tool for making the crew lobbies more or less paperless.',
-] as const
+const colors = [
+  'bg-rose-600',
+  'bg-sky-600',
+  'bg-emerald-600',
+  'bg-amber-600',
+  'bg-violet-600',
+  'bg-cyan-700',
+  'bg-indigo-600',
+  'bg-orange-600',
+  'bg-teal-700',
+  'bg-fuchsia-700',
+]
+
+type Item = { mark: string; text: string }
+
+function Badge({ mark, color }: { mark: string; color: string }) {
+  return (
+    <span
+      className={`mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full px-2 text-xs font-bold whitespace-nowrap text-white ${color}`}
+    >
+      {mark}
+    </span>
+  )
+}
+
+function Items({ items, color }: { items: Item[]; color: string }) {
+  return (
+    <ol className="mt-3 space-y-3">
+      {items.map((item) => (
+        <li key={`${item.mark}-${item.text}`} className="flex items-start gap-2">
+          <Badge mark={item.mark} color={color} />
+          <p className="text-[15px] leading-7">{item.text}</p>
+        </li>
+      ))}
+    </ol>
+  )
+}
+
+const objectiveItems: Item[] = [
+  {
+    mark: '1',
+    text: 'Optimum and effective utilization of crew by maintaining inventory of all crews at home stations and at out stations.',
+  },
+  {
+    mark: '2',
+    text: 'Effective scheduling and assignment of train crew by receiving information of train call and depending upon the type of traction and sections to be covered, assign the most suitable crew.',
+  },
+  {
+    mark: '3',
+    text: 'Manpower planning for ensuring availability of appropriate crew by monitoring road learning and training of crew to operate the locomotive of different traction and gauges.',
+  },
+  {
+    mark: '4',
+    text: 'Schedule periodic rests of the crew based on total duty hours completed from the beginning of the fortnight.',
+  },
+  {
+    mark: '5',
+    text: 'Serve as a tool for giving calls to crew in a most effective manner.',
+  },
+  {
+    mark: '6',
+    text: 'Monitoring of training of staff due for promotion and refresher courses and also the staff whose competency certificate is due for renewal.',
+  },
+  {
+    mark: '7',
+    text: 'Monitoring of the crew productivity by calculating total hours of duty worked, total kilometers earned by each staff',
+  },
+  {
+    mark: '8',
+    text: 'Monitor 10 Hrs duty and HOER rules by providing prior information of the crew and past trend analysis of the sections.',
+  },
+  {
+    mark: '9',
+    text: 'To server as a tool for controlling payment of the over time and kilometer allowance.',
+  },
+  {
+    mark: '10',
+    text: 'Act as a tool for making the crew lobbies more or less paperless.',
+  },
+]
+
+const coverageRows = [
+  ['Loco Pilot -', '109702 +'],
+  ['Train Mangers -', '35274+'],
+  ['Active CMS Lobby-', '742+'],
+  ['Call Serve per Day -', '84822+'],
+]
 
 const CMS = () => {
   return (
-    <section className="relative min-h-screen overflow-x-hidden bg-linear-to-b from-slate-950 via-slate-900 to-amber-950/35 px-4 py-12 sm:px-6 lg:px-8">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_65%_40%_at_50%_-12%,rgba(251,191,36,0.10),transparent)]" />
-      <div className="relative mx-auto max-w-5xl">
-        <header className="mb-10 text-center sm:mb-12">
-          <h1 className="bg-linear-to-r from-amber-100 via-orange-100 to-rose-100 bg-clip-text text-3xl font-extrabold leading-tight tracking-tight text-transparent sm:text-4xl md:text-[2.35rem]">
-            Crew Management System (CMS)
-          </h1>
-          <div className="mx-auto mt-6 h-px max-w-xs bg-linear-to-r from-transparent via-amber-500/45 to-transparent" />
+    <div className="min-h-screen bg-slate-50 px-4 py-10 text-slate-800 sm:px-6">
+      <div className="mx-auto max-w-4xl">
+        <Link
+          href="/topics/information-technology-apps"
+          className="text-sm font-semibold text-sky-700 hover:text-sky-800"
+        >
+          Information technology apps
+        </Link>
+
+        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
+          <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">Crew Management System (CMS)</h1>
         </header>
 
-        <article className="rounded-2xl border border-amber-500/25 bg-slate-900/55 p-6 shadow-xl shadow-black/25 ring-1 ring-amber-500/10 backdrop-blur-md sm:p-8">
-          <p className="text-base leading-relaxed text-slate-200/95 sm:text-[1.05rem] sm:leading-[1.8]">
+        <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <p className="text-[15px] leading-7">
             {`Crew management system is aimed at providing information regarding the crew at all times. It assist user in providing information regarding the presence of crew at home station or out station, maintain their status-wise records and assign crew to the trains. It shall also maintain information regarding the periodic and other rests, Road Learning, Traction Knowledge, Training Scheduling, PME, DAR actions etc.`}
           </p>
-        </article>
+        </section>
 
-        <div className="mt-8 space-y-8">
-          <section className="rounded-2xl border border-orange-500/20 bg-slate-900/45 p-6 shadow-lg shadow-black/20 ring-1 ring-orange-500/10 backdrop-blur-sm sm:p-8">
-            <p className="text-base font-medium leading-relaxed text-amber-100/95 sm:text-[1.05rem] sm:leading-[1.8]">
-              {`The software Crew management system is being developed with the following objective: -`}
-            </p>
-            <ul className="mt-6 list-none space-y-3.5 p-0">
-              {objectiveItems.map((text) => (
-                <li
-                  key={text}
-                  className="group flex items-start gap-3 rounded-2xl border border-white/8 bg-slate-950/35 px-4 py-3.5 text-base leading-relaxed text-slate-200/95 shadow-sm shadow-black/10 sm:px-5 sm:text-[1.05rem] sm:leading-[1.8]"
-                >
-                  <span
-                    className="mt-2.5 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-amber-300/80 ring-2 ring-amber-400/15"
-                    aria-hidden
-                  />
-                  <span>{text}</span>
-                </li>
-              ))}
-            </ul>
-          </section>
+        <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <p className="text-[15px] font-semibold leading-7 text-sky-800">
+            {`The software Crew management system is being developed with the following objective: -`}
+          </p>
+          <Items items={objectiveItems} color={colors[6]} />
+        </section>
 
-          <section className="rounded-2xl border border-rose-500/20 bg-slate-900/45 p-6 shadow-lg shadow-black/20 ring-1 ring-rose-500/10 backdrop-blur-sm sm:p-8">
-            <h2 className="text-xl font-bold tracking-tight text-rose-100 sm:text-2xl">Objective</h2>
-            <blockquote className="mt-6 border-l-4 border-amber-500/50 bg-slate-950/30 py-1 pl-5 pr-1 text-base italic leading-relaxed text-slate-200/95 sm:text-[1.05rem] sm:leading-[1.8]">
-              {`"Crew management system is aimed at providing information regarding the crew at all times. It assist user in providing information regarding the presence of crew at home station or out station, maintain their status-wise records and assign crew to the trains. It shall also maintain information regarding the periodic and other rests, Road Learning, Traction Knowledge, Training Scheduling, PME, DAR actions etc."`}
-            </blockquote>
-          </section>
+        <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-[15px] font-semibold leading-7 text-emerald-800">Objective</h2>
+          <p className="mt-3 rounded-xl border-l-4 border-emerald-500 bg-emerald-50 px-4 py-3 text-[15px] leading-7">
+            {`"Crew management system is aimed at providing information regarding the crew at all times. It assist user in providing information regarding the presence of crew at home station or out station, maintain their status-wise records and assign crew to the trains. It shall also maintain information regarding the periodic and other rests, Road Learning, Traction Knowledge, Training Scheduling, PME, DAR actions etc."`}
+          </p>
+        </section>
 
-          <section className="rounded-2xl border border-amber-500/20 bg-slate-900/45 p-6 shadow-lg shadow-black/20 ring-1 ring-amber-500/10 backdrop-blur-sm sm:p-8">
-            <h2 className="text-xl font-bold tracking-tight text-amber-100 sm:text-2xl">CMS COVERAGE</h2>
-            <dl className="mt-6 space-y-4">
-              <div className="flex flex-col gap-1 rounded-xl border border-white/8 bg-slate-950/30 px-4 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:px-5">
-                <dt className="text-base font-medium text-amber-100/90">Loco Pilot -</dt>
-                <dd className="text-base font-medium text-slate-100 sm:text-right">109702 +</dd>
-              </div>
-              <div className="flex flex-col gap-1 rounded-xl border border-white/8 bg-slate-950/30 px-4 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:px-5">
-                <dt className="text-base font-medium text-amber-100/90">Train Mangers -</dt>
-                <dd className="text-base font-medium text-slate-100 sm:text-right">35274+</dd>
-              </div>
-              <div className="flex flex-col gap-1 rounded-xl border border-white/8 bg-slate-950/30 px-4 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:px-5">
-                <dt className="text-base font-medium text-amber-100/90">Active CMS Lobby-</dt>
-                <dd className="text-base font-medium text-slate-100 sm:text-right">742+</dd>
-              </div>
-              <div className="flex flex-col gap-1 rounded-xl border border-white/8 bg-slate-950/30 px-4 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:px-5">
-                <dt className="text-base font-medium text-amber-100/90">Call Serve per Day -</dt>
-                <dd className="text-base font-medium text-slate-100 sm:text-right">84822+</dd>
-              </div>
-            </dl>
-          </section>
-        </div>
+        <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-[15px] font-semibold leading-7 text-amber-800">CMS COVERAGE</h2>
+          <div className="mt-3 overflow-x-auto rounded-xl border border-slate-200">
+            <table className="w-full min-w-160 border-collapse text-left">
+              <tbody>
+                {coverageRows.map((row) => (
+                  <tr key={row[0]} className="border-t border-slate-200 first:border-t-0">
+                    <td className="px-4 py-3 align-top">
+                      <span className="inline-flex rounded-full bg-sky-100 px-3 py-1 text-sm font-semibold text-sky-900">
+                        {row[0]}
+                      </span>
+                    </td>
+                    <td className="px-4 py-3 text-[15px] leading-7">{row[1]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
       </div>
-    </section>
+    </div>
   )
 }
 

@@ -1,13 +1,11 @@
-import React from 'react'
 import ESS from '@/components/information-technology-apps/ESS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `EMPLOYEE SELF SERVICE & INTERNAL APPLICATIONS (ESS) | AOM Adda`,
+}
 
 const ESSPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <ESS />
-    </ITApplicationsPageLayout>
-  )
+  return <ESS />
 }
 
 export default ESSPage

@@ -1,13 +1,11 @@
-import React from 'react'
 import EWSS from '@/components/information-technology-apps/EWSS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `E-WORKING SOFTWARE SOLUTION (EWSS) | AOM Adda`,
+}
 
 const EWSSPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <EWSS />
-    </ITApplicationsPageLayout>
-  )
+  return <EWSS />
 }
 
 export default EWSSPage

@@ -1,13 +1,11 @@
-import React from 'react'
 import RMS from '@/components/information-technology-apps/RMS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `Railway Management System (RMS) | AOM Adda`,
+}
 
 const RMSPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <RMS />
-    </ITApplicationsPageLayout>
-  )
+  return <RMS />
 }
 
 export default RMSPage

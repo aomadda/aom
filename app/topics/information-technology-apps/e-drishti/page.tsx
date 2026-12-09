@@ -1,13 +1,11 @@
-import React from 'react'
 import EDrishti from '@/components/information-technology-apps/EDrishti'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `E-DRISHTI / RAILDRISHTI | AOM Adda`,
+}
 
 const EDrishtiPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <EDrishti />
-    </ITApplicationsPageLayout>
-  )
+  return <EDrishti />
 }
 
 export default EDrishtiPage

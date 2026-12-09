@@ -1,346 +1,163 @@
-import React from 'react'
+import { EstTopicPage, EstCard, EstList } from './EstTopicShell'
 
 const ServiceRules = () => {
-  const rules = [
-    {
-      label: 'CCL (Child Care Leave)',
-      text: 'CCL can be combined with any other kind of leave.',
-    },
-    {
-      label: 'MACP (Modified Assured Career Progression)',
-      text: 'MACP has become operational w.e.f 1-09-2008. (For SMs the first MACP will be Level -7, 2nd MACP= Level-8 and the 3rd MACP will be Level-9 w.e.f 16-02-2018)',
-    },
-    {
-      label: 'Family Pension',
-      text: 'Post retiral spouse is eligible for Family Pension.',
-    },
-    {
-      label: 'LTC (Leave Travel Concession) and CCL',
-      text: 'LTC cannot be availed alongwith Child Care Leave.',
-    },
-    {
-      label: 'EL (Earned Leave) Credit',
-      text: 'EL is credited in advance @ 15 days on 1st January and 1st July every year (5/2 days per completed calender month).',
-    },
-    {
-      label: 'HPL (Half Pay Leave) Credit',
-      text: 'HPL is credited in advance @ 10 days on 1st January and 1st July every year (5/3 days per completed calendar month).',
-    },
-    {
-      label: 'Maternity Leave',
-      text: '180 days Maternity Leave is allowed for female government employees having less than two children.',
-    },
-    {
-      label: 'Suspension - Subsistence Allowance',
-      text: '50% Subsistence Allowance is allowed during suspension for the first three months.',
-    },
-    {
-      label: 'GPF (General Provident Fund)',
-      text: 'GPF subscription can be enhanced twice and reduced once in a financial year.',
-    },
-    {
-      label: 'LND (Leave Not Due)',
-      text: '360 days LND can be used during the entire service period.',
-    },
-    {
-      label: 'HPL - Leave in Excess',
-      text: 'If leave is used in excess, HPL account is debited but leave salary is not paid.',
-    },
-    {
-      label: 'Retirement Gratuity - Recovery',
-      text: 'Recovery of government dues from Retirement Gratuity is permitted without the consent of the government employee.',
-    },
-    {
-      label: 'Minimum & Maximum Pension',
-      text: 'Minimum pension Rs. 3500 PM / Rs. 9000 PM and maximum pension Rs. 45,000 PM / Rs. 1,25,000 PM come into force from 1/1/2006 and 1/1/2016 respectively.',
-    },
-    {
-      label: 'LTC during Suspension',
-      text: 'An officer under suspension cannot avail LTC, but his family can avail LTC.',
-    },
-    {
-      label: 'Court Attachment - Subsistence Allowance',
-      text: 'Amount payable due to Court Attachment shall not be recovered from Subsistence Allowance.',
-    },
-    {
-      label: 'Maternity Leave (Unmarried Women)',
-      text: 'Unmarried female government employees are also eligible for Maternity Leave subject to other conditions, i.e., after adoption and CCL.',
-    },
-    {
-      label: 'SAS Apprentice - Pension',
-      text: 'Service rendered as SAS Apprentice qualifies for pension.',
-    },
-    {
-      label: 'Deputation Allowance',
-      text: 'Deputation Allowance is allowed up to 5% with a maximum of Rs. 4500 PM if the officer is on deputation at the same station; Rs. 9000 PM if on deputation at another station.',
-    },
-    {
-      label: 'FR 24 - Increment Bar',
-      text: 'Increment bar under FR 24 applies only to the increment falling due after the date of issue of orders in this regard.',
-    },
-    {
-      label: 'CCL for Single Male Parent',
-      text: 'Single male parents can avail CCL.',
-    },
-    {
-      label: 'LTC - Air Travel (Level 9)',
-      text: 'An officer drawing pay at Level 9 is entitled to travel by air for LTC benefit.',
-    },
-    {
-      label: 'TA - Air Travel (Level 6+)',
-      text: 'An officer drawing pay at Level 6 and above is entitled to travel by air for TA benefit.',
-    },
-    {
-      label: 'AC First Class (Level 12)',
-      text: 'An officer drawing pay at Level 12 is entitled to travel by AC First Class train.',
-    },
-    {
-      label: 'Leave during Suspension',
-      text: 'Leave shall not be granted to a government employee during suspension for the period applied for.',
-    },
-    {
-      label: 'Pension - Minimum Qualifying Service',
-      text: 'Minimum qualifying service for pension is 10 years.',
-    },
-    {
-      label: 'Maximum Retirement Gratuity',
-      text: 'Maximum Retirement Gratuity is Rs. 20,00,000 w.e.f 01-01-2016.',
-    },
-    {
-      label: 'Extra Pension (90-95 years)',
-      text: 'Pensioner / Family Pensioner from 90 years to 95 years of age is allowed additional 40% pension / family pension.',
-    },
-    {
-      label: 'Car Transport - Packing Charges',
-      text: 'If car is transported by passenger train, packing charges are not allowed.',
-    },
-    {
-      label: 'Joining Time - Own Request Transfer',
-      text: 'Joining Time is not allowed for transfer on own request.',
-    },
-    {
-      label: 'Casual Leave - Joining Time',
-      text: 'Casual Leave shall not be combined with Joining Time.',
-    },
-    {
-      label: 'Retirement Gratuity - Minimum Service',
-      text: 'Minimum qualifying service for Retirement Gratuity is 5 years.',
-    },
-    {
-      label: 'Spouse Transfer - Transfer Grant',
-      text: 'If transfer takes place 60 days after the spouse\'s transfer, 50% Transfer Grant is allowed to the transferred spouse.',
-    },
-    {
-      label: 'TA on Retirement - Resignation/Dismissal',
-      text: 'TA on retirement is not allowed to government employees who have resigned, been dismissed or compulsorily retired from service as a disciplinary measure.',
-    },
-    {
-      label: 'LTC - Re-employed Officers',
-      text: 'Re-employed officers are eligible for LTC if re-joined immediately after retirement.',
-    },
-    {
-      label: 'LTC - Both Spouses Government Employees',
-      text: 'If both husband and wife are government employees, both are allowed to encash leave when availing LTC.',
-    },
-    {
-      label: 'TA/DA - Daily Allowance (Headquarters)',
-      text: 'For TA/DA benefit, 30% Daily Allowance is allowed if absent from headquarters up to 6 hours and 70% Daily Allowance if absent from 6 hours to 12 hours.',
-    },
-    {
-      label: 'Transfer - City Classification (Y/Z to X)',
-      text: 'A government employee transferred from Y or Z class city to X class city is allowed the rates indicated for X class city.',
-    },
-    {
-      label: '7th Pay Commission - Apex Scale',
-      text: 'As per 7th Pay Commission, Apex scale pay is Rs. 2,25,000.',
-    },
-    {
-      label: 'LTC - Adoption',
-      text: 'A government employee residing in own town is allowed LTC only for return journey when legally adopting a child.',
-    },
-    {
-      label: 'Leave - Joining Time Combination',
-      text: 'Leaves can be combined with Joining Time, but cannot be combined before.',
-    },
-    {
-      label: 'Suspension - Medical Reimbursement',
-      text: 'Medical reimbursement is allowed to a suspended officer during the suspension period.',
-    },
-    {
-      label: 'Dies-Non - CEA/Hostel Subsidy',
-      text: 'CEA/Hostel subsidy reimbursement is not allowed during dies-non period.',
-    },
-    {
-      label: 'Disabled Employees - Transport Allowance',
-      text: 'Double transport allowance is allowed for disabled employees.',
-    },
-    {
-      label: 'Disabled Children - CEA/Hostel Subsidy',
-      text: 'For children with disabilities, CEA/Hostel subsidy reimbursement is allowed at double the normal rate.',
-    },
-    {
-      label: 'Hostel Subsidy and CEA',
-      text: 'Both Hostel subsidy and Children Education Allowance cannot be availed simultaneously.',
-    },
-    {
-      label: 'LTC - Closed Holidays',
-      text: 'LTC can be availed only on closed holidays, without taking any leave.',
-    },
-    {
-      label: 'CCL - Minimum Period',
-      text: 'CCL (Child Care Leave) can be granted for less than 15 days. It can be availed in 3 spells in a calendar year.',
-    },
-    {
-      label: 'CCL - Maximum for Two Children',
-      text: 'Maximum 730 days CCL for two children during entire service period.',
-    },
-    {
-      label: 'CCL - Child Age Limit',
-      text: 'CCL is not allowed if child is 18 years or above. In case of children with disabilities/mental challenges, it is allowed up to 22 years of age.',
-    },
-    {
-      label: 'MACP - Benchmark Upgrade',
-      text: 'Benchmark for MACP grant was upgraded from "Good" to "Very Good".',
-    },
-    {
-      label: 'ACP/MACP - Dies-Non Period',
-      text: 'Dies-non period is not counted as normal service for benefit of financial upgradation under ACP/MACP scheme.',
-    },
-    {
-      label: 'TA - Full Month Leave',
-      text: 'If an officer takes leave for full calendar month, transport allowance is not paid for that month.',
-    },
-    {
-      label: 'TA - Mid-Month Suspension',
-      text: 'If an officer is under suspension in the middle of month, transport allowance is paid proportionately for that month.',
-    },
-    {
-      label: 'Suspension - Qualifying for Pension',
-      text: 'Period of suspension counts as qualifying service for pension.',
-    },
-    {
-      label: 'Casual Leave - Combination',
-      text: 'Casual leave can be combined with leave.',
-    },
-    {
-      label: 'LPR - Commuted Leave',
-      text: 'Commuted Leave is not granted in respect of LPR (Leave Preparatory to Retirement).',
-    },
-    {
-      label: 'Date of Retirement - 1st of Month',
-      text: 'If a government employee\'s date of birth is 1st of month, he shall retire from service on the afternoon of the last day of the preceding month in the year he completed 60 years of age, which is one day before his 60th birthday.',
-    },
-    {
-      label: 'Family Pension - Widow Remarriage',
-      text: 'Family Pension is allowed to childless widow even after remarriage.',
-    },
-    {
-      label: 'GPF - Cessation before Retirement',
-      text: 'GPF (General Provident Fund) subscription is stopped three months before retirement.',
-    },
-    {
-      label: 'Leave Not Due - Debit',
-      text: 'Leave Not Due is to be debited to Half Pay Leave account, which the government employee shall earn subsequently.',
-    },
-    {
-      label: 'Family Pension - Rate',
-      text: 'Family Pension at normal rate is 30% of last pay.',
-    },
-    {
-      label: 'Honorarium / Funds',
-      text: 'Honorarium and funds are drawn from Indian Consolidated Fund.',
-    },
-    {
-      label: 'Leave Conversion - Time Limit',
-      text: 'Request for conversion of one kind of leave into another kind of leave shall be submitted within 30 days of joining duty.',
-    },
-    {
-      label: 'SC - Reservation in Direct Recruitment',
-      text: 'Reservation in Direct Recruitment for SC (Scheduled Castes) is 15%.',
-    },
-    {
-      label: 'Increment - Casual Leave',
-      text: 'If employee is on CL (Casual Leave) on 1st July / 1st January, increment may be granted.',
-    },
-    {
-      label: 'Paternity Leave',
-      text: '15 days of paternity leave is allowed for male government employees with less than two surviving children.',
-    },
-    {
-      label: 'CGHS - Private Ward Facility',
-      text: 'A Government Servant whose Basic Pay is more than Rs. 63,100 is entitled to reimburse Private Ward facility under CGHS.',
-    },
-    {
-      label: 'CEA and Hostel Subsidy - Rates',
-      text: 'Reimbursement of CEA for normal child is Rs. 2250 per month and Hostel subsidy is Rs. 6750 per month.',
-    },
-    {
-      label: 'GPF Subscription - Limits',
-      text: 'GPF subscription can be made minimum 6% of Basic Pay and maximum of 100% Basic Pay.',
-    },
-    {
-      label: 'Casual Leave - Special Combination',
-      text: 'Casual Leave can be combined with Special Casual Leave / Vacation but not with any other kind of leave.',
-    },
-    {
-      label: 'EOL/Dies-Non - EL Reduction',
-      text: '1/10th of EOL/Dies-non availed during the previous half year subject to maximum of 15 days and to the extent of such credit of EL will be reduced.',
-    },
-    {
-      label: 'Dies-Non - HPL Reduction',
-      text: '1/18th of Dies-non availed during the previous half year subject to maximum of 10 days and to the extent of such credit of HPL will be reduced.',
-    },
-    {
-      label: 'LPR - Commuted Leave / LND',
-      text: 'Commuted Leave / LND cannot be granted in the case of Leave Preparatory to Retirement.',
-    },
-    {
-      label: 'Commuted Leave - HPL Debit',
-      text: 'If commuted leave is taken, twice the number of days availed should be debited in the half pay leave account.',
-    },
-    {
-      label: 'LTC - EL Encashment',
-      text: 'Maximum of 10 days of EL in one occasion and maximum of 60 days in entire career can be encashed while availing LTC.',
-    },
-  ]
-
   return (
-    <div className="min-h-screen bg-linear-to-br from-slate-900 via-slate-800 to-rose-950/20 py-10 px-2 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
-        {/* Header */}
-        <section className="bg-slate-800/80 rounded-2xl shadow-xl border border-slate-700 overflow-hidden mb-8">
-          <div className="bg-linear-to-r from-rose-800 to-rose-900 text-white px-6 py-6">
-            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-center">
-              SUBSTANCE OF SERVICE RULES
-            </h1>
-          </div>
-        </section>
-
-        {/* Rules List */}
-        <section className="space-y-4">
-          {rules.map((rule, index) => (
-            <div
-              key={index}
-              className="group rounded-xl border border-slate-600/60 bg-slate-800/80 shadow-lg overflow-hidden hover:border-rose-500/40 hover:bg-slate-700/50 transition-all duration-300"
-            >
-              <div className="flex gap-4 p-5 sm:p-6">
-                <span className="shrink-0 flex h-10 w-10 items-center justify-center rounded-lg bg-rose-800/40 text-rose-300 font-bold text-sm group-hover:bg-rose-700/50 transition-colors">
-                  {index + 1}
-                </span>
-                <div className="min-w-0 flex-1">
-                  <h3 className="text-rose-300 font-semibold text-base mb-1.5">
-                    {rule.label}
-                  </h3>
-                  <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
-                    {rule.text}
-                  </p>
-                </div>
-              </div>
-            </div>
-          ))}
-        </section>
-      </div>
-    </div>
+    <EstTopicPage title={`SUBSTANCE OF SERVICE RULES`}>
+      <EstCard>
+        <EstList color={0} items={[
+          { mark: `1`, text: `CCL (Child Care Leave)` },
+          { mark: `2`, text: `CCL can be combined with any other kind of leave.` },
+          { mark: `3`, text: `MACP (Modified Assured Career Progression)` },
+          { mark: `4`, text: `MACP has become operational w.e.f 1-09-2008. (For SMs the first MACP will be Level -7, 2nd MACP= Level-8 and the 3rd MACP will be Level-9 w.e.f 16-02-2018)` },
+          { mark: `5`, text: `Family Pension` },
+          { mark: `6`, text: `Post retiral spouse is eligible for Family Pension.` },
+          { mark: `7`, text: `LTC (Leave Travel Concession) and CCL` },
+          { mark: `8`, text: `LTC cannot be availed alongwith Child Care Leave.` },
+          { mark: `9`, text: `EL (Earned Leave) Credit` },
+          { mark: `10`, text: `EL is credited in advance @ 15 days on 1st January and 1st July every year (5/2 days per completed calender month).` },
+          { mark: `11`, text: `HPL (Half Pay Leave) Credit` },
+          { mark: `12`, text: `HPL is credited in advance @ 10 days on 1st January and 1st July every year (5/3 days per completed calendar month).` },
+          { mark: `13`, text: `Maternity Leave` },
+          { mark: `14`, text: `180 days Maternity Leave is allowed for female government employees having less than two children.` },
+          { mark: `15`, text: `Suspension - Subsistence Allowance` },
+          { mark: `16`, text: `50% Subsistence Allowance is allowed during suspension for the first three months.` },
+          { mark: `17`, text: `GPF (General Provident Fund)` },
+          { mark: `18`, text: `GPF subscription can be enhanced twice and reduced once in a financial year.` },
+          { mark: `19`, text: `LND (Leave Not Due)` },
+          { mark: `20`, text: `360 days LND can be used during the entire service period.` },
+          { mark: `21`, text: `HPL - Leave in Excess` },
+          { mark: `22`, text: `If leave is used in excess, HPL account is debited but leave salary is not paid.` },
+          { mark: `23`, text: `Retirement Gratuity - Recovery` },
+          { mark: `24`, text: `Recovery of government dues from Retirement Gratuity is permitted without the consent of the government employee.` },
+          { mark: `25`, text: `Minimum & Maximum Pension` },
+          { mark: `26`, text: `Minimum pension Rs. 3500 PM / Rs. 9000 PM and maximum pension Rs. 45,000 PM / Rs. 1,25,000 PM come into force from 1/1/2006 and 1/1/2016 respectively.` },
+          { mark: `27`, text: `LTC during Suspension` },
+          { mark: `28`, text: `An officer under suspension cannot avail LTC, but his family can avail LTC.` },
+          { mark: `29`, text: `Court Attachment - Subsistence Allowance` },
+          { mark: `30`, text: `Amount payable due to Court Attachment shall not be recovered from Subsistence Allowance.` },
+          { mark: `31`, text: `Maternity Leave (Unmarried Women)` },
+          { mark: `32`, text: `Unmarried female government employees are also eligible for Maternity Leave subject to other conditions, i.e., after adoption and CCL.` },
+          { mark: `33`, text: `SAS Apprentice - Pension` },
+          { mark: `34`, text: `Service rendered as SAS Apprentice qualifies for pension.` },
+          { mark: `35`, text: `Deputation Allowance` },
+          { mark: `36`, text: `Deputation Allowance is allowed up to 5% with a maximum of Rs. 4500 PM if the officer is on deputation at the same station; Rs. 9000 PM if on deputation at another station.` },
+          { mark: `37`, text: `FR 24 - Increment Bar` },
+          { mark: `38`, text: `Increment bar under FR 24 applies only to the increment falling due after the date of issue of orders in this regard.` },
+          { mark: `39`, text: `CCL for Single Male Parent` },
+          { mark: `40`, text: `Single male parents can avail CCL.` },
+          { mark: `41`, text: `LTC - Air Travel (Level 9)` },
+          { mark: `42`, text: `An officer drawing pay at Level 9 is entitled to travel by air for LTC benefit.` },
+          { mark: `43`, text: `TA - Air Travel (Level 6+)` },
+          { mark: `44`, text: `An officer drawing pay at Level 6 and above is entitled to travel by air for TA benefit.` },
+          { mark: `45`, text: `AC First Class (Level 12)` },
+          { mark: `46`, text: `An officer drawing pay at Level 12 is entitled to travel by AC First Class train.` },
+          { mark: `47`, text: `Leave during Suspension` },
+          { mark: `48`, text: `Leave shall not be granted to a government employee during suspension for the period applied for.` },
+          { mark: `49`, text: `Pension - Minimum Qualifying Service` },
+          { mark: `50`, text: `Minimum qualifying service for pension is 10 years.` },
+          { mark: `51`, text: `Maximum Retirement Gratuity` },
+          { mark: `52`, text: `Maximum Retirement Gratuity is Rs. 20,00,000 w.e.f 01-01-2016.` },
+          { mark: `53`, text: `Extra Pension (90-95 years)` },
+          { mark: `54`, text: `Pensioner / Family Pensioner from 90 years to 95 years of age is allowed additional 40% pension / family pension.` },
+          { mark: `55`, text: `Car Transport - Packing Charges` },
+          { mark: `56`, text: `If car is transported by passenger train, packing charges are not allowed.` },
+          { mark: `57`, text: `Joining Time - Own Request Transfer` },
+          { mark: `58`, text: `Joining Time is not allowed for transfer on own request.` },
+          { mark: `59`, text: `Casual Leave - Joining Time` },
+          { mark: `60`, text: `Casual Leave shall not be combined with Joining Time.` },
+          { mark: `61`, text: `Retirement Gratuity - Minimum Service` },
+          { mark: `62`, text: `Minimum qualifying service for Retirement Gratuity is 5 years.` },
+          { mark: `63`, text: `Spouse Transfer - Transfer Grant` },
+          { mark: `64`, text: `If transfer takes place 60 days after the spouse's transfer, 50% Transfer Grant is allowed to the transferred spouse.` },
+          { mark: `65`, text: `TA on Retirement - Resignation/Dismissal` },
+          { mark: `66`, text: `TA on retirement is not allowed to government employees who have resigned, been dismissed or compulsorily retired from service as a disciplinary measure.` },
+          { mark: `67`, text: `LTC - Re-employed Officers` },
+          { mark: `68`, text: `Re-employed officers are eligible for LTC if re-joined immediately after retirement.` },
+          { mark: `69`, text: `LTC - Both Spouses Government Employees` },
+          { mark: `70`, text: `If both husband and wife are government employees, both are allowed to encash leave when availing LTC.` },
+          { mark: `71`, text: `TA/DA - Daily Allowance (Headquarters)` },
+          { mark: `72`, text: `For TA/DA benefit, 30% Daily Allowance is allowed if absent from headquarters up to 6 hours and 70% Daily Allowance if absent from 6 hours to 12 hours.` },
+          { mark: `73`, text: `Transfer - City Classification (Y/Z to X)` },
+          { mark: `74`, text: `A government employee transferred from Y or Z class city to X class city is allowed the rates indicated for X class city.` },
+          { mark: `75`, text: `7th Pay Commission - Apex Scale` },
+          { mark: `76`, text: `As per 7th Pay Commission, Apex scale pay is Rs. 2,25,000.` },
+          { mark: `77`, text: `LTC - Adoption` },
+          { mark: `78`, text: `A government employee residing in own town is allowed LTC only for return journey when legally adopting a child.` },
+          { mark: `79`, text: `Leave - Joining Time Combination` },
+          { mark: `80`, text: `Leaves can be combined with Joining Time, but cannot be combined before.` },
+          { mark: `81`, text: `Suspension - Medical Reimbursement` },
+          { mark: `82`, text: `Medical reimbursement is allowed to a suspended officer during the suspension period.` },
+          { mark: `83`, text: `Dies-Non - CEA/Hostel Subsidy` },
+          { mark: `84`, text: `CEA/Hostel subsidy reimbursement is not allowed during dies-non period.` },
+          { mark: `85`, text: `Disabled Employees - Transport Allowance` },
+          { mark: `86`, text: `Double transport allowance is allowed for disabled employees.` },
+          { mark: `87`, text: `Disabled Children - CEA/Hostel Subsidy` },
+          { mark: `88`, text: `For children with disabilities, CEA/Hostel subsidy reimbursement is allowed at double the normal rate.` },
+          { mark: `89`, text: `Hostel Subsidy and CEA` },
+          { mark: `90`, text: `Both Hostel subsidy and Children Education Allowance cannot be availed simultaneously.` },
+          { mark: `91`, text: `LTC - Closed Holidays` },
+          { mark: `92`, text: `LTC can be availed only on closed holidays, without taking any leave.` },
+          { mark: `93`, text: `CCL - Minimum Period` },
+          { mark: `94`, text: `CCL (Child Care Leave) can be granted for less than 15 days. It can be availed in 3 spells in a calendar year.` },
+          { mark: `95`, text: `CCL - Maximum for Two Children` },
+          { mark: `96`, text: `Maximum 730 days CCL for two children during entire service period.` },
+          { mark: `97`, text: `CCL - Child Age Limit` },
+          { mark: `98`, text: `CCL is not allowed if child is 18 years or above. In case of children with disabilities/mental challenges, it is allowed up to 22 years of age.` },
+          { mark: `99`, text: `MACP - Benchmark Upgrade` },
+          { mark: `100`, text: `Benchmark for MACP grant was upgraded from "Good" to "Very Good".` },
+          { mark: `101`, text: `ACP/MACP - Dies-Non Period` },
+          { mark: `102`, text: `Dies-non period is not counted as normal service for benefit of financial upgradation under ACP/MACP scheme.` },
+          { mark: `103`, text: `TA - Full Month Leave` },
+          { mark: `104`, text: `If an officer takes leave for full calendar month, transport allowance is not paid for that month.` },
+          { mark: `105`, text: `TA - Mid-Month Suspension` },
+          { mark: `106`, text: `If an officer is under suspension in the middle of month, transport allowance is paid proportionately for that month.` },
+          { mark: `107`, text: `Suspension - Qualifying for Pension` },
+          { mark: `108`, text: `Period of suspension counts as qualifying service for pension.` },
+          { mark: `109`, text: `Casual Leave - Combination` },
+          { mark: `110`, text: `Casual leave can be combined with leave.` },
+          { mark: `111`, text: `LPR - Commuted Leave` },
+          { mark: `112`, text: `Commuted Leave is not granted in respect of LPR (Leave Preparatory to Retirement).` },
+          { mark: `113`, text: `Date of Retirement - 1st of Month` },
+          { mark: `114`, text: `If a government employee's date of birth is 1st of month, he shall retire from service on the afternoon of the last day of the preceding month in the year he completed 60 years of age, which is one day before his 60th birthday.` },
+          { mark: `115`, text: `Family Pension - Widow Remarriage` },
+          { mark: `116`, text: `Family Pension is allowed to childless widow even after remarriage.` },
+          { mark: `117`, text: `GPF - Cessation before Retirement` },
+          { mark: `118`, text: `GPF (General Provident Fund) subscription is stopped three months before retirement.` },
+          { mark: `119`, text: `Leave Not Due - Debit` },
+          { mark: `120`, text: `Leave Not Due is to be debited to Half Pay Leave account, which the government employee shall earn subsequently.` },
+          { mark: `121`, text: `Family Pension - Rate` },
+          { mark: `122`, text: `Family Pension at normal rate is 30% of last pay.` },
+          { mark: `123`, text: `Honorarium / Funds` },
+          { mark: `124`, text: `Honorarium and funds are drawn from Indian Consolidated Fund.` },
+          { mark: `125`, text: `Leave Conversion - Time Limit` },
+          { mark: `126`, text: `Request for conversion of one kind of leave into another kind of leave shall be submitted within 30 days of joining duty.` },
+          { mark: `127`, text: `SC - Reservation in Direct Recruitment` },
+          { mark: `128`, text: `Reservation in Direct Recruitment for SC (Scheduled Castes) is 15%.` },
+          { mark: `129`, text: `Increment - Casual Leave` },
+          { mark: `130`, text: `If employee is on CL (Casual Leave) on 1st July / 1st January, increment may be granted.` },
+          { mark: `131`, text: `Paternity Leave` },
+          { mark: `132`, text: `15 days of paternity leave is allowed for male government employees with less than two surviving children.` },
+          { mark: `133`, text: `CGHS - Private Ward Facility` },
+          { mark: `134`, text: `A Government Servant whose Basic Pay is more than Rs. 63,100 is entitled to reimburse Private Ward facility under CGHS.` },
+          { mark: `135`, text: `CEA and Hostel Subsidy - Rates` },
+          { mark: `136`, text: `Reimbursement of CEA for normal child is Rs. 2250 per month and Hostel subsidy is Rs. 6750 per month.` },
+          { mark: `137`, text: `GPF Subscription - Limits` },
+          { mark: `138`, text: `GPF subscription can be made minimum 6% of Basic Pay and maximum of 100% Basic Pay.` },
+          { mark: `139`, text: `Casual Leave - Special Combination` },
+          { mark: `140`, text: `Casual Leave can be combined with Special Casual Leave / Vacation but not with any other kind of leave.` },
+          { mark: `141`, text: `EOL/Dies-Non - EL Reduction` },
+          { mark: `142`, text: `1/10th of EOL/Dies-non availed during the previous half year subject to maximum of 15 days and to the extent of such credit of EL will be reduced.` },
+          { mark: `143`, text: `Dies-Non - HPL Reduction` },
+          { mark: `144`, text: `1/18th of Dies-non availed during the previous half year subject to maximum of 10 days and to the extent of such credit of HPL will be reduced.` },
+          { mark: `145`, text: `LPR - Commuted Leave / LND` },
+          { mark: `146`, text: `Commuted Leave / LND cannot be granted in the case of Leave Preparatory to Retirement.` },
+          { mark: `147`, text: `Commuted Leave - HPL Debit` },
+          { mark: `148`, text: `If commuted leave is taken, twice the number of days availed should be debited in the half pay leave account.` },
+          { mark: `149`, text: `LTC - EL Encashment` },
+          { mark: `150`, text: `Maximum of 10 days of EL in one occasion and maximum of 60 days in entire career can be encashed while availing LTC.` },
+        ]} />
+      </EstCard>
+    </EstTopicPage>
   )
 }
 

@@ -1,10 +1,18 @@
 import Link from 'next/link'
 import {
+  BookMarked,
   BookOpenText,
+  Building2,
   ClipboardCheck,
+  Factory,
+  FileSearch,
   Files,
   FileStack,
+  Handshake,
+  IndianRupee,
+  KeyRound,
   Landmark,
+  Layers,
   LayoutGrid,
   Library,
   ListChecks,
@@ -15,10 +23,21 @@ import {
   Ruler,
   Scale,
   ScrollText,
+  ShieldAlert,
   ShieldCheck,
+  Warehouse,
 } from 'lucide-react'
 
 const financialRuleTopics = [
+  {
+    href: '/topics/financial-rules/audit-objections-and-draft-paras',
+    title: 'Audit objections and draft paras',
+    subtitle: 'Audit report and PAC',
+    description:
+      'Processing and finalising audit objections, inspection reports, and draft paras for the Audit Report and PAC.',
+    icon: FileSearch,
+    color: 'from-rose-500 to-amber-600',
+  },
   {
     href: '/topics/financial-rules/charged-expenditure',
     title: 'Charged expenditure',
@@ -27,6 +46,24 @@ const financialRuleTopics = [
       'Government expenditure is divided into 1. Voted expenditure & 2. Charged Expenditure',
     icon: Scale,
     color: 'from-amber-500 to-emerald-600',
+  },
+  {
+    href: '/topics/financial-rules/classification-of-railway-revenue',
+    title: 'Classification of railway revenue',
+    subtitle: 'Earnings',
+    description:
+      'Classification of railway earnings into coaching, goods, sundry, and other revenue heads.',
+    icon: IndianRupee,
+    color: 'from-cyan-500 to-emerald-600',
+  },
+  {
+    href: '/topics/financial-rules/delegation-of-powers',
+    title: 'Delegation of powers',
+    subtitle: 'Schedule of powers',
+    description:
+      'Powers delegated for sanction of expenditure, and the role of finance concurrence before sanction.',
+    icon: KeyRound,
+    color: 'from-violet-500 to-indigo-600',
   },
   {
     href: '/topics/financial-rules/plan-heads',
@@ -72,6 +109,33 @@ const financialRuleTopics = [
     color: 'from-teal-500 to-sky-600',
   },
   {
+    href: '/topics/financial-rules/financial-and-cost-control-in-railway-workshops-sheds-units',
+    title: 'Financial and cost control in workshops, sheds and units',
+    subtitle: 'Workshop costing',
+    description:
+      'Financial and cost control in railway workshops, sheds, and production units, including charges to WMS.',
+    icon: Factory,
+    color: 'from-orange-500 to-amber-600',
+  },
+  {
+    href: '/topics/financial-rules/financial-control-over-stores-expenditure',
+    title: 'Financial control over stores expenditure',
+    subtitle: 'Inventory and ABC',
+    description:
+      'Purchase and stores-keeping procedure, inventory control, and ABC analysis of stores expenditure.',
+    icon: Warehouse,
+    color: 'from-teal-500 to-emerald-600',
+  },
+  {
+    href: '/topics/financial-rules/general-financial-rules',
+    title: 'General financial rules',
+    subtitle: 'GFR',
+    description:
+      'General Financial Rules on government financial procedure, propriety, and procurement, including GeM.',
+    icon: BookMarked,
+    color: 'from-sky-500 to-blue-600',
+  },
+  {
     href: '/topics/financial-rules/government-accounts',
     title: 'Government accounts',
     subtitle: '3 parts',
@@ -103,6 +167,24 @@ const financialRuleTopics = [
       'Maintaining a vehicle maintenance log book is essential for ensuring the longevity, reliability, and value of your four-wheeler.',
     icon: NotebookPen,
     color: 'from-sky-500 to-teal-600',
+  },
+  {
+    href: '/topics/financial-rules/losses-frauds-and-embezzlements',
+    title: 'Losses, frauds and embezzlements',
+    subtitle: 'Misappropriation',
+    description:
+      'Reporting and dealing with losses, frauds, and embezzlement — fraudulent misappropriation of government money.',
+    icon: ShieldAlert,
+    color: 'from-red-500 to-rose-600',
+  },
+  {
+    href: '/topics/financial-rules/organization-of-cga-and-cag',
+    title: 'Organization of CGA and C&AG',
+    subtitle: 'Accounts and audit',
+    description:
+      'Controller General of Accounts maintains the accounts. Comptroller and Auditor General is the supreme audit institution.',
+    icon: Building2,
+    color: 'from-indigo-500 to-violet-600',
   },
   {
     href: '/topics/financial-rules/primary-units',
@@ -138,6 +220,24 @@ const financialRuleTopics = [
       'Revenue in nature, but the firm derives benefits for a period of more than one year.',
     icon: Receipt,
     color: 'from-lime-500 to-emerald-600',
+  },
+  {
+    href: '/topics/financial-rules/rules-of-allocation',
+    title: 'Rules of allocation',
+    subtitle: 'Classification of expenditure',
+    description:
+      'Rules of allocation, classification and control of expenditure, exchequer control, and re-appropriation.',
+    icon: Layers,
+    color: 'from-emerald-500 to-cyan-600',
+  },
+  {
+    href: '/topics/financial-rules/tenders-and-contracts',
+    title: 'Tenders and contracts',
+    subtitle: 'Works and stores',
+    description:
+      'Tender and contract procedure for execution of works and procurement of stores, including M&P and RSP.',
+    icon: Handshake,
+    color: 'from-amber-500 to-sky-600',
   },
   {
     href: '/topics/financial-rules/two-packet-tender-system',

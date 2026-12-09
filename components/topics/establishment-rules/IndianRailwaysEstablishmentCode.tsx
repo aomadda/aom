@@ -592,56 +592,51 @@ const IndianRailwaysEstablishmentCode = () => {
   }
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-slate-950 via-indigo-950/20 to-slate-900 relative overflow-hidden text-stone-100">
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute -top-40 -right-40 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl" />
-        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-amber-400/5 rounded-full blur-3xl" />
-      </div>
-
-      <div className="relative z-10 py-12 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-slate-50 text-slate-800">
+      <div className="relative z-10 mx-auto max-w-4xl px-4 py-10 sm:px-6">
+        <Link href="/topics/establishment-rules" className="text-sm font-semibold text-sky-700 hover:text-sky-800">Establishment rules</Link>
         {/* Volume 1 */}
-        <div className="max-w-6xl mx-auto">
-          <header className="text-center mb-12">
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight bg-linear-to-r from-teal-200 via-emerald-200 to-cyan-200 bg-clip-text text-transparent mb-2 text-center">
+        <div className="">
+          <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
+            <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">
               Indian Railways Establishment Code <br/> (Volume 1)
             </h1>
           </header>
 
-          <div className="space-y-3">
+          <div className="mt-6 space-y-3">
             {chapters.map((chapter) => {
               const isExpanded = expandedChapter === chapter.id
               return (
                 <div
                   key={chapter.id}
-                  className="rounded-2xl border border-teal-500/20 bg-slate-900/60 backdrop-blur-sm overflow-hidden transition-all duration-300 hover:border-teal-400/40 hover:shadow-lg hover:shadow-teal-500/5"
+                  className="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden"
                 >
                   <button
                     type="button"
                     onClick={() => toggleChapter(chapter.id)}
-                    className="w-full flex flex-col items-start gap-3 py-5 px-6 text-left hover:bg-slate-800/40 transition-colors duration-200 group"
+                    className="w-full flex flex-col items-start gap-3 py-5 px-6 text-left hover:bg-slate-50 transition-colors duration-200 group"
                   >
-                    <span className="inline-flex items-center px-3 py-1 rounded-full bg-teal-500/20 text-teal-300 font-semibold tracking-widest text-xs uppercase">
+                    <span className="inline-flex items-center rounded-full bg-sky-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-sky-900">
                       Chapter {chapter.id}
                     </span>
-                    <span className="text-slate-100 font-medium text-base sm:text-lg leading-snug">
+                    <span className="font-medium text-base leading-snug text-slate-800 sm:text-lg">
                       {chapter.title}
                     </span>
-                    <span className="self-center mt-1 w-10 h-10 rounded-full bg-teal-500/20 flex items-center justify-center text-teal-400 transition-all duration-200 group-hover:bg-teal-500/30">
+                    <span className="mt-1 flex h-10 w-10 items-center justify-center self-center rounded-full bg-sky-600 text-white">
                       {isExpanded ? <ChevronUp className="w-5 h-5" /> : <ChevronDown className="w-5 h-5" />}
                     </span>
                   </button>
 
                   {isExpanded && (
-                    <div className="border-t border-teal-500/20 bg-slate-950/70 px-5 sm:px-6 py-5 space-y-2">
+                    <div className="space-y-2 border-t border-slate-200 bg-slate-50 px-5 py-5 sm:px-6">
                       {chapter.rules.map((rule) => {
-                        const className = "group flex items-center gap-4 sm:gap-6 py-4 px-5 sm:px-6 rounded-xl border border-slate-700/50 bg-slate-900/50 backdrop-blur-sm transition-all duration-300 hover:border-teal-500/30 hover:bg-slate-800/60"
+                        const className = "flex items-center gap-4 rounded-xl border border-slate-200 bg-white px-5 py-4 transition hover:bg-slate-50 sm:gap-6 sm:px-6"
                         const body = (
                           <>
-                            <span className="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-lg bg-linear-to-br from-teal-600/30 to-emerald-700/30 border border-teal-500/30 flex items-center justify-center font-bold text-teal-200 text-sm sm:text-base">
+                            <span className="inline-flex h-10 min-w-10 shrink-0 items-center justify-center rounded-full bg-sky-600 px-2 text-xs font-bold text-white sm:text-sm">
                               {rule.num}
                             </span>
-                            <span className={`flex-1 ${rule.title ? "text-slate-200" : "text-slate-500 italic"}`}>
+                            <span className={`flex-1 ${rule.title ? "text-[15px] leading-7 text-slate-800" : "text-[15px] italic leading-7 text-slate-400"}`}>
                               {rule.title || "—"}
                             </span>
                           </>
@@ -666,48 +661,48 @@ const IndianRailwaysEstablishmentCode = () => {
         </div>
 
         {/* Volume 2 */}
-        <div className="max-w-6xl mx-auto mt-24">
-          <header className="text-center mb-12">
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight bg-linear-to-r from-amber-200 via-orange-200 to-rose-200 bg-clip-text text-transparent mb-2 text-center">
+        <div className="mt-8">
+          <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
+            <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">
               Indian Railways Establishment Code <br/> (Volume 2)
             </h1>
           </header>
 
-          <div className="space-y-3">
+          <div className="mt-6 space-y-3">
             {chaptersVolume2.map((chapter) => {
               const isExpanded = expandedChapterVolume2 === chapter.id
               return (
                 <div
                   key={chapter.id}
-                  className="rounded-2xl border border-amber-500/20 bg-slate-900/60 backdrop-blur-sm overflow-hidden transition-all duration-300 hover:border-amber-400/40 hover:shadow-lg hover:shadow-amber-500/5"
+                  className="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden"
                 >
                   <button
                     type="button"
                     onClick={() => toggleChapterVolume2(chapter.id)}
-                    className="w-full flex flex-col items-start gap-3 py-5 px-6 text-left hover:bg-slate-800/40 transition-colors duration-200 group"
+                    className="w-full flex flex-col items-start gap-3 py-5 px-6 text-left hover:bg-slate-50 transition-colors duration-200 group"
                   >
-                    <span className="inline-flex items-center px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 font-semibold tracking-widest text-xs uppercase">
+                    <span className="inline-flex items-center rounded-full bg-violet-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-violet-900">
                       Chapter {chapter.id}
                     </span>
-                    <span className="text-slate-100 font-medium text-base sm:text-lg leading-snug">
+                    <span className="font-medium text-base leading-snug text-slate-800 sm:text-lg">
                       {chapter.title}
                     </span>
-                    <span className="self-center mt-1 w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center text-amber-400 transition-all duration-200 group-hover:bg-amber-500/30">
+                    <span className="mt-1 flex h-10 w-10 items-center justify-center self-center rounded-full bg-violet-600 text-white">
                       {isExpanded ? <ChevronUp className="w-5 h-5" /> : <ChevronDown className="w-5 h-5" />}
                     </span>
                   </button>
 
                   {isExpanded && (
-                    <div className="border-t border-amber-500/20 bg-slate-950/70 px-5 sm:px-6 py-5 space-y-2">
+                    <div className="space-y-2 border-t border-slate-200 bg-slate-50 px-5 py-5 sm:px-6">
                       {chapter.rules.map((rule) => (
                         <div
                           key={`v2-${chapter.id}-${String(rule.num)}`}
-                          className="group flex items-center gap-4 sm:gap-6 py-4 px-5 sm:px-6 rounded-xl border border-slate-700/50 bg-slate-900/50 backdrop-blur-sm transition-all duration-300 hover:border-amber-500/30 hover:bg-slate-800/60"
+                          className="flex items-center gap-4 rounded-xl border border-slate-200 bg-white px-5 py-4 transition hover:bg-slate-50 sm:gap-6 sm:px-6"
                         >
-                          <span className="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-lg bg-linear-to-br from-amber-600/30 to-orange-700/30 border border-amber-500/30 flex items-center justify-center font-bold text-amber-200 text-sm sm:text-base">
+                          <span className="inline-flex h-10 min-w-10 shrink-0 items-center justify-center rounded-full bg-violet-600 px-2 text-xs font-bold text-white sm:text-sm">
                             {rule.num}
                           </span>
-                          <span className={`flex-1 ${rule.title ? "text-slate-200" : "text-slate-500 italic"}`}>
+                          <span className={`flex-1 ${rule.title ? "text-[15px] leading-7 text-slate-800" : "text-[15px] italic leading-7 text-slate-400"}`}>
                             {rule.title || "—"}
                           </span>
                         </div>

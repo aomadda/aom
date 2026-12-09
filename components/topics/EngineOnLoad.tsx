@@ -1,8 +1,9 @@
+import Link from 'next/link'
 import React from 'react'
 
 function NumBadge({ children }: { children: React.ReactNode }) {
   return (
-    <span className="inline-flex min-h-10 min-w-10 shrink-0 items-center justify-center rounded-xl bg-linear-to-br from-amber-400/25 via-amber-500/20 to-orange-600/25 px-2.5 py-2 text-[11px] font-bold tabular-nums tracking-tight text-amber-100 shadow-inner shadow-black/20 ring-1 ring-amber-400/35 sm:min-h-11 sm:px-3 sm:text-xs">
+    <span className="inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full bg-amber-600 px-2 text-xs font-bold whitespace-nowrap text-white">
       {children}
     </span>
   )
@@ -10,25 +11,25 @@ function NumBadge({ children }: { children: React.ReactNode }) {
 
 function NumberedClause({ id, body }: { id: string; body: React.ReactNode }) {
   return (
-    <div className="flex gap-3.5 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 shadow-sm ring-1 ring-white/4 transition-colors hover:border-amber-500/25 hover:bg-slate-900/55 sm:gap-5 sm:p-5">
+    <div className="flex items-start gap-2">
       <NumBadge>{id}</NumBadge>
-      <p className="min-w-0 flex-1 text-[15px] leading-[1.75] text-slate-300 sm:text-base">{body}</p>
+      <p className="text-[15px] leading-7">{body}</p>
     </div>
   )
 }
 
 function SectionTitle({ id, title }: { id: string; title: string }) {
   return (
-    <div className="mt-2 flex items-center gap-3 border-l-4 border-amber-500/70 pl-4 first:mt-0">
+    <div className="mt-5 flex items-center gap-2 first:mt-0">
       <NumBadge>{id}</NumBadge>
-      <h3 className="text-base font-bold uppercase tracking-wide text-amber-100/95 sm:text-lg">{title}</h3>
+      <h3 className="text-[15px] font-semibold leading-7 text-amber-800">{title}</h3>
     </div>
   )
 }
 
 function ProseCard({ children }: { children: React.ReactNode }) {
   return (
-    <div className="rounded-2xl border border-slate-600/35 bg-slate-900/30 px-4 py-4 text-[15px] leading-[1.75] text-slate-300 ring-1 ring-white/3 sm:px-6 sm:py-5 sm:text-base">
+    <div className="text-[15px] leading-7">
       {children}
     </div>
   )
@@ -36,45 +37,41 @@ function ProseCard({ children }: { children: React.ReactNode }) {
 
 const EngineOnLoad = () => {
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[#0a0c10]">
-      <div className="pointer-events-none absolute inset-0 bg-linear-to-b from-slate-950 via-[#0d1117] to-slate-950" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_100%_80%_at_50%_-30%,rgba(251,191,36,0.14),transparent_55%)]" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_40%_at_100%_50%,rgba(59,130,246,0.06),transparent)]" />
-      <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-32 bg-linear-to-t from-amber-950/20 to-transparent" />
+    <div className="min-h-screen bg-slate-50 px-4 py-10 text-slate-800 sm:px-6">
 
-      <div className="relative mx-auto max-w-3xl px-4 py-10 sm:px-6 lg:py-16">
-        <article className="overflow-hidden rounded-3xl border border-slate-500/30 bg-slate-900/50 shadow-[0_24px_80px_-12px_rgba(0,0,0,0.55)] ring-1 ring-white/6 backdrop-blur-xl">
-          <header className="relative border-b border-amber-500/15 bg-linear-to-br from-slate-900/90 via-slate-900/70 to-amber-950/30 px-5 py-8 sm:px-10 sm:py-10">
-            <div className="absolute inset-x-8 top-0 h-px bg-linear-to-r from-transparent via-amber-400/40 to-transparent" />
-            <p className="text-center text-xs font-bold uppercase tracking-[0.2em] text-amber-300/90 sm:text-sm">
+      <div className="relative mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:py-16">
+        <Link href="/topics/railway-planning-schemes" className="text-sm font-semibold text-sky-700 hover:text-sky-800">Railway planning schemes</Link>
+        <article className="space-y-5">
+          <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
+            <p className="text-center text-xs font-bold uppercase tracking-[0.2em] text-white/90 sm:text-sm">
               Rates Circular No. 21 of 2004
             </p>
-            <div className="mt-8 space-y-2 text-center">
-              <p className="text-[13px] font-semibold uppercase leading-snug tracking-wide text-slate-100 sm:text-sm">
+            <div className="mt-6 space-y-2 text-center">
+              <p className="text-[13px] font-semibold uppercase leading-snug tracking-wide text-white sm:text-sm">
                 GOVERNMENT OF INDIA (BHARAT SARKAR)
               </p>
-              <p className="text-[13px] font-semibold uppercase leading-snug tracking-wide text-slate-100 sm:text-sm">
+              <p className="text-[13px] font-semibold uppercase leading-snug tracking-wide text-white sm:text-sm">
                 MINISTRY OF RAILWAYS (RAIL MANTRALAYA)
               </p>
-              <p className="text-[13px] font-semibold uppercase text-slate-300 sm:text-sm">(RAILWAY BOARD)</p>
+              <p className="text-[13px] font-semibold uppercase text-white sm:text-sm">(RAILWAY BOARD)</p>
             </div>
-            <div className="mt-8 flex flex-col gap-3 border-t border-slate-600/30 pt-6 sm:flex-row sm:items-center sm:justify-between">
-              <p className="rounded-lg bg-slate-950/50 px-3 py-2 font-mono text-xs text-slate-400 ring-1 ring-slate-600/40 sm:text-sm">
+            <div className="mt-6 flex flex-col gap-3 border-t border-white/30 pt-6 sm:flex-row sm:items-center sm:justify-between">
+              <p className="rounded-lg bg-white/15 px-3 py-2 font-mono text-xs text-white sm:text-sm">
                 No.2004/TC-I/94/214/9/Vol. II
               </p>
-              <p className="text-sm font-medium text-slate-300 sm:text-right">New Delhi, dated: 12th July, 2004</p>
+              <p className="text-sm font-medium text-white sm:text-right">New Delhi, dated: 12th July, 2004</p>
             </div>
           </header>
 
-          <div className="space-y-8 px-5 py-8 sm:px-10 sm:py-10">
-            <div className="rounded-2xl border border-slate-600/40 bg-slate-950/40 p-5 ring-1 ring-white/4">
-              <p className="text-sm font-semibold text-amber-200">The General Managers,</p>
-              <p className="mt-1.5 text-sm text-slate-400">All Indian Railways.</p>
+          <div className="mt-5 space-y-5">
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 ">
+              <p className="text-sm font-semibold text-amber-800">The General Managers,</p>
+              <p className="mt-1.5 text-sm text-slate-600">All Indian Railways.</p>
             </div>
 
-            <div className="rounded-2xl border border-amber-500/30 bg-linear-to-r from-amber-500/10 to-transparent p-5 ring-1 ring-amber-400/20">
-              <p className="text-[15px] leading-relaxed text-slate-200 sm:text-base">
-                <span className="font-bold text-amber-200">Sub: -</span>{' '}
+            <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5 ">
+              <p className="text-[15px] leading-relaxed text-slate-800 sm:text-base">
+                <span className="font-bold text-amber-800">Sub: -</span>{' '}
                 &quot;Engine-On-Load&quot; (EOL) scheme
               </p>
             </div>
@@ -112,7 +109,7 @@ const EngineOnLoad = () => {
                 }
               />
 
-              <div className="space-y-4 rounded-2xl border border-slate-600/35 bg-slate-950/25 p-5 sm:p-6">
+              <div className="space-y-4 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
                 <SectionTitle id="3.1" title="Eligibility" />
                 <ProseCard>
                   Only such sidings should be brought under the EOL which have been notified for charging freight on
@@ -127,48 +124,48 @@ const EngineOnLoad = () => {
                 </ProseCard>
               </div>
 
-              <div className="overflow-hidden rounded-2xl border border-slate-600/45 shadow-lg shadow-black/20 ring-1 ring-white/4">
-                <div className="bg-linear-to-r from-slate-800/90 to-slate-900/90 px-4 py-3">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-amber-200/90">Free time table</p>
+              <div className="overflow-hidden rounded-2xl border border-slate-200 ">
+                <div className="bg-linear-to-r from-amber-600 to-orange-600 px-4 py-3 text-white">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-white">Free time table</p>
                 </div>
                 <div className="overflow-x-auto">
-                  <table className="w-full min-w-88 border-collapse text-left text-sm text-slate-200">
+                  <table className="w-full min-w-160 border-collapse text-left text-sm">
                     <thead>
-                      <tr className="border-b border-slate-600/50 bg-slate-900/80">
-                        <th className="px-4 py-3.5 text-xs font-bold uppercase tracking-wide text-amber-200/95 sm:text-sm">
+                      <tr className="bg-linear-to-r from-amber-600 to-orange-600 text-white">
+                        <th className="px-4 py-3 font-semibold text-white">
                           Type of operation
                         </th>
-                        <th className="px-4 py-3.5 text-xs font-bold text-amber-200/95 sm:text-sm">
+                        <th className="px-4 py-3 font-semibold text-white">
                           Free time for Bulk Commodities
                         </th>
-                        <th className="px-4 py-3.5 text-xs font-bold text-amber-200/95 sm:text-sm">
+                        <th className="px-4 py-3 font-semibold text-white">
                           Free time for Bagged Consignments
                         </th>
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-slate-700/50 bg-slate-950/40">
-                      <tr className="bg-slate-900/20">
-                        <td className="px-4 py-3 font-semibold text-slate-200">Loading</td>
+                    <tbody className="">
+                      <tr className="bg-slate-50">
+                        <td className="px-4 py-3 font-semibold">Loading</td>
                         <td className="px-4 py-3" colSpan={2} />
                       </tr>
                       <tr>
-                        <td className="px-4 py-3 pl-6 text-slate-300">All types of wagons</td>
-                        <td className="px-4 py-3 text-slate-300">3 Hours</td>
-                        <td className="px-4 py-3 text-slate-300">5 Hours</td>
+                        <td className="px-4 py-3 pl-6">All types of wagons</td>
+                        <td className="px-4 py-3">3 Hours</td>
+                        <td className="px-4 py-3">5 Hours</td>
                       </tr>
-                      <tr className="bg-slate-900/20">
-                        <td className="px-4 py-3 font-semibold text-slate-200">Unloading</td>
+                      <tr className="bg-slate-50">
+                        <td className="px-4 py-3 font-semibold">Unloading</td>
                         <td className="px-4 py-3" colSpan={2} />
                       </tr>
                       <tr>
-                        <td className="px-4 py-3 pl-6 text-slate-300">1. All types of wagons except BOBRN</td>
-                        <td className="px-4 py-3 text-slate-300">4 Hours</td>
-                        <td className="px-4 py-3 text-slate-300">5 Hours</td>
+                        <td className="px-4 py-3 pl-6">1. All types of wagons except BOBRN</td>
+                        <td className="px-4 py-3">4 Hours</td>
+                        <td className="px-4 py-3">5 Hours</td>
                       </tr>
                       <tr>
-                        <td className="px-4 py-3 pl-6 text-slate-300">2. BOBRN wagons</td>
-                        <td className="px-4 py-3 text-slate-300">2 Hours</td>
-                        <td className="px-4 py-3 text-slate-300">Not applicable</td>
+                        <td className="px-4 py-3 pl-6">2. BOBRN wagons</td>
+                        <td className="px-4 py-3">2 Hours</td>
+                        <td className="px-4 py-3">Not applicable</td>
                       </tr>
                     </tbody>
                   </table>
@@ -183,10 +180,10 @@ const EngineOnLoad = () => {
 
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center gap-3 border-l-4 border-violet-500/60 pl-4">
-                  <span className="inline-flex min-h-10 min-w-10 items-center justify-center rounded-xl bg-linear-to-br from-violet-500/30 to-purple-600/25 px-2.5 text-xs font-bold tabular-nums text-violet-100 ring-1 ring-violet-400/35">
+                  <span className="inline-flex h-7 min-w-7 items-center justify-center rounded-full bg-violet-600 px-2 text-xs font-bold text-white">
                     3.3
                   </span>
-                  <h3 className="text-base font-bold uppercase tracking-wide text-violet-100 sm:text-lg">
+                  <h3 className="text-[15px] font-semibold leading-7 text-violet-800">
                     Debit/credit hours for demurrage
                   </h3>
                 </div>
@@ -237,7 +234,7 @@ const EngineOnLoad = () => {
                 </div>
               </div>
 
-              <div className="space-y-4 rounded-2xl border border-slate-600/35 bg-slate-950/25 p-5 sm:p-6">
+              <div className="space-y-4 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
                 <SectionTitle id="3.4" title="Exemption from Engine Hire Charges" />
                 <ProseCard>
                   If a siding holder requires to utilise the train engine during loading or unloading of the rake, within
@@ -262,7 +259,7 @@ const EngineOnLoad = () => {
               <div className="space-y-3">
                 <div className="flex items-center gap-3 border-l-4 border-emerald-500/60 pl-4">
                   <NumBadge>4.0</NumBadge>
-                  <h3 className="text-base font-bold uppercase tracking-wide text-emerald-100 sm:text-lg">General</h3>
+                  <h3 className="text-[15px] font-semibold leading-7 text-emerald-800">General</h3>
                 </div>
                 <NumberedClause
                   id="4.1"
@@ -304,9 +301,9 @@ const EngineOnLoad = () => {
               </ProseCard>
             </div>
 
-            <footer className="border-t border-slate-600/40 pt-8">
-              <div className="rounded-2xl bg-slate-950/50 px-5 py-6 ring-1 ring-slate-600/30">
-                <div className="whitespace-pre-line text-[15px] leading-relaxed text-slate-300 sm:text-base">
+            <footer className="border-t border-slate-200 pt-8">
+              <div className="rounded-2xl bg-slate-50 px-5 py-6 border border-slate-200">
+                <div className="whitespace-pre-line text-[15px] leading-relaxed text-slate-800 sm:text-base">
                   {`(Shiv Kumar Chowdhri)
          Executive Director, Traffic Comml. (Rates)
                                                                    Railway Board`}

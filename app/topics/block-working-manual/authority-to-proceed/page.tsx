@@ -70,7 +70,7 @@ export default function AuthorityToProceedPage() {
           Block Working Manual
         </Link>
 
-        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-cyan-600 to-indigo-600 px-6 py-7 shadow-md sm:px-8">
+        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
           <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">Authority to proceed (G.R. 14.08)</h1>
         </header>
 

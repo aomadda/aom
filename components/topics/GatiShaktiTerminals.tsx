@@ -1,22 +1,23 @@
+import Link from 'next/link'
 import React from 'react'
 
 const shell =
-  'relative min-h-screen overflow-x-hidden bg-linear-to-b from-slate-950 via-slate-900 to-emerald-950/45'
+  'min-h-screen bg-slate-50 px-4 py-10 text-slate-800 sm:px-6'
 
 const card =
-  'relative overflow-hidden rounded-2xl border border-slate-600/55 bg-slate-800/40 shadow-2xl shadow-black/25 ring-1 ring-white/5 backdrop-blur-sm'
+  'space-y-5'
 
-const divider = 'h-px bg-linear-to-r from-transparent via-slate-500/35 to-transparent'
+const divider = 'hidden'
 
 const h2 =
-  'text-lg font-semibold tracking-tight text-emerald-100 sm:text-xl'
+  'text-[15px] font-semibold leading-7 text-emerald-800'
 
-const prose = 'space-y-4 text-sm leading-relaxed text-slate-300 sm:text-[15px] sm:leading-[1.75]'
+const prose = 'mt-3 space-y-4 text-[15px] leading-7'
 
 function SectionBlock({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <section className="px-5 py-7 sm:px-8 sm:py-8">
-      <h2 className={`${h2} mb-4 border-b border-slate-600/35 pb-3`}>{title}</h2>
+    <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+      <h2 className={`${h2} `}>{title}</h2>
       <div className={prose}>{children}</div>
     </section>
   )
@@ -25,36 +26,33 @@ function SectionBlock({ title, children }: { title: string; children: React.Reac
 const GatiShaktiTerminals = () => {
   return (
     <div className={shell}>
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_78%_42%_at_50%_-10%,rgba(52,211,153,0.11),transparent)]" />
-      <div className="pointer-events-none absolute bottom-0 left-1/2 h-px w-[min(100%,42rem)] -translate-x-1/2 bg-linear-to-r from-transparent via-emerald-400/22 to-transparent" />
 
-      <div className="relative mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+      <div className="relative mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+        <Link href="/topics/railway-planning-schemes" className="text-sm font-semibold text-sky-700 hover:text-sky-800">Railway planning schemes</Link>
         <article className={card} aria-label="Gati Shakti Multi-Modal Cargo Terminals">
-          <div className="pointer-events-none absolute -right-20 top-0 h-44 w-44 rounded-full bg-emerald-500/10 blur-3xl" />
-          <div className="pointer-events-none absolute -left-10 bottom-40 h-36 w-36 rounded-full bg-teal-500/8 blur-3xl" />
 
-          <header className="relative border-b border-slate-600/40 bg-linear-to-br from-slate-800/85 to-slate-900/55 px-5 py-8 text-center sm:px-8 sm:py-10">
-            <h1 className="text-balance text-xl font-bold leading-snug tracking-tight text-slate-50 sm:text-2xl">
+          <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 text-center shadow-md sm:px-8">
+            <h1 className="text-balance text-2xl font-bold leading-snug tracking-tight text-white sm:text-3xl">
               Gati Shakti Multi-Modal Cargo Terminals (GCTs): Driving India’s Logistics Transformation
             </h1>
-            <p className="mt-4 text-xs font-medium uppercase tracking-wide text-emerald-200/85 sm:text-sm">
+            <p className="mt-4 text-xs font-medium uppercase tracking-wide text-white/90 sm:text-sm">
               Posted On: 13 JAN 2026 1:19PM by PIB Delhi
             </p>
           </header>
 
-          <section className="px-5 py-7 sm:px-8 sm:py-9">
+          <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
             <h2 className={`${h2} mb-4 text-center sm:text-left`}>Key Takeaways</h2>
             <ul className="list-none space-y-3 sm:space-y-3.5">
-              <li className="rounded-xl border border-slate-600/45 bg-slate-900/40 px-3 py-3.5 text-sm leading-relaxed text-slate-300 ring-1 ring-white/4 sm:px-4 sm:py-4 sm:text-[15px] sm:leading-[1.75]">
+              <li className="text-[15px] leading-7">
                 Indian Railways has approved 306 GCTs, with a combined capacity of 192 million tonnes per annum; 118 are already commissioned.
               </li>
-              <li className="rounded-xl border border-slate-600/45 bg-slate-900/40 px-3 py-3.5 text-sm leading-relaxed text-slate-300 ring-1 ring-white/4 sm:px-4 sm:py-4 sm:text-[15px] sm:leading-[1.75]">
+              <li className="text-[15px] leading-7">
                 Since 2014, 2,672 million tonnes of freight shifted from road to rail, saving 143.3 million tonnes of CO₂.
               </li>
-              <li className="rounded-xl border border-slate-600/45 bg-slate-900/40 px-3 py-3.5 text-sm leading-relaxed text-slate-300 ring-1 ring-white/4 sm:px-4 sm:py-4 sm:text-[15px] sm:leading-[1.75]">
+              <li className="text-[15px] leading-7">
                 Private investment of around ₹8,600 crore has been mobilised under the GCT Policy.
               </li>
-              <li className="rounded-xl border border-slate-600/45 bg-slate-900/40 px-3 py-3.5 text-sm leading-relaxed text-slate-300 ring-1 ring-white/4 sm:px-4 sm:py-4 sm:text-[15px] sm:leading-[1.75]">
+              <li className="text-[15px] leading-7">
                 Freight revenues from GCTs grew fourfold between 2022–23 and 2024–25, reaching ₹12,608 crore.
               </li>
             </ul>
@@ -163,7 +161,7 @@ const GatiShaktiTerminals = () => {
             <p>
               The transformation of the logistics landscape is being driven not by any one terminal, but by the network of newly operational GCTs. This impact is illustrated through several key examples, including:
             </p>
-            <div className="space-y-4 border-l-2 border-emerald-500/35 pl-4 sm:pl-5">
+            <div className="space-y-4 border-l-4 border-emerald-500 pl-4">
               <p>
                 MANESAR (Haryana) GCT - The country’s largest automobile Gati Shakti Multi-Modal Cargo Terminal is located at Maruti Suzuki India Limited’s Manesar plant in Haryana. Spread over 46 acres, the terminal is equipped with a fully electrified corridor comprising four full-length rake handling lines and one engine escape line, with a total track length of 8.2 km. It is connected to Patli railway station through a 10 km dedicated rail link, part of the Haryana Orbital Rail Corridor, built at a cost of ₹800 crore, with ₹684 crore funded by the Haryana Rail Infrastructure Development Corporation (HRIDC) and the rest by Maruti Suzuki. Designed to enhance logistics efficiency, the terminal has one of the highest loading capacities in India, capable of handling 4.5 lakh automobiles annually.
               </p>
@@ -178,8 +176,8 @@ const GatiShaktiTerminals = () => {
 
           <div className={divider} aria-hidden />
 
-          <section className="px-5 py-7 sm:px-8 sm:py-8">
-            <h2 className={`${h2} mb-4 border-b border-slate-600/35 pb-3`}>Way Forward:</h2>
+          <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <h2 className={`${h2} `}>Way Forward:</h2>
             <div className={prose}>
               <p>
                 Looking ahead, the GCT policy envisions a world-class logistics network that is digitally integrated, industry-responsive, and globally competitive. Key priorities include:
@@ -199,8 +197,8 @@ const GatiShaktiTerminals = () => {
 
           <div className={divider} aria-hidden />
 
-          <section className="px-5 pb-10 pt-2 sm:px-8 sm:pb-12">
-            <h2 className={`${h2} mb-4 border-b border-slate-600/35 pb-3`}>Conclusion:</h2>
+          <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <h2 className={`${h2} `}>Conclusion:</h2>
             <div className={prose}>
               <p>
                 The Gati Shakti Cargo Terminals represent a decisive step toward modernizing India’s logistics sector. By combining infrastructure development with digital integration and private participation, they address long-standing inefficiencies while aligning with national economic goals. As implementation progresses, GCTs are poised to transform India’s logistics landscape, making it more efficient, competitive, and future-ready.

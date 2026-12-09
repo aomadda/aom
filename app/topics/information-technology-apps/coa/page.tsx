@@ -1,13 +1,11 @@
-import React from 'react'
 import COA from '@/components/information-technology-apps/COA'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `CONTROL OFFICE APPLICATION (COA) | AOM Adda`,
+}
 
 const COAPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <COA />
-    </ITApplicationsPageLayout>
-  )
+  return <COA />
 }
 
 export default COAPage

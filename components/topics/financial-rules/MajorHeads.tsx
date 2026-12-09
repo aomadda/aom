@@ -1,5 +1,5 @@
 import React from 'react'
-import Link from 'next/link'
+import { FinTopicPage } from './FinTopicShell'
 
 const revenueReceiptHeads = [
   '1001: Indian Railways - Miscellaneous Receipts',
@@ -77,18 +77,11 @@ const otherRelatedHeads = [
 
 const MajorHeads = () => {
   return (
-    <section className="relative min-h-screen overflow-x-hidden bg-linear-to-b from-slate-950 via-slate-900 to-violet-950/60 px-4 py-12 sm:px-6 lg:px-8">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_65%_40%_at_50%_-12%,rgba(168,85,247,0.14),transparent)]" />
-      <div className="relative mx-auto max-w-5xl">
-        <header className="mb-10 text-center sm:mb-12">
-          <h1 className="bg-linear-to-r from-violet-100 via-fuchsia-100 to-cyan-100 bg-clip-text text-3xl font-extrabold leading-tight tracking-tight text-transparent sm:text-4xl md:text-[2.35rem]">
-            Major Heads Overview
-          </h1>
-          <div className="mx-auto mt-6 h-px max-w-xs bg-linear-to-r from-transparent via-violet-500/50 to-transparent" />
-        </header>
+    <FinTopicPage title="Major Heads Overview">
+        
 
-        <article className="rounded-2xl border border-violet-500/25 bg-slate-900/55 p-6 shadow-xl shadow-black/25 ring-1 ring-violet-500/10 backdrop-blur-md sm:p-8">
-          <p className="text-base leading-relaxed text-slate-200/95 sm:text-[1.05rem] sm:leading-[1.8]">
+        <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <p className="text-base leading-relaxed text-slate-800 sm:text-[1.05rem] sm:leading-[1.8]">
             Major Heads in Indian Railways form the top level of the government&apos;s List of Major and Minor Heads of
             Account, as detailed in the Indian Railway Finance Code Volume I & II and Account Code. They classify
             revenues, expenses, capital outlays, loans, and funds into distinct categories for budgeting and auditing,
@@ -96,27 +89,26 @@ const MajorHeads = () => {
           </p>
         </article>
 
-        <section className="mt-8 rounded-2xl border border-violet-500/20 bg-slate-900/40 p-6 shadow-lg shadow-black/20 ring-1 ring-white/5 backdrop-blur-sm sm:p-8">
-          <h2 className="text-xl font-bold tracking-tight text-violet-50 sm:text-2xl">
+        <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-[15px] font-semibold leading-7 text-sky-800">
             Complete List of Key Major Heads
           </h2>
-          <div className="mt-4 h-px w-16 rounded-full bg-violet-500/40" />
-          <p className="mt-6 text-base leading-relaxed text-slate-300/95 sm:text-[1.05rem] sm:leading-[1.75]">
+          <p className="mt-6 text-base leading-relaxed text-slate-700 sm:text-[1.05rem] sm:leading-[1.75]">
             The following table lists the primary Major Heads used in Indian Railways financial rules, grouped by type
             (revenue, expenditure, capital, etc.). Bolded ones are most frequently referenced.
           </p>
         </section>
 
         <section className="mt-8 space-y-8">
-          <article className="rounded-2xl border border-emerald-500/20 bg-slate-900/45 p-6 shadow-lg shadow-black/20 ring-1 ring-emerald-500/10 backdrop-blur-sm sm:p-8">
-            <h2 className="text-xl font-bold tracking-tight text-emerald-100 sm:text-2xl">
+          <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <h2 className="text-[15px] font-semibold leading-7 text-indigo-800">
               Revenue Receipt Heads (under Consolidated Fund - Revenue Account)
             </h2>
             <ul className="mt-6 space-y-4">
               {revenueReceiptHeads.map((item) => (
-                <li key={item} className="flex gap-4 rounded-2xl border border-emerald-500/15 bg-slate-950/35 px-4 py-4">
-                  <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-emerald-400 shadow-[0_0_0_4px_rgba(52,211,153,0.12)]" />
-                  <span className="text-base leading-relaxed text-slate-200/95 sm:text-[1.05rem] sm:leading-[1.8]">
+                <li key={item} className="flex items-start gap-3">
+                  <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-emerald-400" />
+                  <span className="text-base leading-relaxed text-slate-800 sm:text-[1.05rem] sm:leading-[1.8]">
                     {item}
                   </span>
                 </li>
@@ -124,15 +116,15 @@ const MajorHeads = () => {
             </ul>
           </article>
 
-          <article className="rounded-2xl border border-cyan-500/20 bg-slate-900/45 p-6 shadow-lg shadow-black/20 ring-1 ring-cyan-500/10 backdrop-blur-sm sm:p-8">
-            <h2 className="text-xl font-bold tracking-tight text-cyan-100 sm:text-2xl">
+          <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <h2 className="text-[15px] font-semibold leading-7 text-emerald-800">
               Expenditure Heads (Revenue Account - Working Expenses)
             </h2>
             <ul className="mt-6 space-y-4">
               {expenditureHeads.map((item) => (
-                <li key={item} className="flex gap-4 rounded-2xl border border-cyan-500/15 bg-slate-950/35 px-4 py-4">
-                  <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-cyan-400 shadow-[0_0_0_4px_rgba(34,211,238,0.12)]" />
-                  <span className="text-base leading-relaxed text-slate-200/95 sm:text-[1.05rem] sm:leading-[1.8]">
+                <li key={item} className="flex items-start gap-3">
+                  <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-cyan-400" />
+                  <span className="text-base leading-relaxed text-slate-800 sm:text-[1.05rem] sm:leading-[1.8]">
                     {item}
                   </span>
                 </li>
@@ -140,55 +132,55 @@ const MajorHeads = () => {
             </ul>
           </article>
 
-          <article className="rounded-2xl border border-sky-500/20 bg-slate-900/45 p-6 shadow-lg shadow-black/20 ring-1 ring-sky-500/10 backdrop-blur-sm sm:p-8">
-            <h2 className="text-xl font-bold tracking-tight text-sky-100 sm:text-2xl">
+          <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <h2 className="text-[15px] font-semibold leading-7 text-amber-800">
               Sub-Major Heads/Abstracts under 3002/3003 (Ordinary Working Expenses - 13 abstracts): These break down
               revenue working expenses.
             </h2>
             <ul className="mt-6 grid gap-4 md:grid-cols-2">
               {abstractHeads.map((item) => (
-                <li key={item} className="rounded-2xl border border-sky-500/15 bg-slate-950/35 px-4 py-4 text-base leading-relaxed text-slate-200/95 sm:text-[1.05rem]">
+                <li key={item} className="flex items-start gap-3">
                   {item}
                 </li>
               ))}
             </ul>
           </article>
 
-          <article className="rounded-2xl border border-fuchsia-500/20 bg-slate-900/45 p-6 shadow-lg shadow-black/20 ring-1 ring-fuchsia-500/10 backdrop-blur-sm sm:p-8">
-            <h2 className="text-xl font-bold tracking-tight text-fuchsia-100 sm:text-2xl">Capital Heads (Capital Account)</h2>
+          <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <h2 className="text-[15px] font-semibold leading-7 text-violet-800">Capital Heads (Capital Account)</h2>
             <ul className="mt-6 space-y-4">
               {capitalHeads.map((item) => (
-                <li key={item} className="flex gap-4 rounded-2xl border border-fuchsia-500/15 bg-slate-950/35 px-4 py-4">
-                  <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-fuchsia-400 shadow-[0_0_0_4px_rgba(232,121,249,0.12)]" />
-                  <span className="text-base leading-relaxed text-slate-200/95 sm:text-[1.05rem] sm:leading-[1.8]">
+                <li key={item} className="flex items-start gap-3">
+                  <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-fuchsia-400" />
+                  <span className="text-base leading-relaxed text-slate-800 sm:text-[1.05rem] sm:leading-[1.8]">
                     {item}
                   </span>
                 </li>
               ))}
             </ul>
 
-            <p className="mt-6 text-base leading-relaxed text-slate-300/95 sm:text-[1.05rem] sm:leading-[1.75]">
+            <p className="mt-6 text-base leading-relaxed text-slate-700 sm:text-[1.05rem] sm:leading-[1.75]">
               Expenditure under 5002/5003 is further classified by Plan Heads (treated as minor heads), such as:
             </p>
 
             <ul className="mt-6 grid gap-4 md:grid-cols-2">
               {planHeadExamples.map((item) => (
-                <li key={item} className="rounded-2xl border border-fuchsia-500/15 bg-slate-950/35 px-4 py-4 text-base leading-relaxed text-slate-200/95 sm:text-[1.05rem]">
+                <li key={item} className="flex items-start gap-3">
                   {item}
                 </li>
               ))}
             </ul>
           </article>
 
-          <article className="rounded-2xl border border-amber-500/20 bg-slate-900/45 p-6 shadow-lg shadow-black/20 ring-1 ring-amber-500/10 backdrop-blur-sm sm:p-8">
-            <h2 className="text-xl font-bold tracking-tight text-amber-100 sm:text-2xl">
+          <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+            <h2 className="text-[15px] font-semibold leading-7 text-rose-800">
               Other Related Major Heads (Loans, Funds, Deposits, Suspense, Remittances - often under Public Account)
             </h2>
             <ul className="mt-6 space-y-4">
               {otherRelatedHeads.map((item) => (
-                <li key={item} className="flex gap-4 rounded-2xl border border-amber-500/15 bg-slate-950/35 px-4 py-4">
-                  <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-amber-400 shadow-[0_0_0_4px_rgba(251,191,36,0.12)]" />
-                  <span className="text-base leading-relaxed text-slate-200/95 sm:text-[1.05rem] sm:leading-[1.8]">
+                <li key={item} className="flex items-start gap-3">
+                  <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-amber-400" />
+                  <span className="text-base leading-relaxed text-slate-800 sm:text-[1.05rem] sm:leading-[1.8]">
                     {item}
                   </span>
                 </li>
@@ -197,36 +189,23 @@ const MajorHeads = () => {
           </article>
         </section>
 
-        <section className="mt-8 rounded-2xl border border-violet-500/20 bg-slate-900/45 p-6 shadow-lg shadow-black/20 ring-1 ring-violet-500/10 backdrop-blur-sm sm:p-8">
-          <h2 className="text-xl font-bold tracking-tight text-violet-100 sm:text-2xl">Allocation Structure</h2>
-          <p className="mt-6 text-base leading-relaxed text-slate-200/95 sm:text-[1.05rem] sm:leading-[1.8]">
+        <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-[15px] font-semibold leading-7 text-cyan-800">Allocation Structure</h2>
+          <p className="mt-6 text-base leading-relaxed text-slate-800 sm:text-[1.05rem] sm:leading-[1.8]">
             Each Major Head breaks down hierarchically: Major Head → Sub-Major Head → Minor Head → Sub Head →
             Detailed Head → Object Head (Primary Unit). Example for PFA&apos;s HRA: 3002-01-200-210-211-04.
           </p>
         </section>
 
-        <section className="mt-8 rounded-2xl border border-rose-500/20 bg-slate-900/45 p-6 shadow-lg shadow-black/20 ring-1 ring-rose-500/10 backdrop-blur-sm sm:p-8">
-          <h2 className="text-xl font-bold tracking-tight text-rose-100 sm:text-2xl">Summary</h2>
-          <p className="mt-6 text-base leading-relaxed text-slate-200/95 sm:text-[1.05rem] sm:leading-[1.8]">
+        <section className="mt-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-[15px] font-semibold leading-7 text-orange-800">Summary</h2>
+          <p className="mt-6 text-base leading-relaxed text-slate-800 sm:text-[1.05rem] sm:leading-[1.8]">
             These Major Heads enable precise tracking of railway finances under erstwhile demands (e.g., 16 for
             capital works). Updates occur via Railway Board circulars or CAG&apos;s List of Major/Minor Heads, aligning
             with national five-year plans.
           </p>
         </section>
-
-        <div className="mt-10 flex justify-center">
-          <Link
-            href="/topics/financial-rules"
-            className="group inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-slate-900/70 px-4 py-2 text-sm font-medium text-emerald-100 shadow-lg shadow-black/15 ring-1 ring-emerald-500/10 transition hover:border-emerald-300/45 hover:bg-slate-900/90"
-          >
-            <span className="transition-transform group-hover:-translate-x-0.5" aria-hidden>
-              ←
-            </span>
-            <span>Back to Financial Rules page</span>
-          </Link>
-        </div>
-      </div>
-    </section>
+    </FinTopicPage>
   )
 }
 

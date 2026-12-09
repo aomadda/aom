@@ -1,13 +1,11 @@
-import React from 'react'
 import RSMS from '@/components/information-technology-apps/RSMS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `RPF SECURITY MANAGEMENT SYSTEM (RSMS) | AOM Adda`,
+}
 
 const RSMSPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <RSMS />
-    </ITApplicationsPageLayout>
-  )
+  return <RSMS />
 }
 
 export default RSMSPage

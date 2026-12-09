@@ -59,7 +59,7 @@ export default function ClassificationOfServicesPage() {
       <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-10">
         <Link
           href="/topics/establishment-rules/irec"
-          className="inline-flex items-center text-sm font-medium text-blue-700 hover:text-blue-900"
+          className="text-sm font-semibold text-sky-700 hover:text-sky-800"
         >
           <svg className="mr-1.5 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -67,7 +67,7 @@ export default function ClassificationOfServicesPage() {
           Indian Railway Establishment Code (IREC)
         </Link>
 
-        <header className="mt-5 rounded-2xl bg-linear-to-r from-sky-600 via-blue-600 to-indigo-600 px-5 py-6 shadow-sm sm:px-7">
+        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
           <p className="text-sm font-medium text-sky-100">{volume}</p>
           <h1 className="mt-1 text-2xl font-semibold text-white sm:text-3xl">Classification of Services</h1>
         </header>

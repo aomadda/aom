@@ -1,13 +1,11 @@
-import React from 'react'
 import NTES from '@/components/information-technology-apps/NTES'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `NATIONAL TRAIN ENQUIRY SYSTEM (NTES) | AOM Adda`,
+}
 
 const NTESPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <NTES />
-    </ITApplicationsPageLayout>
-  )
+  return <NTES />
 }
 
 export default NTESPage

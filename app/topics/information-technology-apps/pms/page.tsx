@@ -1,12 +1,11 @@
-import React from 'react'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+import PMS from '@/components/information-technology-apps/PMS'
+
+export const metadata = {
+  title: `PARCEL MANAGEMENT SYSTEM (PMS) | AOM Adda`,
+}
 
 const PMSPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <div>PMSPage</div>
-    </ITApplicationsPageLayout>
-  )
+  return <PMS />
 }
 
 export default PMSPage

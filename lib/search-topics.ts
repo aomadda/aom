@@ -189,6 +189,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material adequate distance Adequate Distance block overlap signal overlap G.R. 1.02(2) G.R. 8.01 3.40",
   },
   {
+    href: "/topics/information-technology-apps/arpan",
+    title: "Advanced Railway Pension Access Network (ARPAN)",
+    category: "Study Topics",
+    parent: "Topics › Information Technology Apps",
+    keywords:
+      "topics information technology apps arpan ARPAN Advanced Railway Pension Access Network (ARPAN) pension",
+  },
+  {
     href: "/topics/operating-material/advanced-starter",
     title: "Advanced Starter",
     category: "Study Topics",
@@ -202,6 +210,13 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material advanced starter defective Advanced Starter Defective AS PLCT T/A 1425 T/C 1425 T/D 1425",
+  },
+  {
+    href: "/topics/establishment-rules/advances-in-railways",
+    title: "Advances in Railways",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules advances in railways Advances in Railways",
   },
   {
     href: "/general-awareness/world-information/africa-countries",
@@ -239,6 +254,13 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Establishment Rules",
     keywords:
       "topics establishment rules apar annual performance appraisal report Annual Performance Appraisal Report MACP benchmark",
+  },
+  {
+    href: "/topics/information-technology-apps/anubhav",
+    title: "Anubhav",
+    category: "Study Topics",
+    parent: "Topics › Information Technology Apps",
+    keywords: "topics information technology apps anubhav Anubhav",
   },
   {
     href: "/aom-tests/aom-previous-years-papers/aom-30-percent-ldce-2022",
@@ -1740,6 +1762,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness states information assam Assam",
   },
   {
+    href: "/topics/financial-rules/audit-objections-and-draft-paras",
+    title: "Audit Objections and Draft Paras",
+    category: "Study Topics",
+    parent: "Topics › Financial Rules",
+    keywords:
+      "topics financial rules audit objections and draft paras Audit Objections and Draft Paras audit inspection report Part-I Part-II draft para PAC GM Principal Director of Audit",
+  },
+  {
     href: "/general-awareness/important-days/august",
     title: "August",
     category: "General Awareness",
@@ -2183,11 +2213,26 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes establishment rules cpc CPC Central Pay Commission (CPC)",
   },
   {
+    href: "/topics/establishment-rules/central-training-institutes",
+    title: "Central Training Institutes",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules central training institutes Central Training Institutes CTI",
+  },
+  {
     href: "/quizzes/establishment-rules/centralised-public-grievance-redress-monitoring-system",
     title: "Centralised Public Grievance Redress & Monitoring System (CPGRAMS)",
     category: "Quizzes",
     parent: "Quizzes › Establishment Rules",
     keywords: "quizzes establishment rules centralised public grievance redress & monitoring system CPGRAMS CPGRAMS Centralised Public Grievance Redress & Monitoring System (CPGRAMS)",
+  },
+  {
+    href: "/topics/information-technology-apps/cpgrams",
+    title: "Centralized Public Grievance Redress and Monitoring System (CPGRAMS)",
+    category: "Study Topics",
+    parent: "Topics › Information Technology Apps",
+    keywords:
+      "topics information technology apps cpgrams CPGRAMS Centralized Public Grievance Redress and Monitoring System (CPGRAMS)",
   },
   {
     href: "/general-awareness/states-information/chandigarh",
@@ -2335,6 +2380,14 @@ export const searchTopics: SearchTopic[] = [
       "topics accident manual Classification of Accidents Train Accidents Yard Accidents Indicative Accidents Equipment Failures Unusual Incidents Averted Collision SabotageClass N",
   },
   {
+    href: "/topics/financial-rules/classification-of-railway-revenue",
+    title: "Classification of Railway Revenue",
+    category: "Study Topics",
+    parent: "Topics › Financial Rules",
+    keywords:
+      "topics financial rules classification of railway revenue Classification of Railway Revenue earnings coaching goods sundry other coaching passenger platform ticket",
+  },
+  {
     href: "/topics/accident-manual/classification-of-routes",
     title: "Classification of Routes",
     category: "Study Topics",
@@ -2451,6 +2504,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness sports commonwealth games Commonwealth Games",
   },
   {
+    href: "/topics/establishment-rules/compassionate-ground-appointments",
+    title: "Compassionate Ground Appointments",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules compassionate ground appointments Compassionate Ground Appointments CGA",
+  },
+  {
     href: "/quizzes/establishment-rules/compassionate-grounds-appointment",
     title: "Compassionate Grounds Appointment (CGA)",
     category: "Quizzes",
@@ -2540,6 +2600,22 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Information Technology Apps",
     keywords: "topics information technology apps coa COA Controle Office Application (COA)",
+  },
+  {
+    href: "/topics/establishment-rules/creation-extension-and-surrender-of-posts",
+    title: "Creation, Extension and Surrender of Posts",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules creation extension and surrender of posts Creation, Extension and Surrender of Posts",
+  },
+  {
+    href: "/topics/establishment-rules/creation-of-posts-against-new-assets",
+    title: "Creation of Posts against New Assets",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules creation of posts against new assets Creation of Posts against New Assets",
   },
   {
     href: "/topics/indian-railways-operating-manual/crew-link-loco-link-power-plan",
@@ -2649,6 +2725,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "definitions Definitions",
   },
   {
+    href: "/topics/financial-rules/delegation-of-powers",
+    title: "Delegation of Powers",
+    category: "Study Topics",
+    parent: "Topics › Financial Rules",
+    keywords:
+      "topics financial rules delegation of powers Delegation of Powers schedule of powers SOP sanction financial concurrence GM",
+  },
+  {
     href: "/general-awareness/states-information/delhi",
     title: "Delhi",
     category: "General Awareness",
@@ -2694,6 +2778,13 @@ export const searchTopics: SearchTopic[] = [
       "topics operating material departure signal got stuck up in OFF position at an advance station SR 3.70.3 caution order indirect reception",
   },
   {
+    href: "/topics/establishment-rules/deputation",
+    title: "Deputation",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules deputation Deputation",
+  },
+  {
     href: "/topics/operating-material/despatch-signals",
     title: "Despatch Signals",
     category: "Study Topics",
@@ -2722,6 +2813,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Indian Railways Operating Manual",
     keywords:
       "topics indian railways operating manual DIESEL LOCO SCHEDULE & DURATION WAM4 WAP1 WAP4 WAP5 WAP6 WAP7 WAG5 WAG6 WAG7 WAG9 WCAM WCG2 Supply System Continuous HP Traction Motor",
+  },
+  {
+    href: "/topics/establishment-rules/different-types-of-posts-including-work-charged-posts",
+    title: "Different Types of Posts including Work Charged Posts",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules different types of posts including work charged posts Different Types of Posts including Work Charged Posts",
   },
   {
     href: "/acts/disaster-management-act-2005",
@@ -2888,6 +2987,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics information technology apps e drishti e-Drishti",
   },
   {
+    href: "/topics/information-technology-apps/e-office",
+    title: "e-Office",
+    category: "Study Topics",
+    parent: "Topics › Information Technology Apps",
+    keywords: "topics information technology apps e-office e office e-Office",
+  },
+  {
     href: "/topics/information-technology-apps/ewss",
     title: "E-Working Software Solution (EWSS)",
     category: "Study Topics",
@@ -3030,6 +3136,14 @@ export const searchTopics: SearchTopic[] = [
       "topics accident manual Ex-Gratia for Accidents Relief to Passengers Involved in Train Accidents ex gratia Bonafide 50000 untoward DRM Sr.DCM G-1502",
   },
   {
+    href: "/topics/establishment-rules/Ex-gratia-payment-and-incentive-bonus-scheme",
+    title: "Ex-gratia Payment and Incentive Bonus Scheme",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules ex-gratia payment and incentive bonus scheme Ex-gratia Payment and Incentive Bonus Scheme",
+  },
+  {
     href: "/topics/operating-material/Exchange-of-all-right-signals",
     title: "Exchange of All Right Signals",
     category: "Study Topics",
@@ -3086,6 +3200,22 @@ export const searchTopics: SearchTopic[] = [
     category: "Quizzes",
     parent: "Quizzes › Financial Rules",
     keywords: "quizzes financial rules finance Finance",
+  },
+  {
+    href: "/topics/financial-rules/financial-and-cost-control-in-railway-workshops-sheds-units",
+    title: "Financial and Cost Control in Railway Workshops, Sheds and Units",
+    category: "Study Topics",
+    parent: "Topics › Financial Rules",
+    keywords:
+      "topics financial rules financial and cost control in railway workshops sheds units WMS workshop manufacturing suspense costing POH oncost",
+  },
+  {
+    href: "/topics/financial-rules/financial-control-over-stores-expenditure",
+    title: "Financial Control over Stores Expenditure",
+    category: "Study Topics",
+    parent: "Topics › Financial Rules",
+    keywords:
+      "topics financial rules financial control over stores expenditure purchase stores keeping inventory control ABC analysis A category",
   },
   {
     href: "/quizzes/financial-rules",
@@ -3353,6 +3483,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes general awareness General Awareness",
   },
   {
+    href: "/topics/establishment-rules/general-conditions-of-service-in-railways",
+    title: "General Conditions of Service in Railways",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules general conditions of service in railways General Conditions of Service in Railways",
+  },
+  {
     href: "/quizzes/establishment-rules/general-departmental-competitive-exam",
     title: "General Departmental Competitive Exam",
     category: "Quizzes",
@@ -3367,6 +3505,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Indian Railways Operating Manual",
     keywords:
       "topics indian railways operating manual GENERAL DESCRIPTION OF ELECTRIC ROLLING STOCK Electric Rolling Stock WAG WAP WAM EMU Pantograph Circuit Breaker Transformer Arno Amo Faively",
+  },
+  {
+    href: "/topics/financial-rules/general-financial-rules",
+    title: "General Financial Rules",
+    category: "Study Topics",
+    parent: "Topics › Financial Rules",
+    keywords:
+      "topics financial rules general financial rules GFR General Financial Rules Ministry of Finance GeM GFR 149 propriety procurement",
   },
   {
     href: "/topics/indian-railways-operating-manual/order-of-precedence-of-trains",
@@ -6097,6 +6243,14 @@ export const searchTopics: SearchTopic[] = [
       "topics establishment rules hrms HRMS Human Resource Management System (HRMS) human resource management system AIMS CRIS IPAS",
   },
   {
+    href: "/topics/information-technology-apps/human-resource-management-system",
+    title: "Human Resource Management System (HRMS)",
+    category: "Study Topics",
+    parent: "Topics › Information Technology Apps",
+    keywords:
+      "topics information technology apps human resource management system HRMS Human Resource Management System (HRMS)",
+  },
+  {
     href: "/topics/operating-material/intermediate-block-signal-defective",
     title: "IB Signal Defective",
     category: "Study Topics",
@@ -6231,6 +6385,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics information technology apps Information Technology Applications (IT Apps)",
   },
   {
+    href: "/topics/establishment-rules/initial-and-in-service-training",
+    title: "Initial and In-service Training",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules initial and in-service training Initial and In-service Training",
+  },
+  {
     href: "/topics/indian-railways-operating-manual/schedule-and-inspection-quotas",
     title: "Inspection Quotas",
     category: "Study Topics",
@@ -6252,6 +6413,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Information Technology Apps",
     keywords: "topics information technology apps icms ICMS Integrated Coaching Management System (ICMS)",
+  },
+  {
+    href: "/topics/information-technology-apps/integrated-payroll-and-accounting-system",
+    title: "Integrated Payroll and Accounting System (IPAS)",
+    category: "Study Topics",
+    parent: "Topics › Information Technology Apps",
+    keywords:
+      "topics information technology apps integrated payroll and accounting system IPAS Integrated Payroll and Accounting System (IPAS)",
   },
   {
     href: "/topics/operating-material/interlocking",
@@ -6339,6 +6508,13 @@ export const searchTopics: SearchTopic[] = [
     category: "Quizzes",
     parent: "Quizzes › Establishment Rules › Railway Servants (Leave) Rules 1949",
     keywords: "quizzes establishment rules railway servants leave rules 1949 joining time Joining Time",
+  },
+  {
+    href: "/topics/establishment-rules/joining-time",
+    title: "Joining Time",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules joining time Joining Time",
   },
   {
     href: "/topics/establishment-rules/joint-consultative-machinery",
@@ -6455,6 +6631,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics establishment rules leave travel concession Leave Travel Concession (LTC)",
   },
   {
+    href: "/topics/information-technology-apps/limbs",
+    title: "Legal Information Management Briefing System (LIMBS)",
+    category: "Study Topics",
+    parent: "Topics › Information Technology Apps",
+    keywords:
+      "topics information technology apps limbs LIMBS Legal Information Management Briefing System (LIMBS)",
+  },
+  {
     href: "/topics/operating-material/level-crossing-gates",
     title: "Level Crossing Gates",
     category: "Study Topics",
@@ -6547,6 +6731,14 @@ export const searchTopics: SearchTopic[] = [
       "topics operating material lorry Lorry G.R. S.R. 15.27 T.1518 trolley notice block protection banner flag",
   },
   {
+    href: "/topics/financial-rules/losses-frauds-and-embezzlements",
+    title: "Losses, Frauds and Embezzlements",
+    category: "Study Topics",
+    parent: "Topics › Financial Rules",
+    keywords:
+      "topics financial rules losses frauds and embezzlements Losses Frauds and Embezzlements fraudulent misappropriation write-off",
+  },
+  {
     href: "/topics/operating-material/lurch",
     title: "Lurch",
     category: "Study Topics",
@@ -6596,6 +6788,14 @@ export const searchTopics: SearchTopic[] = [
     category: "General Awareness",
     parent: "General Awareness › States Information",
     keywords: "general awareness states information manipur Manipur",
+  },
+  {
+    href: "/topics/establishment-rules/manpower-planning-rightsizing-benchmarking",
+    title: "Manpower Planning, Rightsizing and Benchmarking",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules manpower planning rightsizing and benchmarking Manpower Planning, Rightsizing and Benchmarking",
   },
   {
     href: "/general-awareness/important-days/march",
@@ -6933,6 +7133,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness sports olympic games Olympic Games",
   },
   {
+    href: "/topics/establishment-rules/online-training",
+    title: "Online Training",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules online training Online Training",
+  },
+  {
     href: "/topics/operating-material/operating-authorities",
     title: "Operating Authorities",
     category: "Study Topics",
@@ -7224,6 +7431,14 @@ export const searchTopics: SearchTopic[] = [
       "topics indian railways operating manual Ordering of Goods Train Train Notice Train ID Load Locomotive Crew Guard Path FOIS Power Controller",
   },
   {
+    href: "/topics/financial-rules/organization-of-cga-and-cag",
+    title: "Organization of CGA and C&AG",
+    category: "Study Topics",
+    parent: "Topics › Financial Rules",
+    keywords:
+      "topics financial rules organization of CGA and CAG Organization of CGA and C&AG Controller General of Accounts Comptroller and Auditor General supreme audit institution maintenance of accounts",
+  },
+  {
     href: "/general-awareness/awards/other-awards",
     title: "Other Awards",
     category: "General Awareness",
@@ -7281,6 +7496,13 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Indian Railways Operating Manual",
     keywords:
       "topics indian railways operating manual Over Dimensional Consignment ODC Class A Class B Class C Net Clearance sanctioning movement",
+  },
+  {
+    href: "/topics/establishment-rules/over-time",
+    title: "Over Time",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules over time Over Time overtime",
   },
   {
     href: "/topics/indian-railways-operating-manual/over-head-equipment",
@@ -7387,6 +7609,13 @@ export const searchTopics: SearchTopic[] = [
     parent: "Quizzes › Establishment Rules › Labour Laws, Acts, Rules and Codes",
     keywords:
       "quizzes establishment rules labour laws payment of gratuity act 1972 Payment of Gratuity Act 1972 gratuity",
+  },
+  {
+    href: "/topics/establishment-rules/payment-of-wages",
+    title: "Payment of Wages",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules payment of wages Payment of Wages",
   },
   {
     href: "/general-awareness/awards/peace-service-awards",
@@ -8078,6 +8307,20 @@ export const searchTopics: SearchTopic[] = [
       "topics establishment rules quarters Quarters accommodation eligibility retention licence fee",
   },
   {
+    href: "/topics/establishment-rules/railway-recruitment-boards",
+    title: "Railway Recruitment Boards",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules railway recruitment boards Railway Recruitment Boards RRB",
+  },
+  {
+    href: "/topics/establishment-rules/railway-recruitment-cells",
+    title: "Railway Recruitment Cells",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules railway recruitment cells Railway Recruitment Cells RRC",
+  },
+  {
     href: "/quizzes/establishment-rules/railway-recruitment-posting-promotion",
     title: "Railway Recruitment Posting Promotion",
     category: "Quizzes",
@@ -8090,6 +8333,13 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics",
     keywords: "topics schemes Railway Schemes",
+  },
+  {
+    href: "/topics/establishment-rules/railway-schools-and-institutes",
+    title: "Railway Schools and Institutes",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules railway schools and institutes Railway Schools and Institutes",
   },
   {
     href: "/acts/railway-servants-da-rules-1968",
@@ -8346,6 +8596,27 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material reception signals Reception Signals Outer Home Routing",
   },
   {
+    href: "/topics/establishment-rules/recruitment-and-training",
+    title: "Recruitment and Training",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules recruitment and training Recruitment and Training",
+  },
+  {
+    href: "/topics/establishment-rules/recruitment-in-different-services",
+    title: "Recruitment in Different Services",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules recruitment in different services Recruitment in Different Services",
+  },
+  {
+    href: "/topics/establishment-rules/refresher-courses",
+    title: "Refresher Courses",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules refresher courses Refresher Courses",
+  },
+  {
     href: "/topics/indian-railways-operating-manual/registers-maintained-in-control-office",
     title: "Registers generally maintained in Control",
     category: "Study Topics",
@@ -8398,6 +8669,13 @@ export const searchTopics: SearchTopic[] = [
       "topics accident manual Reportable Train Accidents Reporting of Accidents 402.1 402.2 402.3 Zonal Railway Railway Board CSO DMCR",
   },
   {
+    href: "/topics/establishment-rules/reservation-policy",
+    title: "Reservation Policy",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules reservation policy Reservation Policy",
+  },
+  {
     href: "/topics/operating-material/responsibility-and-functions-of-station-staff-in-working-of-trains",
     title: "Responsibility and Functions of Station Staff in Working of Trains",
     category: "Study Topics",
@@ -8410,6 +8688,13 @@ export const searchTopics: SearchTopic[] = [
     category: "Quizzes",
     parent: "Quizzes › Establishment Rules › Railway Servants (Leave) Rules 1949",
     keywords: "quizzes establishment rules railway servants leave rules 1949 restricted holiday Restricted Holiday",
+  },
+  {
+    href: "/topics/establishment-rules/retirement-benefits",
+    title: "Retirement Benefits",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules retirement benefits Retirement Benefits",
   },
   {
     href: "/topics/financial-rules/revenue-expenditure",
@@ -8999,6 +9284,14 @@ export const searchTopics: SearchTopic[] = [
     category: "Acts & Rules",
     parent: "Acts › Railway Servants (Discipline and Appeal) Rules 1968",
     keywords: "acts railway servants discipline appeal da rules 1968 Rule 9 Procedure for imposing major penalties Part IV - Procedure for Imposing Major Penalties Chapter IV - Procedure for Imposing Major Penalties",
+  },
+  {
+    href: "/topics/financial-rules/rules-of-allocation",
+    title: "Rules of Allocation",
+    category: "Study Topics",
+    parent: "Topics › Financial Rules",
+    keywords:
+      "topics financial rules rules of allocation Rules of Allocation classification of expenditure control of expenditure exchequer control re-appropriation responsibility accounting",
   },
   {
     href: "/topics/operating-material/running-line",
@@ -11510,6 +11803,22 @@ export const searchTopics: SearchTopic[] = [
       "topics indian railways operating manual Section Controller Control graph Dy. Controller Engineering-blocks ART M/Van marshalling yards",
   },
   {
+    href: "/topics/establishment-rules/selection-suitability-trade-tests",
+    title: "Selection, Suitability and Trade Tests",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules selection suitability trade tests Selection, Suitability and Trade Tests",
+  },
+  {
+    href: "/topics/establishment-rules/seniority-lien-inter-railway-and-inter-division-transfers",
+    title: "Seniority, Lien, Inter-Railway and Inter-Division Transfers",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules seniority lien inter-railway and inter-division transfers Seniority, Lien, Inter-Railway and Inter-Division Transfers",
+  },
+  {
     href: "/general-awareness/important-days/september",
     title: "September",
     category: "General Awareness",
@@ -11746,6 +12055,21 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Establishment Rules",
     keywords:
       "topics establishment rules staff benefit fund Staff Benefit Fund (SBF) welfare advances membership",
+  },
+  {
+    href: "/topics/establishment-rules/staff-grievances-redressal-mechanism",
+    title: "Staff Grievances Redressal Mechanism",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules staff grievances redressal mechanism Staff Grievances Redressal Mechanism",
+  },
+  {
+    href: "/topics/establishment-rules/staff-welfare",
+    title: "Staff Welfare",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules staff welfare Staff Welfare",
   },
   {
     href: "/topics/aom-special/standard-forms",
@@ -12008,6 +12332,14 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes financial rules tenders Tenders",
   },
   {
+    href: "/topics/financial-rules/tenders-and-contracts",
+    title: "Tenders and Contracts",
+    category: "Study Topics",
+    parent: "Topics › Financial Rules",
+    keywords:
+      "topics financial rules tenders and contracts Tenders and Contracts works stores procurement M&P RSP GCC tender notice PFA",
+  },
+  {
     href: "/general-awareness/sports/tennis",
     title: "Tennis",
     category: "General Awareness",
@@ -12156,6 +12488,29 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Block Working Manual",
     keywords:
       "topics block working manual train signal register Train Signal Register (TSR) BWM T/14 T/1407 block instrument",
+  },
+  {
+    href: "/topics/establishment-rules/training-centers-in-zones-divisions-and-workshops",
+    title: "Training Centers in Zones, Divisions and Workshops",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules training centers in zones divisions and workshops Training Centers in Zones, Divisions and Workshops",
+  },
+  {
+    href: "/topics/establishment-rules/training-modules-for-different-posts",
+    title: "Training Modules for Different Posts",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords:
+      "topics establishment rules training modules for different posts Training Modules for Different Posts",
+  },
+  {
+    href: "/topics/establishment-rules/training-under-apprentice-act",
+    title: "Training under Apprentice Act",
+    category: "Study Topics",
+    parent: "Topics › Establishment Rules",
+    keywords: "topics establishment rules training under apprentice act Training under Apprentice Act",
   },
   {
     href: "/topics/operating-material/trains-unusually-delayed",

@@ -1,13 +1,11 @@
-import React from 'react'
 import RSHC from '@/components/information-technology-apps/RSHC'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `RPF SECURITY HELPLINE 182 (RSHC) | AOM Adda`,
+}
 
 const RSHCPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <RSHC />
-    </ITApplicationsPageLayout>
-  )
+  return <RSHC />
 }
 
 export default RSHCPage

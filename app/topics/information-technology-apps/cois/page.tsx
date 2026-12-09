@@ -1,13 +1,11 @@
-import React from 'react'
 import COIS from '@/components/information-technology-apps/COIS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: 'Coaching Operations Information System (COIS) | AOM Adda',
+}
 
 const COISPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <COIS />
-    </ITApplicationsPageLayout>
-  )
+  return <COIS />
 }
 
 export default COISPage

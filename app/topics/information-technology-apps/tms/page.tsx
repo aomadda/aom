@@ -1,13 +1,11 @@
-import React from 'react'
 import TMS from '@/components/information-technology-apps/TMS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `Terminal Management System (TMS) | AOM Adda`,
+}
 
 const TMSPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <TMS />
-    </ITApplicationsPageLayout>
-  )
+  return <TMS />
 }
 
 export default TMSPage

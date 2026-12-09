@@ -55,20 +55,20 @@ const ObtainLineClearThroughControlPhoneAndVHFSetPage = () => {
       icon={PhoneCall}
     >
           <div className="space-y-4">
-            <section className="rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 sm:p-5">
-              <h3 className="text-base font-semibold text-amber-100 sm:text-lg">
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
+              <h3 className="text-base font-semibold text-amber-800 sm:text-lg">
                 LINE CLEAR THROUGH CONTROL PHONE (BWM Part A-8.8, B-8.8, C-8.8)
               </h3>
               <ol className="mt-4 space-y-3">
                 {controlPhone.map((text, index) => (
                   <li
                     key={text}
-                    className="flex gap-3 rounded-2xl border border-slate-600/40 bg-slate-900/50 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/70 sm:p-5"
+                    className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-white sm:p-5"
                   >
-                    <span className="mt-0.5 inline-flex h-7 min-w-9 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 px-1.5 text-xs font-bold text-amber-100 ring-1 ring-amber-400/35">
+                    <span className="mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full bg-sky-600 px-2 text-xs font-bold text-white">
                       {index + 1}
                     </span>
-                    <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-300 sm:text-base">
+                    <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-800 sm:text-base">
                       {text}
                     </p>
                   </li>
@@ -76,38 +76,38 @@ const ObtainLineClearThroughControlPhoneAndVHFSetPage = () => {
               </ol>
             </section>
 
-            <section className="rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 sm:p-5">
-              <h3 className="text-base font-semibold text-amber-100 sm:text-lg">
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
+              <h3 className="text-base font-semibold text-amber-800 sm:text-lg">
                 LINE CLEAR THROUGH VHF SET (BWM Part A-8.9, B-8.9, C-8.9)
               </h3>
               <ol className="mt-4 space-y-3">
                 {vhfSet.map((text, index) => (
                   <li
                     key={text}
-                    className="flex gap-3 rounded-2xl border border-slate-600/40 bg-slate-900/50 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/70 sm:p-5"
+                    className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-white sm:p-5"
                   >
-                    <span className="mt-0.5 inline-flex h-7 min-w-9 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 px-1.5 text-xs font-bold text-amber-100 ring-1 ring-amber-400/35">
+                    <span className="mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full bg-sky-600 px-2 text-xs font-bold text-white">
                       {index + 1}
                     </span>
-                    <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-300 sm:text-base">
+                    <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-800 sm:text-base">
                       {text}
                     </p>
                   </li>
                 ))}
-                <li className="rounded-2xl border border-slate-600/40 bg-slate-900/50 p-4 ring-1 ring-white/4 sm:p-5">
+                <li className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
                   <div className="flex gap-3">
-                    <span className="mt-0.5 inline-flex h-7 min-w-9 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 px-1.5 text-xs font-bold text-amber-100 ring-1 ring-amber-400/35">
+                    <span className="mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full bg-sky-600 px-2 text-xs font-bold text-white">
                       15
                     </span>
-                    <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-300 sm:text-base">
+                    <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-800 sm:text-base">
                       The common and freezed channels are:
                     </p>
                   </div>
-                  <ul className="mt-3 space-y-2 border-l-2 border-amber-500/25 pl-4 sm:ml-12">
+                  <ul className="mt-3 space-y-2 border-l-2 border-sky-200 pl-4 sm:ml-12">
                     {vhfChannels.map((text) => (
                       <li key={text} className="flex gap-2.5">
                         <ListMark></ListMark>
-                        <p className="text-[15px] leading-[1.75] text-slate-300 sm:text-base">
+                        <p className="text-[15px] leading-[1.75] text-slate-800 sm:text-base">
                           {text}
                         </p>
                       </li>

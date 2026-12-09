@@ -1,13 +1,11 @@
-import React from 'react'
 import SATSANG from '@/components/information-technology-apps/SATSANG'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `Software Aided Train Scheduling And Network Governance (SATSANG) | AOM Adda`,
+}
 
 const SATSANGPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <SATSANG />
-    </ITApplicationsPageLayout>
-  )
+  return <SATSANG />
 }
 
 export default SATSANGPage

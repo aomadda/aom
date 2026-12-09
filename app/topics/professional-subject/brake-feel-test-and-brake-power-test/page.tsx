@@ -1,31 +1,36 @@
+import Link from 'next/link'
 import React from 'react'
+
+export const metadata = {
+  title: 'Brake Feel Test and Brake Power Test | AOM Adda',
+}
 
 const feelProcedure = [
   <>
-    Conduct the test at approximately <strong className="font-semibold text-amber-50">15 km/h</strong>.
+    Conduct the test at approximately <strong className="font-semibold text-amber-800">15 km/h</strong>.
   </>,
   <>
-    Reduce Brake Pipe (BP) pressure by <strong className="font-semibold text-amber-50">0.5 kg/cm²</strong> through
+    Reduce Brake Pipe (BP) pressure by <strong className="font-semibold text-amber-800">0.5 kg/cm²</strong> through
     A-9 and release.
   </>,
   <>Feel/observe the brake application.</>,
   <>
-    The speed should fall <strong className="font-semibold text-amber-50">to approximately 10 km/h</strong>.
+    The speed should fall <strong className="font-semibold text-amber-800">to approximately 10 km/h</strong>.
   </>,
 ]
 
 const powerProcedure = [
   <>
     The resulting speeds should be observed by the time BP pressure returns to{' '}
-    <strong className="font-semibold text-sky-50">5.0 kg/cm²</strong>.
+    <strong className="font-semibold text-sky-800">5.0 kg/cm²</strong>.
   </>,
   <>
-    Apply brakes through <strong className="font-semibold text-sky-50">A-9</strong> and release after a small
+    Apply brakes through <strong className="font-semibold text-sky-800">A-9</strong> and release after a small
     pause.
   </>,
   <>
     Resume normal traction when the{' '}
-    <strong className="font-semibold text-sky-50">
+    <strong className="font-semibold text-sky-800">
       AFI (Air Flow Indicator) returns to 0 or its previous reading
     </strong>
     .
@@ -34,12 +39,12 @@ const powerProcedure = [
 
 const safetyNotes = [
   <>
-    <strong className="font-semibold text-emerald-50">ALP (Assistant Loco Pilot):</strong> Ensure both tests are
+    <strong className="font-semibold text-emerald-800">ALP (Assistant Loco Pilot):</strong> Ensure both tests are
     conducted; remind, observe and confirm to LP (Loco Pilot).
   </>,
   <>Obey signal aspects throughout both tests.</>,
   <>
-    <strong className="font-semibold text-emerald-50">Up Gradient:</strong> Follow divisional guidelines to avoid
+    <strong className="font-semibold text-emerald-800">Up Gradient:</strong> Follow divisional guidelines to avoid
     stalling.
   </>,
 ]
@@ -69,38 +74,29 @@ const abbreviations = [
   ['A-9', 'Automatic Brake Valve'],
 ]
 
+const stepColors = {
+  amber: 'bg-amber-600',
+  sky: 'bg-sky-600',
+  emerald: 'bg-emerald-600',
+}
+
 function NumberedSteps({
   items,
   tone,
 }: {
   items: React.ReactNode[]
-  tone: 'amber' | 'sky' | 'emerald'
+  tone: keyof typeof stepColors
 }) {
-  const badge = {
-    amber: 'from-amber-200 to-amber-500 text-amber-950 ring-amber-100/50 shadow-amber-950/40',
-    sky: 'from-sky-200 to-sky-500 text-sky-950 ring-sky-100/50 shadow-sky-950/40',
-    emerald: 'from-emerald-200 to-emerald-500 text-emerald-950 ring-emerald-100/50 shadow-emerald-950/40',
-  }[tone]
-  const card = {
-    amber: 'border-amber-400/15',
-    sky: 'border-sky-400/15',
-    emerald: 'border-emerald-400/15',
-  }[tone]
-
   return (
-    <ol>
+    <ol className="space-y-3">
       {items.map((item, index) => (
-        <li key={index} className="flex gap-3 pb-3 last:pb-0 sm:gap-4">
+        <li key={index} className="flex items-start gap-2">
           <span
-            className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-linear-to-br text-sm font-extrabold shadow-md ring-1 ${badge}`}
+            className={`mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full px-2 text-xs font-bold text-white ${stepColors[tone]}`}
           >
             {index + 1}
           </span>
-          <p
-            className={`flex-1 rounded-2xl border bg-slate-950/40 px-4 py-3 text-[15px] leading-[1.75] text-slate-200 ring-1 ring-white/4 ${card}`}
-          >
-            {item}
-          </p>
+          <p className="text-[15px] leading-7">{item}</p>
         </li>
       ))}
     </ol>
@@ -109,173 +105,118 @@ function NumberedSteps({
 
 const BrakeFeelTestAndBrakePowerTestPage = () => {
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[#07090d]">
-      <div className="pointer-events-none absolute inset-0 bg-linear-to-b from-slate-950 via-[#100c12] to-slate-950" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_90%_50%_at_50%_-18%,rgba(251,146,60,0.16),transparent_58%)]" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_40%_30%_at_100%_30%,rgba(56,189,248,0.08),transparent)]" />
+    <div className="min-h-screen bg-slate-50 px-4 py-10 text-slate-800 sm:px-6">
+      <div className="mx-auto max-w-4xl">
+        <Link href="/topics/professional-subject" className="text-sm font-semibold text-sky-700 hover:text-sky-800">
+          Professional subject
+        </Link>
 
-      <div className="relative mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:py-12">
-        <article className="overflow-hidden rounded-3xl border border-slate-500/30 bg-slate-900/55 shadow-[0_28px_90px_-18px_rgba(0,0,0,0.65)] ring-1 ring-white/6 backdrop-blur-xl">
-          <div className="h-1.5 bg-linear-to-r from-amber-500 via-sky-400 to-emerald-400" />
+        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
+          <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">
+            Brake Feel Test and Brake Power Test
+          </h1>
+        </header>
 
-          <header className="border-b border-amber-500/15 bg-linear-to-br from-slate-900/90 via-slate-900/70 to-amber-950/30 px-5 py-8 text-center sm:px-10">
-            <h1 className="bg-linear-to-r from-amber-100 via-orange-100 to-sky-100 bg-clip-text text-2xl font-bold tracking-tight text-transparent sm:text-3xl">
-              Brake Feel Test and Brake Power Test
-            </h1>
-          </header>
-
-          <div className="space-y-6 px-4 py-6 sm:px-8 sm:py-8 lg:px-10">
-            <section className="overflow-hidden rounded-2xl border border-amber-400/25 bg-linear-to-br from-amber-950/35 via-slate-900/40 to-slate-900/20">
-              <div className="border-b border-amber-400/20 bg-amber-500/10 px-4 py-4 sm:px-5">
-                <h2 className="text-[15px] font-semibold leading-relaxed text-amber-50 sm:text-base">
-                  1. BRAKE FEEL TEST
-                </h2>
-              </div>
-              <div className="space-y-5 px-4 py-5 sm:px-5">
-                <p className="rounded-xl border border-amber-400/20 bg-amber-950/25 px-4 py-3 text-[15px] leading-[1.8] text-slate-100 sm:text-base">
-                  <strong className="font-semibold text-amber-50">When to conduct:</strong> Immediately after
-                  starting from the location where the crew took over.
-                </p>
-                <div className="space-y-3">
-                  <h3 className="text-sm font-bold tracking-[0.08em] text-amber-100 sm:text-[15px]">Procedure</h3>
-                  <NumberedSteps items={feelProcedure} tone="amber" />
-                </div>
-                <div className="rounded-2xl border border-amber-400/25 bg-slate-950/45 px-4 py-4 text-center">
-                  <p className="text-sm font-semibold text-amber-100">Expected Speed Reduction:</p>
-                  <p className="mt-2 text-xl font-bold tracking-tight text-white sm:text-2xl">
-                    15 km/h → 10 km/h
-                  </p>
-                </div>
-              </div>
-            </section>
-
-            <section className="overflow-hidden rounded-2xl border border-sky-400/25 bg-linear-to-br from-sky-950/35 via-slate-900/40 to-slate-900/20">
-              <div className="border-b border-sky-400/20 bg-sky-500/10 px-4 py-4 sm:px-5">
-                <h2 className="text-[15px] font-semibold leading-relaxed text-sky-50 sm:text-base">
-                  2. BRAKE POWER TEST
-                </h2>
-              </div>
-              <div className="space-y-5 px-4 py-5 sm:px-5">
-                <p className="rounded-xl border border-sky-400/20 bg-sky-950/25 px-4 py-3 text-[15px] leading-[1.8] text-slate-100 sm:text-base">
-                  <strong className="font-semibold text-sky-50">When to conduct:</strong> In the{' '}
-                  <strong className="font-semibold text-sky-50">
-                    first block section or at the first available opportunity
-                  </strong>
-                  .
-                </p>
-                <div className="space-y-3">
-                  <h3 className="text-sm font-bold tracking-[0.08em] text-sky-100 sm:text-[15px]">
-                    Test Parameters
-                  </h3>
-                  <div className="overflow-x-auto rounded-xl border border-slate-600/50">
-                    <table className="w-full min-w-160 border-collapse text-left text-sm lg:min-w-full">
-                      <thead>
-                        <tr className="bg-slate-800/80 text-sky-100">
-                          <th className="border-b border-slate-600/60 px-4 py-3 font-semibold">Type of Train</th>
-                          <th className="border-b border-l border-slate-600/60 px-4 py-3 text-right font-semibold">
-                            Test Speed
-                          </th>
-                          <th className="border-b border-l border-slate-600/60 px-4 py-3 text-right font-semibold">
-                            BP Drop
-                          </th>
-                          <th className="border-b border-l border-slate-600/60 px-4 py-3 text-right font-semibold">
-                            Resulting Speed
-                          </th>
-                        </tr>
-                      </thead>
-                      <tbody className="text-[15px] leading-[1.7] text-slate-200">
-                        {testParameters.map((row, index) => (
-                          <tr
-                            key={row[0]}
-                            className={`${index % 2 === 1 ? 'bg-slate-800/25' : ''} ${index < testParameters.length - 1 ? 'border-b border-slate-700/60' : ''}`}
-                          >
-                            <td className="px-4 py-3 font-medium text-sky-50">{row[0]}</td>
-                            <td className="border-l border-slate-700/70 px-4 py-3 text-right">{row[1]}</td>
-                            <td className="border-l border-slate-700/70 px-4 py-3 text-right">{row[2]}</td>
-                            <td className="border-l border-slate-700/70 px-4 py-3 text-right">{row[3]}</td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-                <div className="space-y-3">
-                  <h3 className="text-sm font-bold tracking-[0.08em] text-sky-100 sm:text-[15px]">
-                    Procedure and Important Instructions
-                  </h3>
-                  <NumberedSteps items={powerProcedure} tone="sky" />
-                </div>
-              </div>
-            </section>
-
-            <section className="overflow-hidden rounded-2xl border border-emerald-400/25 bg-linear-to-br from-emerald-950/35 via-slate-900/40 to-slate-900/20">
-              <div className="border-b border-emerald-400/20 bg-emerald-500/10 px-4 py-4 sm:px-5">
-                <h2 className="text-[15px] font-semibold leading-relaxed text-emerald-50 sm:text-base">
-                  3. COMMON CREW & SAFETY NOTES
-                </h2>
-              </div>
-              <div className="space-y-5 px-4 py-5 sm:px-5">
-                <NumberedSteps items={safetyNotes} tone="emerald" />
-                <div className="space-y-3">
-                  <h3 className="text-sm font-bold tracking-[0.08em] text-emerald-100 sm:text-[15px]">
-                    Abbreviations
-                  </h3>
-                  <ul className="grid gap-3 sm:grid-cols-3">
-                    {abbreviations.map(([short, full]) => (
-                      <li
-                        key={short}
-                        className="rounded-2xl border border-emerald-400/15 bg-slate-950/40 px-4 py-3 text-[15px] leading-[1.7] text-slate-200 ring-1 ring-white/4"
-                      >
-                        <strong className="font-semibold text-emerald-50">{short}</strong> = {full}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <p className="text-[15px] leading-[1.8] text-slate-200 sm:text-base">
-                  <strong className="font-semibold text-emerald-50">Source:</strong> ACTM Vol. III (November 2022),
-                  Para 30624.
-                </p>
-              </div>
-            </section>
-
-            <section className="overflow-hidden rounded-2xl border border-violet-400/25 bg-linear-to-br from-violet-950/35 via-slate-900/40 to-slate-900/20">
-              <div className="border-b border-violet-400/20 bg-violet-500/10 px-4 py-4 sm:px-5">
-                <h2 className="text-[15px] font-semibold leading-relaxed text-violet-50 sm:text-base">
-                  Important Difference for Quick Revision
-                </h2>
-              </div>
-              <div className="px-4 py-5 sm:px-5">
-                <div className="overflow-x-auto rounded-xl border border-slate-600/50">
-                  <table className="w-full min-w-180 border-collapse text-left text-sm lg:min-w-full">
-                    <thead>
-                      <tr className="bg-slate-800/80 text-violet-100">
-                        <th className="border-b border-slate-600/60 px-4 py-3 font-semibold">Particulars</th>
-                        <th className="border-b border-l border-slate-600/60 px-4 py-3 font-semibold">
-                          Brake Feel Test
-                        </th>
-                        <th className="border-b border-l border-slate-600/60 px-4 py-3 font-semibold">
-                          Brake Power Test
-                        </th>
-                      </tr>
-                    </thead>
-                    <tbody className="text-[15px] leading-[1.7] text-slate-200">
-                      {differences.map((row, index) => (
-                        <tr
-                          key={row[0]}
-                          className={`align-top ${index % 2 === 1 ? 'bg-slate-800/25' : ''} ${index < differences.length - 1 ? 'border-b border-slate-700/60' : ''}`}
-                        >
-                          <td className="px-4 py-3 font-medium text-violet-50">{row[0]}</td>
-                          <td className="border-l border-slate-700/70 px-4 py-3">{row[1]}</td>
-                          <td className="border-l border-slate-700/70 px-4 py-3">{row[2]}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-            </section>
+        <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-[15px] font-semibold leading-7 text-amber-800">1. BRAKE FEEL TEST</h2>
+          <p className="mt-3 text-[15px] leading-7">
+            <strong className="font-semibold text-amber-800">When to conduct:</strong> Immediately after starting
+            from the location where the crew took over.
+          </p>
+          <h3 className="mt-5 text-[15px] font-semibold leading-7 text-amber-800">Procedure</h3>
+          <div className="mt-3">
+            <NumberedSteps items={feelProcedure} tone="amber" />
           </div>
-        </article>
+          <div className="mt-5 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-4 text-center">
+            <p className="text-sm font-semibold text-amber-800">Expected Speed Reduction:</p>
+            <p className="mt-2 text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">15 km/h → 10 km/h</p>
+          </div>
+        </section>
+
+        <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-[15px] font-semibold leading-7 text-sky-800">2. BRAKE POWER TEST</h2>
+          <p className="mt-3 text-[15px] leading-7">
+            <strong className="font-semibold text-sky-800">When to conduct:</strong> In the{' '}
+            <strong className="font-semibold text-sky-800">
+              first block section or at the first available opportunity
+            </strong>
+            .
+          </p>
+          <h3 className="mt-5 text-[15px] font-semibold leading-7 text-sky-800">Test Parameters</h3>
+          <div className="mt-3 overflow-x-auto rounded-xl border border-slate-200">
+            <table className="w-full min-w-160 border-collapse text-left text-sm lg:min-w-full">
+              <thead>
+                <tr className="bg-linear-to-r from-amber-600 to-orange-600 text-white">
+                  <th className="px-4 py-3 font-semibold">Type of Train</th>
+                  <th className="px-4 py-3 text-right font-semibold">Test Speed</th>
+                  <th className="px-4 py-3 text-right font-semibold">BP Drop</th>
+                  <th className="px-4 py-3 text-right font-semibold">Resulting Speed</th>
+                </tr>
+              </thead>
+              <tbody className="text-[15px] leading-7">
+                {testParameters.map((row, index) => (
+                  <tr key={row[0]} className={index % 2 === 1 ? 'bg-slate-50' : ''}>
+                    <td className="px-4 py-3 font-medium text-sky-800">{row[0]}</td>
+                    <td className="border-l border-slate-200 px-4 py-3 text-right">{row[1]}</td>
+                    <td className="border-l border-slate-200 px-4 py-3 text-right">{row[2]}</td>
+                    <td className="border-l border-slate-200 px-4 py-3 text-right">{row[3]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <h3 className="mt-5 text-[15px] font-semibold leading-7 text-sky-800">
+            Procedure and Important Instructions
+          </h3>
+          <div className="mt-3">
+            <NumberedSteps items={powerProcedure} tone="sky" />
+          </div>
+        </section>
+
+        <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-[15px] font-semibold leading-7 text-emerald-800">3. COMMON CREW & SAFETY NOTES</h2>
+          <div className="mt-3">
+            <NumberedSteps items={safetyNotes} tone="emerald" />
+          </div>
+          <h3 className="mt-5 text-[15px] font-semibold leading-7 text-emerald-800">Abbreviations</h3>
+          <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+            {abbreviations.map(([short, full]) => (
+              <li key={short} className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-[15px] leading-7">
+                <strong className="font-semibold text-emerald-800">{short}</strong> = {full}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 text-[15px] leading-7">
+            <strong className="font-semibold text-emerald-800">Source:</strong> ACTM Vol. III (November 2022), Para
+            30624.
+          </p>
+        </section>
+
+        <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-[15px] font-semibold leading-7 text-violet-800">
+            Important Difference for Quick Revision
+          </h2>
+          <div className="mt-3 overflow-x-auto rounded-xl border border-slate-200">
+            <table className="w-full min-w-160 border-collapse text-left text-sm lg:min-w-full">
+              <thead>
+                <tr className="bg-linear-to-r from-amber-600 to-orange-600 text-white">
+                  <th className="px-4 py-3 font-semibold">Particulars</th>
+                  <th className="px-4 py-3 font-semibold">Brake Feel Test</th>
+                  <th className="px-4 py-3 font-semibold">Brake Power Test</th>
+                </tr>
+              </thead>
+              <tbody className="text-[15px] leading-7">
+                {differences.map((row, index) => (
+                  <tr key={row[0]} className={`align-top ${index % 2 === 1 ? 'bg-slate-50' : ''}`}>
+                    <td className="px-4 py-3 font-medium text-violet-800">{row[0]}</td>
+                    <td className="border-l border-slate-200 px-4 py-3">{row[1]}</td>
+                    <td className="border-l border-slate-200 px-4 py-3">{row[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
       </div>
     </div>
   )

@@ -1,13 +1,11 @@
-import React from 'react'
 import CMS from '@/components/information-technology-apps/CMS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: 'Crew Management System (CMS) | AOM Adda',
+}
 
 const CMSPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <CMS />
-    </ITApplicationsPageLayout>
-  )
+  return <CMS />
 }
 
 export default CMSPage

@@ -45,65 +45,64 @@ const ClassificationOfStationsPage = () => {
   return (
     <OperatingTopicPage title="Classification of Stations (G.R./S.R. 1.03)" icon={Building2}>
         <article
-          className="mt-8 overflow-hidden rounded-3xl border border-slate-500/30 bg-slate-900/50 shadow-[0_24px_80px_-12px_rgba(0,0,0,0.55)] ring-1 ring-white/6 backdrop-blur-xl"
+          className="space-y-5"
           style={{ animation: 'fade-up 0.55s ease-out 0.35s both' }}
         >
-          <header className="relative border-b border-amber-500/15 bg-linear-to-br from-slate-900/90 via-slate-900/70 to-amber-950/30 px-5 py-6 sm:px-8 sm:py-7">
-            <div className="absolute inset-x-8 top-0 h-px bg-linear-to-r from-transparent via-amber-400/40 to-transparent" />
-            <h2 className="text-center text-xl font-bold tracking-tight text-transparent bg-clip-text bg-linear-to-r from-amber-100 via-orange-100 to-yellow-100 sm:text-2xl md:text-3xl leading-snug">
+          <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
+            <h2 className="text-center text-xl font-bold tracking-tight text-white sm:text-2xl md:text-3xl leading-snug">
               Classification of Stations (G.R./S.R. 1.03)
             </h2>
           </header>
 
           <div className="space-y-8 px-5 py-7 sm:px-8 sm:py-9">
             <section className="space-y-4">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 1 Broad Categories
               </h3>
-              <p className="text-[15px] leading-relaxed text-slate-300 sm:text-base">
+              <p className="text-[15px] leading-relaxed text-slate-800 sm:text-base">
                 Stations are classified into Block Stations and Non-Block Stations:
               </p>
               <ul className="space-y-3">
                 {broadCategories.map((text, index) => (
                   <li
                     key={index}
-                    className="flex gap-3 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60"
+                    className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50"
                   >
                     <span className="mt-0.5 shrink-0 text-amber-300" aria-hidden>
                       →
                     </span>
-                    <p className="text-[15px] leading-relaxed text-slate-300 sm:text-base">{text}</p>
+                    <p className="text-[15px] leading-relaxed text-slate-800 sm:text-base">{text}</p>
                   </li>
                 ))}
               </ul>
             </section>
 
             <section className="space-y-4">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 2 Block Station Subclasses (Absolute Block System)
               </h3>
-              <div className="overflow-x-auto rounded-2xl border border-slate-600/40 ring-1 ring-white/4">
+              <div className="overflow-x-auto rounded-2xl border border-slate-200">
                 <table className="w-full min-w-xl border-collapse text-left">
                   <thead>
-                    <tr className="border-b border-amber-500/20 bg-slate-950/50">
-                      <th className="px-4 py-3.5 text-sm font-bold uppercase tracking-wide text-amber-200 sm:px-5 sm:text-base">
+                    <tr className="bg-linear-to-r from-amber-600 to-orange-600 text-white">
+                      <th className="px-4 py-3.5 text-sm font-bold uppercase tracking-wide text-white sm:px-5 sm:text-base">
                         Class
                       </th>
-                      <th className="px-4 py-3.5 text-sm font-bold uppercase tracking-wide text-amber-200 sm:px-5 sm:text-base">
+                      <th className="px-4 py-3.5 text-sm font-bold uppercase tracking-wide text-white sm:px-5 sm:text-base">
                         Description
                       </th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-slate-700/50">
+                  <tbody className="divide-y divide-slate-200">
                     {blockSubclasses.map((row) => (
                       <tr
                         key={row.className}
-                        className="bg-slate-900/30 transition-colors hover:bg-slate-900/55"
+                        className=""
                       >
-                        <td className="whitespace-nowrap border-r border-slate-700/40 px-4 py-4 text-[15px] font-semibold text-amber-100/95 sm:px-5 sm:text-base">
+                        <td className="whitespace-nowrap border-r border-slate-200/40 px-4 py-4 text-[15px] font-semibold text-amber-800/95 sm:px-5 sm:text-base">
                           {row.className}
                         </td>
-                        <td className="px-4 py-4 text-[15px] leading-relaxed text-slate-300 sm:px-5 sm:text-base">
+                        <td className="px-4 py-4 text-[15px] leading-relaxed text-slate-800 sm:px-5 sm:text-base">
                           {row.description}
                         </td>
                       </tr>
@@ -115,31 +114,31 @@ const ClassificationOfStationsPage = () => {
                 {subclassNotes.map((text, index) => (
                   <li
                     key={index}
-                    className="flex gap-3 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60"
+                    className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50"
                   >
                     <span className="mt-0.5 shrink-0 text-amber-300" aria-hidden>
                       →
                     </span>
-                    <p className="text-[15px] leading-relaxed text-slate-300 sm:text-base">{text}</p>
+                    <p className="text-[15px] leading-relaxed text-slate-800 sm:text-base">{text}</p>
                   </li>
                 ))}
               </ul>
             </section>
 
             <section className="space-y-4">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 3 Minimum Fixed Signal Equipment
               </h3>
               <ul className="space-y-3">
                 {signalEquipment.map((text, index) => (
                   <li
                     key={index}
-                    className="flex gap-3 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60"
+                    className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50"
                   >
-                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 text-sm font-bold text-amber-100 ring-1 ring-amber-400/35">
+                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-sm font-bold text-white">
                       ✓
                     </span>
-                    <p className="text-[15px] leading-relaxed text-slate-300 sm:text-base">{text}</p>
+                    <p className="text-[15px] leading-relaxed text-slate-800 sm:text-base">{text}</p>
                   </li>
                 ))}
               </ul>

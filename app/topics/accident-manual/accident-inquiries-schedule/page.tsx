@@ -11,7 +11,6 @@ const colors = [
   'bg-amber-600',
   'bg-violet-600',
   'bg-cyan-700',
-  'bg-indigo-600',
   'bg-orange-600',
   'bg-teal-700',
   'bg-fuchsia-700',

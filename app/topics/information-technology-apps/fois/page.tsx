@@ -1,13 +1,11 @@
-import React from 'react'
 import FOIS from '@/components/information-technology-apps/FOIS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `Freight Operation Information System (FOIS) | AOM Adda`,
+}
 
 const FOISPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <FOIS />
-    </ITApplicationsPageLayout>
-  )
+  return <FOIS />
 }
 
 export default FOISPage

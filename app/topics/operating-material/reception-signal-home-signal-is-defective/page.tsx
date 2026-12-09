@@ -41,39 +41,39 @@ const ReceptionSignalHomeSignalIsDefectivePage = () => {
     >
           <div className="space-y-8">
             <section className="space-y-3">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 When LP has been advised (pre-warned):
               </h3>
               <ul className="space-y-3">
                 {preWarned.map((text) => (
                   <li
                     key={text}
-                    className="flex gap-3 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60"
+                    className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50"
                   >
-                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 text-sm font-bold text-amber-100 ring-1 ring-amber-400/35">
+                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-sm font-bold text-white">
                       ✓
                     </span>
-                    <p className="text-[15px] leading-[1.75] text-slate-300 sm:text-base">{text}</p>
+                    <p className="text-[15px] leading-[1.75] text-slate-800 sm:text-base">{text}</p>
                   </li>
                 ))}
               </ul>
             </section>
 
             <section className="space-y-3">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 When LP has not been advised (not pre-warned):
               </h3>
               <ul className="space-y-3">
                 {notPreWarned.map((item) => (
                   <li
                     key={item.text}
-                    className="rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60 sm:p-5"
+                    className="rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50 sm:p-5"
                   >
                     <div className="flex gap-3">
                       <span className="mt-0.5 shrink-0 text-amber-300" aria-hidden>
                         →
                       </span>
-                      <p className="text-[15px] leading-[1.75] text-slate-300 sm:text-base">{item.text}</p>
+                      <p className="text-[15px] leading-[1.75] text-slate-800 sm:text-base">{item.text}</p>
                     </div>
 
                     {'letters' in item && item.letters ? (
@@ -81,12 +81,12 @@ const ReceptionSignalHomeSignalIsDefectivePage = () => {
                         {item.letters.map((letter) => (
                           <li
                             key={letter}
-                            className="flex gap-3 rounded-xl border border-slate-600/30 bg-slate-950/40 p-3.5 ring-1 ring-white/3"
+                            className="flex gap-3 rounded-xl border border-slate-200 bg-white p-3.5"
                           >
-                            <span className="mt-0.5 inline-flex h-7 min-w-8 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/20 to-orange-600/20 text-xs font-bold text-amber-100/90 ring-1 ring-amber-400/30">
+                            <span className="mt-0.5 inline-flex h-7 min-w-8 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/20 to-orange-600/20 text-xs font-bold text-amber-800/90 ring-1 ring-amber-400/30">
                               o
                             </span>
-                            <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-300 sm:text-base">{letter}</p>
+                            <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-800 sm:text-base">{letter}</p>
                           </li>
                         ))}
                       </ul>

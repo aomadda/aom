@@ -95,23 +95,23 @@ const sections: Item[] = [
     mark: 'b',
     items: [
       {
-        mark: '🔢',
+        mark: '1',
         text: 'A Private Number (PN) must be allotted for each train when the Station Master grants Line Clear to the applying Station Master.',
       },
       {
-        mark: '📝',
+        mark: '2',
         text: 'Both Station Masters must record the given and received Private Number for every train in the Train Signal Register.',
       },
       {
-        mark: '↪️',
+        mark: '3',
         text: 'Numbers are allotted to trains in the order they appear on the PN sheet currently in use.',
       },
       {
-        mark: '✏️',
+        mark: '4',
         text: 'Once a Private Number has been allotted to a train, it should be scored out (crossed horizontally), and the corresponding train number and date entered in the appropriate columns.',
       },
       {
-        mark: '🚫',
+        mark: '5',
         text: 'If the run of a train is cancelled after a PN has already been allotted, the same Private Number must not be re-issued to any future train.',
       },
     ],
@@ -120,15 +120,15 @@ const sections: Item[] = [
     mark: 'c',
     items: [
       {
-        mark: '🔄',
+        mark: '1',
         text: 'If the next Private Numberto be used is the same as the one last issued, the sender must cancel the number in the sheet, add a remark as "last", sign it, and issue the next number.',
       },
       {
-        mark: '⚠️',
+        mark: '2',
         text: 'If a duplicate number is already given before detection, the station which received it must be informed so the number can be cancelled and the next number issued.',
       },
       {
-        mark: '🛡️',
+        mark: '3',
         text: 'The Station Master receiving the Private Number is responsible for ensuring that no two consecutive Private Numbers are received from the same station granting Line Clear.',
       },
     ],
@@ -137,11 +137,11 @@ const sections: Item[] = [
     mark: 'd',
     items: [
       {
-        mark: '🔒',
+        mark: '1',
         text: 'Access to the PN sheet is restricted: only Inspecting Officials are permitted to access it.',
       },
       {
-        mark: '📦',
+        mark: '2',
         text: 'When a PN sheet is exhausted, it must be sent in a sealed cover to the Traffic Inspector of the section, who will provide a new sheet as replacement.',
       },
     ],
@@ -149,18 +149,18 @@ const sections: Item[] = [
   {
     mark: 'e',
     items: [
-      { mark: '📄', text: 'shall be in use at any given time.' },
-      { mark: '🔢', text: 'Ensure that adjacent stations are supplied with sheets bearing different numbers.' },
-      { mark: '🙅‍♂️', text: 'PN sheets shall not be issued to individuals but only to a post.' },
+      { mark: '1', text: 'shall be in use at any given time.' },
+      { mark: '2', text: 'Ensure that adjacent stations are supplied with sheets bearing different numbers.' },
+      { mark: '3', text: 'PN sheets shall not be issued to individuals but only to a post.' },
     ],
   },
   {
     mark: 'f',
     items: [
-      { mark: '✌️', text: 'No more than two PN sheets shall be available with the staff on duty.' },
-      { mark: '🔖', text: 'All PN sheets must be serially numbered before issue.' },
+      { mark: '1', text: 'No more than two PN sheets shall be available with the staff on duty.' },
+      { mark: '2', text: 'All PN sheets must be serially numbered before issue.' },
       {
-        mark: '🕵️‍♂️',
+        mark: '3',
         text: 'The Traffic Inspector or any other Inspecting Official visiting stations shall ensure that PNs are properly scored out and that the train number and date are entered against each entry.',
       },
     ],
@@ -169,11 +169,11 @@ const sections: Item[] = [
     mark: 'g',
     items: [
       {
-        mark: '❌',
+        mark: '1',
         text: 'If a PN sheet is lost or mislaid while in use, the Station Master should, if available, use the PN sheet meant for future use.',
       },
       {
-        mark: '✉️',
+        mark: '2',
         text: 'The Station Master must immediately inform the Traffic Inspector in writing, stating the reason, and request a fresh PN sheet.',
       },
     ],
@@ -182,11 +182,11 @@ const sections: Item[] = [
     mark: 'h',
     items: [
       {
-        mark: '🗃️',
+        mark: '1',
         text: 'All used PN sheets must be preserved for 6 months after the end of the half-year in which they are completed.',
       },
       {
-        mark: '🗑️',
+        mark: '2',
         text: 'After this retention period, used PN sheets should be treated as old records and disposed of as per guidelines.',
       },
     ],
@@ -201,7 +201,7 @@ export default function PrivateNumbersPage() {
           Block Working Manual
         </Link>
 
-        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-cyan-600 to-indigo-600 px-6 py-7 shadow-md sm:px-8">
+        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
           <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">Private Number</h1>
         </header>
 

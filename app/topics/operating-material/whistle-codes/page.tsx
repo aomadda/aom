@@ -238,44 +238,45 @@ const WhistleCodes = () => {
 
   const getCodeColor = (number: number) => {
     const colors = [
-      'bg-gradient-to-r from-red-600 to-red-700',
-      'bg-gradient-to-r from-orange-600 to-orange-700',
-      'bg-gradient-to-r from-yellow-600 to-yellow-700',
-      'bg-gradient-to-r from-green-600 to-green-700',
-      'bg-gradient-to-r from-blue-600 to-blue-700',
-      'bg-gradient-to-r from-indigo-600 to-indigo-700',
-      'bg-gradient-to-r from-purple-600 to-purple-700',
-      'bg-gradient-to-r from-pink-600 to-pink-700',
-      'bg-gradient-to-r from-cyan-600 to-cyan-700',
-      'bg-gradient-to-r from-teal-600 to-teal-700',
-      'bg-gradient-to-r from-emerald-600 to-emerald-700',
-      'bg-gradient-to-r from-lime-600 to-lime-700',
-      'bg-gradient-to-r from-amber-600 to-amber-700',
-      'bg-gradient-to-r from-rose-600 to-rose-700',
-      'bg-gradient-to-r from-violet-600 to-violet-700',
-      'bg-gradient-to-r from-fuchsia-600 to-fuchsia-700'
+      'bg-linear-to-r from-red-600 to-red-700',
+      'bg-linear-to-r from-orange-600 to-orange-700',
+      'bg-linear-to-r from-yellow-600 to-yellow-700',
+      'bg-linear-to-r from-green-600 to-green-700',
+      'bg-linear-to-r from-blue-600 to-blue-700',
+      'bg-linear-to-r from-indigo-600 to-indigo-700',
+      'bg-linear-to-r from-purple-600 to-purple-700',
+      'bg-linear-to-r from-pink-600 to-pink-700',
+      'bg-linear-to-r from-cyan-600 to-cyan-700',
+      'bg-linear-to-r from-teal-600 to-teal-700',
+      'bg-linear-to-r from-emerald-600 to-emerald-700',
+      'bg-linear-to-r from-lime-600 to-lime-700',
+      'bg-linear-to-r from-amber-600 to-amber-700',
+      'bg-linear-to-r from-rose-600 to-rose-700',
+      'bg-linear-to-r from-violet-600 to-violet-700',
+      'bg-linear-to-r from-fuchsia-600 to-fuchsia-700'
     ]
     return colors[(number - 1) % colors.length]
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-900 py-8 px-2 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+    <div className="min-h-screen bg-slate-50 px-4 py-10 text-slate-800 sm:px-6">
+      <div className="max-w-4xl mx-auto">
+        <Link href="/topics/operating-material" className="text-sm font-semibold text-sky-700 hover:text-sky-800">Operating material</Link>
         {/* Header */}
         <div className="text-center mb-10">
-          <h1 className="text-3xl sm:text-5xl font-bold mb-3 bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
+          <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">
             Whistle Codes
           </h1>
-          <p className="text-base text-gray-300 max-w-2xl mx-auto">
+          <p className="mt-2 text-base text-white/90">
             Comprehensive guide to engine whistle codes for AOM aspirants
           </p>
         </div>
 
         {/* Introduction Section */}
-        <div className="bg-slate-800 rounded-xl shadow-lg overflow-hidden border border-slate-700 mb-8 p-6">
-          <div className="space-y-4 text-gray-200">
-            <p className="text-lg font-semibold text-blue-300 mb-4 flex items-center justify-center flex-col gap-3">
-              <span className="inline-flex items-center px-3 py-1 bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500 rounded-full shadow-sm border border-blue-400 text-white font-mono text-2xl drop-shadow-md tracking-widest">
+        <div className="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-200 mb-8 p-6">
+          <div className="space-y-4 text-slate-800">
+            <p className="text-lg font-semibold text-sky-800 mb-4 flex items-center justify-center flex-col gap-3">
+              <span className="inline-flex items-center px-3 py-1 bg-linear-to-r from-blue-500 via-indigo-500 to-purple-500 rounded-full shadow-sm border border-blue-400 text-white font-mono text-2xl drop-shadow-md tracking-widest">
                 GR 4.50
               </span>
               <span className="ml-2">Sounding of engine whistle</span>
@@ -300,7 +301,7 @@ const WhistleCodes = () => {
         {/* Whistle Codes Grid */}
         <div className="space-y-6">
           {whistleCodes.map((whistleCode) => (
-            <div key={whistleCode.number} className="bg-slate-800 rounded-xl shadow-lg overflow-hidden border border-slate-700">
+            <div key={whistleCode.number} className="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-200">
               {/* Code Header */}
               <div className={`${getCodeColor(whistleCode.number)} text-white px-4 py-4`}>
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
@@ -320,7 +321,7 @@ const WhistleCodes = () => {
                 {whistleCode.indications.map((indication, idx) => (
                   <div key={idx} className="space-y-3">
                     {indication.category && (
-                      <p className="text-blue-300 font-semibold text-lg mb-2">
+                      <p className="text-sky-800 font-semibold text-lg mb-2">
                         {indication.category}
                       </p>
                     )}
@@ -328,13 +329,13 @@ const WhistleCodes = () => {
                       {indication.items.map((item, itemIdx) => (
                         <div
                           key={itemIdx}
-                          className="group p-3 rounded-lg border border-slate-700 hover:border-blue-500 hover:shadow-md transition-all duration-300 bg-gradient-to-r from-slate-800 to-slate-700"
+                          className="group p-3 rounded-lg border border-slate-200 hover:border-blue-500 hover:shadow-md transition-all duration-300 bg-slate-50"
                         >
                           <div className="flex items-start gap-3">
                             <span className="flex-shrink-0 w-6 h-6 rounded-full bg-blue-500 text-white font-semibold text-sm flex items-center justify-center mt-0.5">
                               {String.fromCharCode(97 + itemIdx)}
                             </span>
-                            <p className="text-gray-200 leading-relaxed flex-1">
+                            <p className="text-slate-800 leading-relaxed flex-1">
                               {item}
                             </p>
                           </div>
@@ -350,23 +351,23 @@ const WhistleCodes = () => {
 
         {/* SR Rules Section */}
         <div className="mt-8 space-y-6">
-          <div className="bg-slate-800 rounded-xl shadow-lg overflow-hidden border border-slate-700 p-6">
-            <h3 className="text-xl font-bold text-blue-300 mb-4">SR 4.50.2</h3>
-            <p className="text-gray-200 leading-relaxed">
+          <div className="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-200 p-6">
+            <h3 className="text-xl font-bold text-sky-800 mb-4">SR 4.50.2</h3>
+            <p className="text-slate-800 leading-relaxed">
               The signals above are illustrated by &apos;0&apos; for a short whistle and &apos;––&apos; for a long whistle.
             </p>
           </div>
 
-          <div className="bg-slate-800 rounded-xl shadow-lg overflow-hidden border border-slate-700 p-6">
-            <h3 className="text-xl font-bold text-blue-300 mb-4">SR 4.50.3</h3>
-            <p className="text-gray-200 leading-relaxed">
+          <div className="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-200 p-6">
+            <h3 className="text-xl font-bold text-sky-800 mb-4">SR 4.50.3</h3>
+            <p className="text-slate-800 leading-relaxed">
               Whistle Boards are provided at a distance of 600 metres on the approaches to such manned level crossing gates outside station limits where a clear view of the line from the level crossing gate is not available. Loco Pilots of trains, on noticing whistle boards shall sound their engine whistle intermittently long from the time they approach a whistle board till they pass the relevant Level Crossing.
             </p>
           </div>
 
-          <div className="bg-slate-800 rounded-xl shadow-lg overflow-hidden border border-slate-700 p-6">
-            <h3 className="text-xl font-bold text-blue-300 mb-4">SR 4.50.4</h3>
-            <p className="text-gray-200 leading-relaxed">
+          <div className="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-200 p-6">
+            <h3 className="text-xl font-bold text-sky-800 mb-4">SR 4.50.4</h3>
+            <p className="text-slate-800 leading-relaxed">
               In the event of failure of whistle/horn of engine while working a train, the Loco Pilot should work the train cautiously to clear the block section and ask for repair or relief.
             </p>
           </div>
@@ -374,36 +375,24 @@ const WhistleCodes = () => {
 
         {/* Footer Stats */}
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <div className="bg-slate-800 rounded-xl p-6 shadow-md border border-slate-700 text-center">
+          <div className="bg-white rounded-xl p-6 shadow-md border border-slate-200 text-center">
             <div className="text-3xl font-bold text-blue-400 mb-2">
               {whistleCodes.length}
             </div>
-            <div className="text-gray-300">Total Whistle Codes</div>
+            <div className="text-slate-700">Total Whistle Codes</div>
           </div>
-          <div className="bg-slate-800 rounded-xl p-6 shadow-md border border-slate-700 text-center">
+          <div className="bg-white rounded-xl p-6 shadow-md border border-slate-200 text-center">
             <div className="text-3xl font-bold text-indigo-400 mb-2">
               SR Rules
             </div>
-            <div className="text-gray-300">Special Rules</div>
+            <div className="text-slate-700">Special Rules</div>
           </div>
-          <div className="bg-slate-800 rounded-xl p-6 shadow-md border border-slate-700 text-center">
+          <div className="bg-white rounded-xl p-6 shadow-md border border-slate-200 text-center">
             <div className="text-3xl font-bold text-green-400 mb-2">
               Engine
             </div>
-            <div className="text-gray-300">Whistle Codes</div>
+            <div className="text-slate-700">Whistle Codes</div>
           </div>
-        </div>
-
-        <div className="mt-10 flex justify-center">
-          <Link
-            href="/topics/operating-material"
-            className="group inline-flex items-center gap-2 rounded-full border border-blue-400/25 bg-slate-900/70 px-4 py-2 text-sm font-medium text-blue-100 shadow-lg shadow-black/15 ring-1 ring-blue-500/10 transition hover:border-blue-300/45 hover:bg-slate-900/90"
-          >
-            <span className="transition-transform group-hover:-translate-x-0.5" aria-hidden>
-              ←
-            </span>
-            <span>Back to Operating Material</span>
-          </Link>
         </div>
       </div>
     </div>

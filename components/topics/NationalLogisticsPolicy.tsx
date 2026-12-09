@@ -1,23 +1,24 @@
+import Link from 'next/link'
 import React from 'react'
 
 const shellClass =
-  'relative min-h-screen overflow-x-hidden bg-linear-to-b from-slate-950 via-slate-900 to-sky-950/50'
+  'min-h-screen bg-slate-50 px-4 py-10 text-slate-800 sm:px-6'
 
 const cardClass =
-  'relative overflow-hidden rounded-2xl border border-slate-600/55 bg-slate-800/40 shadow-2xl shadow-black/25 ring-1 ring-white/5 backdrop-blur-sm'
+  'space-y-5'
 
 const h2Class =
-  'text-lg font-semibold tracking-tight text-sky-100 sm:text-xl'
+  'text-[15px] font-semibold leading-7 text-sky-800'
 
 const proseClass =
-  'space-y-4 text-sm leading-relaxed text-slate-300 sm:text-[15px] sm:leading-[1.75]'
+  'mt-3 space-y-4 text-[15px] leading-7'
 
-const dividerClass = 'h-px bg-linear-to-r from-transparent via-slate-500/35 to-transparent'
+const dividerClass = 'hidden'
 
 function SectionBlock({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <section className="px-5 py-7 sm:px-8 sm:py-8">
-      <h2 className={`${h2Class} mb-4 border-b border-slate-600/35 pb-3`}>{title}</h2>
+    <section className="mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+      <h2 className={`${h2Class} `}>{title}</h2>
       <div className={proseClass}>{children}</div>
     </section>
   )
@@ -25,11 +26,11 @@ function SectionBlock({ title, children }: { title: string; children: React.Reac
 
 function NumberedHeading({ n, title }: { n: string; title: string }) {
   return (
-    <h3 className="mb-4 flex flex-col items-center gap-3 text-center sm:mb-5">
-      <span className="inline-flex h-10 min-w-10 items-center justify-center rounded-xl border border-sky-400/45 bg-linear-to-br from-sky-400/20 to-sky-950/30 px-3 text-sm font-bold tabular-nums text-sky-50 shadow-md ring-1 ring-white/10 sm:h-11 sm:text-base">
+    <h3 className="mb-4 flex items-start gap-2">
+      <span className="inline-flex h-7 min-w-7 items-center justify-center rounded-full bg-sky-600 px-2 text-xs font-bold text-white">
         {n}
       </span>
-      <span className="text-base font-semibold leading-snug text-slate-50 sm:text-lg">{title}</span>
+      <span className="text-[15px] font-semibold leading-7 text-sky-800">{title}</span>
     </h3>
   )
 }
@@ -37,21 +38,18 @@ function NumberedHeading({ n, title }: { n: string; title: string }) {
 const NationalLogisticsPolicy = () => {
   return (
     <div className={shellClass}>
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_75%_40%_at_50%_-12%,rgba(56,189,248,0.12),transparent)]" />
-      <div className="pointer-events-none absolute bottom-0 left-1/2 h-px w-[min(100%,42rem)] -translate-x-1/2 bg-linear-to-r from-transparent via-sky-400/20 to-transparent" />
 
-      <div className="relative mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+      <div className="relative mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+        <Link href="/topics/railway-planning-schemes" className="text-sm font-semibold text-sky-700 hover:text-sky-800">Railway planning schemes</Link>
         <article className={cardClass} aria-label="National Logistics Policy">
-          <div className="pointer-events-none absolute -right-16 top-0 h-40 w-40 rounded-full bg-sky-500/10 blur-3xl" />
-          <div className="pointer-events-none absolute -left-10 bottom-32 h-36 w-36 rounded-full bg-indigo-500/10 blur-3xl" />
 
-          <header className="relative border-b border-slate-600/40 bg-linear-to-br from-slate-800/85 to-slate-900/55 px-5 py-8 text-center sm:px-8 sm:py-10">
-            <h1 className="text-balance text-2xl font-bold tracking-tight text-slate-50 sm:text-3xl">
+          <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 text-center shadow-md sm:px-8">
+            <h1 className="text-balance text-2xl font-bold leading-snug tracking-tight text-white sm:text-3xl">
               National Logistics Policy
             </h1>
           </header>
 
-          <div className={`${proseClass} px-5 py-7 sm:px-8 sm:py-9`}>
+          <div className={`${proseClass} mt-5 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6`}>
             <p>
               To complement PM GatiShakti National Master Plan (NMP) , the National Logistics Policy (NLP) was launched on 17th September 2022 by the Prime Minister, Shri Narendra Modi. While the PM GatiShakti NMP addresses integrated development of the fixed infrastructure and network planning, the NLP addresses the soft infrastructure and logistics sector development aspect, inter alia, including process reforms, improvement in logistics services, digitization, human resource development and skilling.
             </p>
@@ -114,9 +112,9 @@ const NationalLogisticsPolicy = () => {
 
               <div>
                 <NumberedHeading n="3." title="Other one-on-one Interactions / Meetings:" />
-                <div className="space-y-4 border-l-2 border-sky-500/30 pl-4 sm:pl-5">
+                <div className="space-y-4 border-l-4 border-sky-500 pl-4">
                   <p>
-                    <span className="font-semibold text-slate-200">Meetings on Logistics Performance Index (LPI):</span>{' '}
+                    <span className="font-semibold">Meetings on Logistics Performance Index (LPI):</span>{' '}
                     In an endeavor to further improve India’s ranking in the LPI, DPIIT has undertaken several measures. To apprise the World Bank team about the several initiatives and reforms of the Government of India and draw their attention on need for greater emphasis on objective based methodology for LPI scoring, Secretary, DPIIT met senior officials of World Bank Group at their headquarter in Washington DC.
                   </p>
                   <p>
@@ -127,14 +125,14 @@ const NationalLogisticsPolicy = () => {
                     In addition, concerned line Ministries are setting up a dedicated cell for a focused project-based approach to improving India’s performance across the six LPI parameters.
                   </p>
                   <p>
-                    <span className="font-semibold text-slate-200">Services Improvement Group (SIG) meetings:</span>{' '}
+                    <span className="font-semibold">Services Improvement Group (SIG) meetings:</span>{' '}
                     In line with approved institutional mechanism for the NLP, an Inter-Ministerial SIG was constituted on 14th March 2023. Chaired by SS (Logistics), this group comprises of representatives from MoRTH, MoR, MoPSW, MNRE, MoP, DoT, MoPNG, MoCA, NITI Aayog, MoEFCC, MoHUA, DoR and DoC.
                   </p>
                   <p>
-                    <span className="font-semibold text-slate-200">Objective:</span> The SIG has been constituted to facilitate speedy resolution of logistics services and processes related issues of the industry, in a coordinated manner. Resolution of issues through SIG shall promote inter-operability; eliminate fragmentation in documentation, formats, processes, liability regimes and reduce gaps in regulatory architecture.
+                    <span className="font-semibold">Objective:</span> The SIG has been constituted to facilitate speedy resolution of logistics services and processes related issues of the industry, in a coordinated manner. Resolution of issues through SIG shall promote inter-operability; eliminate fragmentation in documentation, formats, processes, liability regimes and reduce gaps in regulatory architecture.
                   </p>
                   <p>
-                    <span className="font-semibold text-slate-200">
+                    <span className="font-semibold">
                       E-LoGs portal (digital system for registering logistics related issues by logistics sector associations):
                     </span>{' '}
                     As on date 29 logistics sector associations are registered on the E-LoGs portal, with total 71 issues, of which 34 issues have been resolved.
@@ -150,13 +148,13 @@ const NationalLogisticsPolicy = () => {
           <div className={dividerClass} aria-hidden />
 
           <SectionBlock title="Progress on Implementation of NLP & CLAP">
-            <p className="text-slate-200">
+            <p className="text-slate-800">
               Since the launch of the NLP, progress made in implementation of the CLAP is summarised below:
             </p>
 
             <div className="mt-6! space-y-5">
-              <div className="rounded-xl border border-slate-600/40 bg-slate-900/30 p-4 sm:p-5">
-                <p className="font-semibold text-sky-100/95">Unified Logistics Interface Platform (ULIP):</p>
+              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:p-5">
+                <p className="font-semibold text-sky-800">Unified Logistics Interface Platform (ULIP):</p>
                 <p className="mt-3!">
                   For digital integration in logistics sector and to provide single sign to users who are trading goods and using multiple modes of transport – the Unified Logistics Interface Platform (ULIP) was launched along with the NLP.
                 </p>
@@ -172,8 +170,8 @@ const NationalLogisticsPolicy = () => {
                 <p>57 applications have been made live.</p>
               </div>
 
-              <div className="rounded-xl border border-slate-600/40 bg-slate-900/30 p-4 sm:p-5">
-                <p className="font-semibold text-sky-100/95">EXIM Logistics:</p>
+              <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:p-5">
+                <p className="font-semibold text-sky-800">EXIM Logistics:</p>
                 <p className="mt-3!">
                   To promote trade facilitation and streamline EXIM logistics, following measures have been undertaken:
                 </p>
@@ -224,10 +222,10 @@ const NationalLogisticsPolicy = () => {
 
           <SectionBlock title="State Engagement">
             <p>
-              <span className="font-semibold text-slate-200">State Logistics Policy:</span> To bring holistic focus on ‘logistics’ in public policy at State level, States/UTs are developing State Logistics Plans (SLPs) aligned with NLP. So far, 22 States have notified their respective State Logistics policies.
+              <span className="font-semibold">State Logistics Policy:</span> To bring holistic focus on ‘logistics’ in public policy at State level, States/UTs are developing State Logistics Plans (SLPs) aligned with NLP. So far, 22 States have notified their respective State Logistics policies.
             </p>
             <p>
-              <span className="font-semibold text-slate-200">Logistics Ease Across Different States (LEADS):</span> An indigenous logistics performance index on lines of the World Bank’s LPI, called ‘Logistics Ease Across Different States (LEADS)’ index for logistics performance monitoring across states has been developed. The survey is conducted annually and States are ranked according to their performance. The main objective is to identify areas of improvement and support State Governments to undertake adequate infrastructure, services and regulatory reforms to improve their logistics performance. The LEADS 2023 report will be unveiled soon.
+              <span className="font-semibold">Logistics Ease Across Different States (LEADS):</span> An indigenous logistics performance index on lines of the World Bank’s LPI, called ‘Logistics Ease Across Different States (LEADS)’ index for logistics performance monitoring across states has been developed. The survey is conducted annually and States are ranked according to their performance. The main objective is to identify areas of improvement and support State Governments to undertake adequate infrastructure, services and regulatory reforms to improve their logistics performance. The LEADS 2023 report will be unveiled soon.
             </p>
           </SectionBlock>
 
@@ -242,9 +240,9 @@ const NationalLogisticsPolicy = () => {
             <p>NCAER, 2018 - 8.10% of GDP.</p>
             <p>Hence a need was felt for developing accurate estimates based on holistic data and relevant statistical models.</p>
 
-            <div className="mt-6! rounded-xl border border-amber-500/25 bg-amber-950/15 p-4 sm:p-5">
-              <h3 className="mb-3 text-base font-semibold uppercase tracking-wide text-amber-200/95">STEPS TAKEN:</h3>
-              <div className="space-y-3 text-slate-300">
+            <div className="mt-6! rounded-2xl border border-amber-200 bg-amber-50 p-4 sm:p-5">
+              <h3 className="mb-3 text-[15px] font-semibold leading-7 text-amber-800">STEPS TAKEN:</h3>
+              <div className="space-y-3 text-slate-800">
                 <p>In March 2023, Government organized a workshop with international experts to brainstorm on best practices.</p>
                 <p>
                   Task Force with members including Senior Officials from concerned line Ministries and experts from academia, industry and think tanks, notified in March 2023.

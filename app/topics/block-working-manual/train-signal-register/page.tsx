@@ -37,32 +37,32 @@ function Steps({ items, depth = 0 }: { items: Item[]; depth?: number }) {
 
 const sections: Item[] = [
   {
-    mark: '📋',
+    mark: '1',
     title: 'Register Maintenance',
     text: 'A Train Signal Register shall be kept by the Station Master or under his order in conjunction with each Block Instrument.',
   },
   {
-    mark: '✍️',
+    mark: '2',
     title: 'Signal Documentation',
     text: 'All signals received or sent on the electrical block instrument and the timings of receipt and despatch shall be entered therein immediately after acknowledgement, by the person operating the Block Instrument.',
   },
   {
-    mark: '⏰',
+    mark: '3',
     title: 'Timing Records',
     text: 'The timings entered in the register shall be the actual timings except that any fraction of a minute shall be counted as one.',
   },
   {
-    mark: '👤',
+    mark: '4',
     title: 'Record Responsibility',
     text: 'The person who keeps the register for the time being shall be responsible for all entries made therein and for correct filling in each column thereof.',
   },
   {
-    mark: '🔄',
+    mark: '5',
     title: 'Handover Procedures',
     text: 'The time of relief and handing over the Block Instruments shall be recorded by the outgoing Station Master in the Train Signal Register along with the last number registered in the counters and signed by both the Station Masters (Relieved and Reliever).',
   },
   {
-    mark: '📝',
+    mark: '6',
     title: 'Testing and Safety Procedures',
     items: [
       {
@@ -97,23 +97,23 @@ const sections: Item[] = [
     ],
   },
   {
-    mark: '🖋️',
+    mark: '7',
     title: 'Train Signal Register Entry Guidelines',
     items: [
       {
-        mark: '🖊️',
+        mark: 'i',
         text: 'All entries in the Train Signal Register must be written using ink.',
       },
       {
-        mark: '🚫',
+        mark: 'ii',
         text: 'No erasures or overwriting are allowed.If a mistake is made, cross it out with a single line (so the original is still readable), write the correct entry above, and initial it.',
       },
       {
-        mark: '🟥',
+        mark: 'iii',
         text: 'At the end of each day, draw a line in red ink below the last entry of the date.',
       },
       {
-        mark: '📝',
+        mark: 'iv',
         title: 'Special Red Ink Entries',
         text: 'Entries must be made in red ink in the following situations:',
         items: [
@@ -139,7 +139,7 @@ export default function TrainSignalRegisterPage() {
           Block Working Manual
         </Link>
 
-        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-cyan-600 to-indigo-600 px-6 py-7 shadow-md sm:px-8">
+        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
           <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">Train Signal Register</h1>
           <p className="mt-2 text-sm font-medium leading-6 text-sky-50">
             Documentation and record-keeping for block instrument operations

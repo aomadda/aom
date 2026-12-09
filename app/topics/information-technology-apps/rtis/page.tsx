@@ -1,13 +1,11 @@
-import React from 'react'
 import RTIS from '@/components/information-technology-apps/RTIS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `Real Time Information System (RTIS) | AOM Adda`,
+}
 
 const RTISPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <RTIS />
-    </ITApplicationsPageLayout>
-  )
+  return <RTIS />
 }
 
 export default RTISPage

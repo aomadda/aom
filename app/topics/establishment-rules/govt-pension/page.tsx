@@ -1,6 +1,10 @@
 import React from 'react'
 import GovernmentPension from '@/components/topics/establishment-rules/GovernmentPension'
 
+export const metadata = {
+  title: 'Government Pension | AOM Adda',
+}
+
 const GovernmentPensionPage = () => {
   return (
     <GovernmentPension />

@@ -1,13 +1,11 @@
-import React from 'react'
-import PRSApplication from '@/components/information-technology-apps/PRS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+import PRS from '@/components/information-technology-apps/PRS'
 
-const PRSApplicationPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <PRSApplication />
-    </ITApplicationsPageLayout>
-  )
+export const metadata = {
+  title: `PASSENGER RESERVATION SYSTEM (PRS) | AOM Adda`,
 }
 
-export default PRSApplicationPage
+const PRSPage = () => {
+  return <PRS />
+}
+
+export default PRSPage

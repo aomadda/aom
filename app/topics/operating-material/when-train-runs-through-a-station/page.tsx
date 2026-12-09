@@ -8,12 +8,11 @@ const WhenTrainRunsThroughAStationPage = () => {
   return (
     <OperatingTopicPage title="When train runs through a station:" icon={TrainFront}>
         <article
-          className="mt-8 overflow-hidden rounded-3xl border border-slate-500/30 bg-slate-900/50 shadow-[0_24px_80px_-12px_rgba(0,0,0,0.55)] ring-1 ring-white/6 backdrop-blur-xl"
+          className="space-y-5"
           style={{ animation: 'fade-up 0.55s ease-out 0.7s both' }}
         >
-          <header className="relative border-b border-amber-500/15 bg-linear-to-br from-slate-900/90 via-slate-900/70 to-amber-950/30 px-5 py-6 sm:px-8 sm:py-7">
-            <div className="absolute inset-x-8 top-0 h-px bg-linear-to-r from-transparent via-amber-400/40 to-transparent" />
-            <h2 className="text-center text-xl font-bold tracking-tight text-transparent bg-clip-text bg-linear-to-r from-amber-100 via-orange-100 to-yellow-100 sm:text-2xl md:text-3xl leading-snug">
+          <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
+            <h2 className="text-center text-xl font-bold tracking-tight text-white sm:text-2xl md:text-3xl leading-snug">
               When train runs through a station:
             </h2>
           </header>
@@ -34,13 +33,13 @@ const WhenTrainRunsThroughAStationPage = () => {
             ].map((text, index) => (
               <li
                 key={text}
-                className="flex gap-3 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60 sm:p-5"
+                className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50 sm:p-5"
                 style={{ animation: `fade-up 0.55s ease-out ${0.75 + 0.03 * (index + 1)}s both` }}
               >
-                <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 text-sm font-bold text-amber-100 ring-1 ring-amber-400/35">
+                <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-sm font-bold text-white">
                   
                 </span>
-                <p className="text-[15px] leading-relaxed text-slate-300 sm:text-base">{text}</p>
+                <p className="text-[15px] leading-relaxed text-slate-800 sm:text-base">{text}</p>
               </li>
             ))}
           </ul>

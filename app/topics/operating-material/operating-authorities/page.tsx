@@ -188,22 +188,23 @@ const Authorities = () => {
   }
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-slate-900 via-slate-800 to-indigo-900 py-8 px-2 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+    <div className="min-h-screen bg-slate-50 px-4 py-10 text-slate-800 sm:px-6">
+      <div className="max-w-4xl mx-auto">
+        <Link href="/topics/operating-material" className="text-sm font-semibold text-sky-700 hover:text-sky-800">Operating material</Link>
         {/* Header */}
-        <div className="text-center mb-10">
-          <h1 className="text-3xl sm:text-5xl font-bold mb-3 bg-linear-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
+        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 text-center shadow-md sm:px-8">
+          <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">
             Authorities
           </h1>
-          <p className="text-base text-gray-300 max-w-2xl mx-auto">
+          <p className="mt-2 text-base text-white/90">
             Comprehensive guide to authorities for AOM aspirants
           </p>
-        </div>
+        </header>
 
         {/* Content Grid */}
         <div className="space-y-8">
           {Object.entries(groupedByForm).map(([form, items]) => (
-            <div key={form} className="bg-slate-800 rounded-xl shadow-lg overflow-hidden border border-slate-700">
+            <div key={form} className="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-200">
               {/* Form Header */}
               <div className={`${getFormColor(form)} text-white px-2 text-center py-4`}>
                 <h2 className="text-xl font-bold flex items-center justify-center gap-2 text-center">
@@ -216,7 +217,7 @@ const Authorities = () => {
                 {items.map((item, index) => (
                   <div
                     key={index}
-                    className="group p-3 rounded-xl border border-slate-700 hover:border-blue-500 hover:shadow-md transition-all duration-300 bg-linear-to-r from-slate-800 to-slate-700"
+                    className="group p-3 rounded-xl border border-slate-200 hover:border-blue-500 hover:shadow-md transition-all duration-300 bg-linear-to-r from-slate-800 to-slate-700"
                   >
                     <div className="flex flex-col sm:flex-row sm:items-start gap-4">
                       {/* Question */}
@@ -225,7 +226,7 @@ const Authorities = () => {
                           <span className="shrink-0 w-6 h-6 rounded-full bg-blue-500 text-white font-semibold text-sm flex items-center justify-center mt-0.5">
                             {index + 1}
                           </span>
-                          <p className="text-gray-200 leading-relaxed font-medium">
+                          <p className="text-slate-800 leading-relaxed font-medium">
                             {item.question}
                           </p>
                         </div>
@@ -234,7 +235,7 @@ const Authorities = () => {
                       {/* Answer */}
                       <div className="shrink-0 sm:w-48 ml-8">
                         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-blue-900/50 border border-blue-700">
-                          <span className="text-blue-300 font-semibold text-lg">
+                          <span className="text-sky-800 font-semibold text-lg">
                             {item.answer}
                           </span>
                         </div>
@@ -249,36 +250,24 @@ const Authorities = () => {
 
         {/* Footer Stats */}
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <div className="bg-slate-800 rounded-xl p-6 shadow-md border border-slate-700 text-center">
+          <div className="bg-white rounded-xl p-6 shadow-md border border-slate-200 text-center">
             <div className="text-3xl font-bold text-blue-400 mb-2">
               {authorities.length}
             </div>
-            <div className="text-gray-300">Total Authorities</div>
+            <div className="text-slate-700">Total Authorities</div>
           </div>
-          <div className="bg-slate-800 rounded-xl p-6 shadow-md border border-slate-700 text-center">
+          <div className="bg-white rounded-xl p-6 shadow-md border border-slate-200 text-center">
             <div className="text-3xl font-bold text-indigo-400 mb-2">
               {Object.keys(groupedByForm).length}
             </div>
-            <div className="text-gray-300">Form Categories</div>
+            <div className="text-slate-700">Form Categories</div>
           </div>
-          <div className="bg-slate-800 rounded-xl p-6 shadow-md border border-slate-700 text-center">
+          <div className="bg-white rounded-xl p-6 shadow-md border border-slate-200 text-center">
             <div className="text-3xl font-bold text-green-400 mb-2">
               T.351-T.1708
             </div>
-            <div className="text-gray-300">Form Range</div>
+            <div className="text-slate-700">Form Range</div>
           </div>
-        </div>
-
-        <div className="mt-10 flex justify-center">
-          <Link
-            href="/topics/operating-material"
-            className="group inline-flex items-center gap-2 rounded-full border border-blue-400/25 bg-slate-900/70 px-4 py-2 text-sm font-medium text-blue-100 shadow-lg shadow-black/15 ring-1 ring-blue-500/10 transition hover:border-blue-300/45 hover:bg-slate-900/90"
-          >
-            <span className="transition-transform group-hover:-translate-x-0.5" aria-hidden>
-              ←
-            </span>
-            <span>Back to Operating Material</span>
-          </Link>
         </div>
       </div>
     </div>

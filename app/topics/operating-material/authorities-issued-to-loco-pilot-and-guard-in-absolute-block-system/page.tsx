@@ -67,21 +67,21 @@ const AuthoritiesIssuedToLocoPilotAndGuardInAbsoluteBlockSystemPage = () => {
           delay={0.3}
         >
           <section className="space-y-3">
-            <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+            <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
               Single Line
             </h3>
             <BulletList items={absoluteSingleLine} />
           </section>
 
           <section className="space-y-3">
-            <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+            <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
               Double Line
             </h3>
             <BulletList items={absoluteDoubleLine} />
           </section>
 
           <section className="space-y-3">
-            <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+            <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
               InAutomatic Block System
             </h3>
             <BulletList items={automaticBlockNotes} />

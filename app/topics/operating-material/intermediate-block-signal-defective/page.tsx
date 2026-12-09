@@ -16,20 +16,20 @@ function NumberedBlock({ items }: { items: (string | NumPoint)[] }) {
         return (
           <li
             key={`${index}-${text.slice(0, 40)}`}
-            className="rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60 sm:p-5"
+            className="rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50 sm:p-5"
           >
             <div className="flex gap-3">
-              <span className="mt-0.5 inline-flex h-7 min-w-9 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 px-1.5 text-xs font-bold text-amber-100 ring-1 ring-amber-400/35">
+              <span className="mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full bg-sky-600 px-2 text-xs font-bold text-white">
                 {index + 1}
               </span>
-              <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-300 sm:text-base">{text}</p>
+              <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-800 sm:text-base">{text}</p>
             </div>
             {sub ? (
-              <ul className="mt-3 space-y-2 border-l-2 border-amber-500/25 pl-4 sm:ml-12">
+              <ul className="mt-3 space-y-2 border-l-2 border-sky-200 pl-4 sm:ml-12">
                 {sub.map((s) => (
                   <li key={s} className="flex gap-2.5">
                     <ListMark></ListMark>
-                    <p className="text-[15px] leading-[1.75] text-slate-300 sm:text-base">{s}</p>
+                    <p className="text-[15px] leading-[1.75] text-slate-800 sm:text-base">{s}</p>
                   </li>
                 ))}
               </ul>
@@ -169,92 +169,92 @@ const IntermediateBlockSignalDefectivePage = () => {
     >
           <div className="space-y-8">
             <section className="space-y-3">
-              <p className="rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 text-[15px] leading-[1.75] text-slate-300 ring-1 ring-white/4 sm:p-5 sm:text-base">
+              <p className="rounded-2xl border border-slate-200 bg-white p-4 text-[15px] leading-[1.75] text-slate-800 sm:p-5 sm:text-base">
                 When SM of rear is aware that the IB stop signal is defective or T.C/A.C failed or LSS failed or IB Distant failed or Block Instrument failed before dispatching a train:
               </p>
               <ol className="space-y-3">
                 {smAwareBeforeDispatch.map((text, index) => (
                   <li
                     key={text}
-                    className="flex gap-3 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60 sm:p-5"
+                    className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50 sm:p-5"
                   >
-                    <span className="mt-0.5 inline-flex h-7 min-w-9 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 px-1.5 text-xs font-bold text-amber-100 ring-1 ring-amber-400/35">
+                    <span className="mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full bg-sky-600 px-2 text-xs font-bold text-white">
                       {index + 1}
                     </span>
-                    <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-300 sm:text-base">{text}</p>
+                    <p className="pt-0.5 text-[15px] leading-[1.75] text-slate-800 sm:text-base">{text}</p>
                   </li>
                 ))}
               </ol>
             </section>
 
             <section className="space-y-3">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 When Loco Pilot finds an IB signal at &apos;ON&apos;:
               </h3>
               <ul className="space-y-3">
                 {lpFindsIbOn.map((text) => (
                   <li
                     key={text}
-                    className="flex gap-3 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60 sm:p-5"
+                    className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50 sm:p-5"
                   >
-                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 text-sm font-bold text-amber-100 ring-1 ring-amber-400/35">
+                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-sm font-bold text-white">
                       ✓
                     </span>
-                    <p className="text-[15px] leading-[1.75] text-slate-300 sm:text-base">{text}</p>
+                    <p className="text-[15px] leading-[1.75] text-slate-800 sm:text-base">{text}</p>
                   </li>
                 ))}
               </ul>
             </section>
 
             <section className="space-y-5">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 Indications and Re-setting Buttons at a Station Where IB Signal Is Operated (S.R.
                 14.14)
               </h3>
 
               <div className="space-y-3">
-                <h4 className="text-base font-semibold text-amber-200">K1 Indicator</h4>
+                <h4 className="text-base font-semibold text-amber-800">K1 Indicator</h4>
                 <NumberedBlock items={k1Points} />
               </div>
 
               <div className="space-y-3">
-                <h4 className="text-base font-semibold text-amber-200">K2 Indicator</h4>
+                <h4 className="text-base font-semibold text-amber-800">K2 Indicator</h4>
                 <NumberedBlock items={k2Points} />
               </div>
 
               <div className="space-y-3">
-                <h4 className="text-base font-semibold text-amber-200">K3 Indicator</h4>
+                <h4 className="text-base font-semibold text-amber-800">K3 Indicator</h4>
                 <NumberedBlock items={k3Points} />
               </div>
 
               <div className="space-y-3">
-                <h4 className="text-base font-semibold text-amber-200">K4 Indicator</h4>
+                <h4 className="text-base font-semibold text-amber-800">K4 Indicator</h4>
                 <NumberedBlock items={k4Points} />
               </div>
             </section>
 
             <section className="space-y-5">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 Resetting Axle Counter (S.R. 14.13)
               </h3>
 
               <div className="space-y-3">
-                <h4 className="text-base font-semibold text-amber-200">I Analog Axle Counters</h4>
+                <h4 className="text-base font-semibold text-amber-800">I Analog Axle Counters</h4>
                 <NumberedBlock items={analogAxle} />
               </div>
 
               <div className="space-y-3">
-                <h4 className="text-base font-semibold text-amber-200">
+                <h4 className="text-base font-semibold text-amber-800">
                   II Resetting Digital Axle Counter
                 </h4>
                 <ul className="space-y-2">
                   {digitalAxleBullets.map((text) => (
                     <li
                       key={text}
-                      className="flex gap-2.5 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 sm:p-5"
+                      className="flex gap-2.5 rounded-2xl border border-slate-200 bg-white p-4 sm:p-5"
                     >
                       <ListMark></ListMark>
-                      <p className="text-[15px] leading-[1.75] text-slate-300 sm:text-base">{text}</p>
+                      <p className="text-[15px] leading-[1.75] text-slate-800 sm:text-base">{text}</p>
                     </li>
                   ))}
                 </ul>
@@ -263,10 +263,10 @@ const IntermediateBlockSignalDefectivePage = () => {
             </section>
 
             <section className="space-y-3">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 Resetting Button for Axle Counters Provided for Loop Line
               </h3>
-              <p className="rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 text-[15px] leading-[1.75] text-slate-300 ring-1 ring-white/4 sm:p-5 sm:text-base">
+              <p className="rounded-2xl border border-slate-200 bg-white p-4 text-[15px] leading-[1.75] text-slate-800 sm:p-5 sm:text-base">
                 When the axle counter equipment shows occupied indication even though the concerned
                 line is clear of any obstruction, it indicates that the axle counter equipment has
                 failed.
@@ -275,10 +275,10 @@ const IntermediateBlockSignalDefectivePage = () => {
             </section>
 
             <section className="space-y-3">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 Reset Operation on Digital Axle Counters Provided for IBS and BPAC
               </h3>
-              <p className="rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 text-[15px] leading-[1.75] text-slate-300 ring-1 ring-white/4 sm:p-5 sm:text-base">
+              <p className="rounded-2xl border border-slate-200 bg-white p-4 text-[15px] leading-[1.75] text-slate-800 sm:p-5 sm:text-base">
                 The resetting operation shall be resorted to only when there is ‗occupied‘ indication
                 even though the section is clear.
               </p>
@@ -286,36 +286,36 @@ const IntermediateBlockSignalDefectivePage = () => {
             </section>
 
             <section className="space-y-3">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 Reset of Analog Axle Counter Provided for IBS
               </h3>
               <ul className="space-y-2.5">
                 {analogIbsReset.map((text) => (
                   <li
                     key={text}
-                    className="flex gap-2.5 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60 sm:p-5"
+                    className="flex gap-2.5 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50 sm:p-5"
                   >
                     <ListMark></ListMark>
-                    <p className="text-[15px] leading-[1.75] text-slate-300 sm:text-base">{text}</p>
+                    <p className="text-[15px] leading-[1.75] text-slate-800 sm:text-base">{text}</p>
                   </li>
                 ))}
               </ul>
             </section>
 
             <section className="space-y-3">
-              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+              <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
                 If the telephone is out of order (AS NO 16 I.36 of 14.06.24):
               </h3>
               <ul className="space-y-3">
                 {telephoneOutOfOrder.map((text) => (
                   <li
                     key={text}
-                    className="flex gap-3 rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60 sm:p-5"
+                    className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50 sm:p-5"
                   >
-                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 text-sm font-bold text-amber-100 ring-1 ring-amber-400/35">
+                    <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-sm font-bold text-white">
                       ✓
                     </span>
-                    <p className="text-[15px] leading-[1.75] text-slate-300 sm:text-base">{text}</p>
+                    <p className="text-[15px] leading-[1.75] text-slate-800 sm:text-base">{text}</p>
                   </li>
                 ))}
               </ul>

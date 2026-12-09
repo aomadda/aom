@@ -64,21 +64,21 @@ const ProcedureForObstructingBlockSectionForShuntingPage = () => {
           delay={0.25}
         >
           <section className="space-y-3">
-            <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+            <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
               Duties of the Station Master on Duty
             </h3>
             <ul className="space-y-3">
               {smDuties.map((item, index) => (
                 <li
                   key={`${index}-${item.text}`}
-                  className="rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 ring-1 ring-white/4 transition-colors hover:border-amber-500/30 hover:bg-slate-900/60 sm:p-5"
+                  className="rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-slate-300 hover:bg-slate-50 sm:p-5"
                 >
                   <div className="flex gap-3">
                     <ListMark>{item.mark}</ListMark>
-                    <p className="text-[15px] leading-[1.75] text-slate-300 sm:text-base">{item.text}</p>
+                    <p className="text-[15px] leading-[1.75] text-slate-800 sm:text-base">{item.text}</p>
                   </div>
                   {'note' in item && item.note ? (
-                    <p className="mt-3 border-l-2 border-amber-500/25 pl-4 text-[15px] leading-[1.75] text-slate-300 sm:ml-6 sm:text-base">
+                    <p className="mt-3 border-l-2 border-sky-200 pl-4 text-[15px] leading-[1.75] text-slate-800 sm:ml-6 sm:text-base">
                       {item.note}
                     </p>
                   ) : null}
@@ -95,7 +95,7 @@ const ProcedureForObstructingBlockSectionForShuntingPage = () => {
             ].map((text) => (
               <p
                 key={text}
-                className="rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 text-[15px] leading-[1.75] text-slate-300 ring-1 ring-white/4 sm:p-5 sm:text-base"
+                className="rounded-2xl border border-slate-200 bg-white p-4 text-[15px] leading-[1.75] text-slate-800 sm:p-5 sm:text-base"
               >
                 {text}
               </p>
@@ -103,7 +103,7 @@ const ProcedureForObstructingBlockSectionForShuntingPage = () => {
           </div>
 
           <section className="space-y-4">
-            <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-100 sm:text-xl">
+            <h3 className="border-l-4 border-amber-500/70 pl-3 text-lg font-bold text-amber-800 sm:text-xl">
               On Double line
             </h3>
 

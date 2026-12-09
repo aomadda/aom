@@ -1,14 +1,19 @@
 /* eslint-disable react/no-unescaped-entities */
+import Link from 'next/link'
 import React from 'react'
 
+export const metadata = {
+  title: 'Operating Staff Categorization | AOM Adda',
+}
+
 const markerTone = {
-  amber: 'bg-linear-to-br from-amber-200 to-amber-500 text-amber-950 ring-amber-100/50 shadow-amber-950/50',
-  rose: 'bg-linear-to-br from-rose-200 to-rose-500 text-rose-950 ring-rose-100/50 shadow-rose-950/50',
-  sky: 'bg-linear-to-br from-sky-200 to-sky-500 text-sky-950 ring-sky-100/50 shadow-sky-950/50',
-  violet: 'bg-linear-to-br from-violet-200 to-violet-500 text-violet-950 ring-violet-100/50 shadow-violet-950/50',
-  emerald: 'bg-linear-to-br from-emerald-200 to-emerald-500 text-emerald-950 ring-emerald-100/50 shadow-emerald-950/50',
-  cyan: 'bg-linear-to-br from-cyan-200 to-cyan-500 text-cyan-950 ring-cyan-100/50 shadow-cyan-950/50',
-  orange: 'bg-linear-to-br from-orange-200 to-orange-500 text-orange-950 ring-orange-100/50 shadow-orange-950/50',
+  amber: 'bg-amber-600 text-white',
+  rose: 'bg-rose-600 text-white',
+  sky: 'bg-sky-600 text-white',
+  violet: 'bg-violet-600 text-white',
+  emerald: 'bg-emerald-600 text-white',
+  cyan: 'bg-cyan-700 text-white',
+  orange: 'bg-orange-600 text-white',
 } as const
 
 type Tone = keyof typeof markerTone
@@ -72,7 +77,7 @@ function NumberedItem({
   return (
     <li className="flex gap-3 pb-4 last:pb-0 sm:gap-4">
       <ListMark label={label} tone={tone} connect={connect} wide={wide} />
-      <div className="min-w-0 flex-1 pt-1 text-sm leading-relaxed text-slate-200 sm:text-base">{children}</div>
+      <div className="min-w-0 flex-1 pt-1 text-sm leading-relaxed text-slate-800 sm:text-base">{children}</div>
     </li>
   )
 }
@@ -95,14 +100,16 @@ const grades = [
 
 const OperatingStaffCategorization = () => {
   return (
-    <section className="relative min-h-screen overflow-x-hidden bg-linear-to-b from-slate-950 via-slate-900 to-amber-950/40 px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_40%_at_50%_-10%,rgba(251,191,36,0.16),transparent)]" />
+    <section className="min-h-screen bg-slate-50 px-4 py-10 text-slate-800 sm:px-6">
       <div className="relative mx-auto max-w-4xl space-y-8">
-        <header className="rounded-3xl border border-amber-400/25 bg-slate-900/70 px-6 py-8 shadow-xl shadow-black/20 ring-1 ring-amber-500/15 sm:px-10">
-          <h1 className="bg-linear-to-r from-amber-100 via-yellow-100 to-orange-100 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent sm:text-4xl">
+        <Link href="/topics/professional-subject" className="text-sm font-semibold text-sky-700 hover:text-sky-800">Professional subject</Link>
+        <header className="mt-4 rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 text-left shadow-md sm:px-8">
+          <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">
             Operating Staff Categorization
           </h1>
-          <div className="mt-6 space-y-4 text-sm leading-relaxed text-slate-200 sm:text-base">
+        </header>
+        <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <div className="space-y-4 text-[15px] leading-7">
             <p>Classification of Operating staff into' A', 'B', 'C' and 'D' categories.</p>
             <p>
               Please refer to Board's letter of even number dated 21-02-2002 regarding policy instructions on the above subject.
@@ -114,13 +121,13 @@ const OperatingStaffCategorization = () => {
               As per modified guidelines for staff to be classified as A or B category, they must secure a minimum of 60% marks each in 'Knowledge of Rules' parameter. Further some changes have also been made in regard to the Supervisors/Officers nominated for grading of their sub-ordinate staff.
             </p>
           </div>
-        </header>
+        </article>
 
-        <article className="rounded-3xl border border-white/10 bg-slate-900/65 p-6 shadow-xl shadow-black/20 ring-1 ring-white/5 sm:p-8">
-          <h2 className="text-center text-lg font-extrabold tracking-wide text-amber-100 sm:text-2xl">
+        <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-center text-lg font-extrabold tracking-wide text-amber-800 sm:text-2xl">
             CLASSIFICATION OF OPERATING STAFF INTO 'A', 'B', 'C' & '0' CATEGORIES
           </h2>
-          <div className="mt-6 space-y-4 text-sm leading-relaxed text-slate-200 sm:text-base">
+          <div className="mt-6 space-y-4 text-sm leading-relaxed text-slate-800 sm:text-base">
             <p>
               These instructions are in supersession of Railway Board's letter No.2002jSafety-Ij18j2 dated 21.02.2002.
             </p>
@@ -130,10 +137,10 @@ const OperatingStaffCategorization = () => {
           </div>
         </article>
 
-        <section className="rounded-3xl border border-rose-500/25 bg-slate-900/70 p-6 shadow-xl shadow-black/20 ring-1 ring-rose-500/10 sm:p-8">
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="mb-6 flex items-center justify-center gap-4">
             <LetterMark letter="A" tone="rose" />
-            <h2 className="text-lg font-extrabold tracking-wide text-rose-100 sm:text-xl">METHOD OF CLASSIFICATION</h2>
+            <h2 className="text-lg font-extrabold tracking-wide text-rose-800 sm:text-xl">METHOD OF CLASSIFICATION</h2>
           </div>
           <ol>
             <NumberedItem label="1." tone="rose" connect>
@@ -142,8 +149,8 @@ const OperatingStaffCategorization = () => {
                 {parameters.map((item, index) => (
                   <li key={item.label} className="flex items-center gap-3 pb-3 last:pb-0 sm:gap-4">
                     <ListMark label={item.label} tone="amber" connect={index < parameters.length - 1} />
-                    <p className="min-w-0 flex-1 text-sm leading-relaxed text-slate-100 sm:text-base">{item.text}</p>
-                    <span className="shrink-0 rounded-full bg-amber-400/15 px-3 py-1 text-xs font-bold text-amber-100 ring-1 ring-amber-300/30 sm:text-sm">
+                    <p className="min-w-0 flex-1 text-sm leading-relaxed text-slate-800 sm:text-base">{item.text}</p>
+                    <span className="shrink-0 rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-800 sm:text-sm">
                       {item.marks}
                     </span>
                   </li>
@@ -159,10 +166,10 @@ const OperatingStaffCategorization = () => {
                 {grades.map((grade) => (
                   <li
                     key={grade.category}
-                    className="flex items-center justify-between gap-4 rounded-2xl border border-rose-400/20 bg-rose-500/10 px-4 py-3"
+                    className="flex items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-rose-50 px-4 py-3"
                   >
-                    <span className="font-semibold text-rose-50">{grade.category}</span>
-                    <span className="rounded-full bg-white/10 px-3 py-1 text-sm font-bold text-amber-100">{grade.band}</span>
+                    <span className="font-semibold text-rose-800">{grade.category}</span>
+                    <span className="rounded-full bg-amber-100 px-3 py-1 text-sm font-bold text-amber-800">{grade.band}</span>
                   </li>
                 ))}
               </ul>
@@ -173,10 +180,10 @@ const OperatingStaffCategorization = () => {
           </ol>
         </section>
 
-        <section className="rounded-3xl border border-sky-500/25 bg-slate-900/70 p-6 shadow-xl shadow-black/20 ring-1 ring-sky-500/10 sm:p-8">
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="mb-6 flex items-center justify-center gap-4">
             <LetterMark letter="B" tone="sky" />
-            <h2 className="text-lg font-extrabold tracking-wide text-sky-100 sm:text-xl">SYSTEM OF GRADING</h2>
+            <h2 className="text-lg font-extrabold tracking-wide text-sky-800 sm:text-xl">SYSTEM OF GRADING</h2>
           </div>
           <ol>
             <NumberedItem label="1." tone="sky" connect>
@@ -184,25 +191,25 @@ const OperatingStaffCategorization = () => {
               <ol className="mt-4">
                 <li className="flex gap-3 pb-3 sm:gap-4">
                   <ListMark label="i" tone="violet" connect wide />
-                  <p className="min-w-0 flex-1 pt-1.5 text-sm leading-relaxed text-slate-100 sm:text-base">
+                  <p className="min-w-0 flex-1 pt-1.5 text-sm leading-relaxed text-slate-800 sm:text-base">
                     The SSjSM in-charge of the station shall grade all Group-O staff working under his control.
                   </p>
                 </li>
                 <li className="flex gap-3 pb-3 sm:gap-4">
                   <ListMark label="ii" tone="violet" connect wide />
-                  <p className="min-w-0 flex-1 pt-1.5 text-sm leading-relaxed text-slate-100 sm:text-base">
+                  <p className="min-w-0 flex-1 pt-1.5 text-sm leading-relaxed text-slate-800 sm:text-base">
                     Group-C staff including SMsjASMs,Switchmen shall be graded by the TI of the Section or the Supervisory SS in Scale (9300-34800) Grade Pay of Rs. 4600 and above.
                   </p>
                 </li>
                 <li className="flex gap-3 pb-3 sm:gap-4">
                   <ListMark label="iii" tone="violet" connect wide />
-                  <p className="min-w-0 flex-1 pt-1.5 text-sm leading-relaxed text-slate-100 sm:text-base">
+                  <p className="min-w-0 flex-1 pt-1.5 text-sm leading-relaxed text-slate-800 sm:text-base">
                     SSsScale (9300-34800) Grade Pay of Rs. 4600 and above shall be graded by AOM.
                   </p>
                 </li>
                 <li className="flex gap-3 sm:gap-4">
                   <ListMark label="iv" tone="violet" wide />
-                  <p className="min-w-0 flex-1 pt-1.5 text-sm leading-relaxed text-slate-100 sm:text-base">
+                  <p className="min-w-0 flex-1 pt-1.5 text-sm leading-relaxed text-slate-800 sm:text-base">
                     All Traffic Inspectors (any grade) shall be graded by AOM.
                   </p>
                 </li>
@@ -214,10 +221,10 @@ const OperatingStaffCategorization = () => {
           </ol>
         </section>
 
-        <section className="rounded-3xl border border-emerald-500/25 bg-slate-900/70 p-6 shadow-xl shadow-black/20 ring-1 ring-emerald-500/10 sm:p-8">
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="mb-6 flex items-center justify-center gap-4">
             <LetterMark letter="C" tone="emerald" />
-            <h2 className="text-lg font-extrabold tracking-wide text-emerald-100 sm:text-xl">SYSTEMOF MONITORING</h2>
+            <h2 className="text-lg font-extrabold tracking-wide text-emerald-800 sm:text-xl">SYSTEMOF MONITORING</h2>
           </div>
           <ol>
             <NumberedItem label="1." tone="emerald" connect>
@@ -235,10 +242,10 @@ const OperatingStaffCategorization = () => {
           </ol>
         </section>
 
-        <section className="rounded-3xl border border-violet-500/25 bg-slate-900/70 p-6 shadow-xl shadow-black/20 ring-1 ring-violet-500/10 sm:p-8">
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="mb-6 flex items-center justify-center gap-4">
             <LetterMark letter="D" tone="violet" />
-            <h2 className="text-lg font-extrabold tracking-wide text-violet-100 sm:text-xl">SYSTEMOF UPGRADATION</h2>
+            <h2 className="text-lg font-extrabold tracking-wide text-violet-800 sm:text-xl">SYSTEMOF UPGRADATION</h2>
           </div>
           <ol>
             <NumberedItem label="1." tone="violet" connect>
@@ -253,31 +260,31 @@ const OperatingStaffCategorization = () => {
           </ol>
         </section>
 
-        <section className="rounded-3xl border border-cyan-500/25 bg-slate-900/70 p-6 shadow-xl shadow-black/20 ring-1 ring-cyan-500/10 sm:p-8">
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="mb-5 flex items-center justify-center gap-4">
             <LetterMark letter="E" tone="cyan" />
-            <h2 className="text-lg font-extrabold tracking-wide text-cyan-100 sm:text-xl">INSPECTIONS</h2>
+            <h2 className="text-lg font-extrabold tracking-wide text-cyan-800 sm:text-xl">INSPECTIONS</h2>
           </div>
-          <p className="text-sm leading-relaxed text-slate-200 sm:text-base">
+          <p className="text-sm leading-relaxed text-slate-800 sm:text-base">
             The inspection reports of SSrn/ AOM should specifically deal with the categorization of staff and attempts to upgrade and reasons for downgrading of staff.
           </p>
         </section>
 
-        <section className="rounded-3xl border border-orange-500/25 bg-slate-900/70 p-6 shadow-xl shadow-black/20 ring-1 ring-orange-500/10 sm:p-8">
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="mb-5 flex items-center justify-center gap-4">
             <LetterMark letter="F" tone="orange" />
-            <h2 className="text-lg font-extrabold tracking-wide text-orange-100 sm:text-xl">ADVICETO STAFF</h2>
+            <h2 className="text-lg font-extrabold tracking-wide text-orange-800 sm:text-xl">ADVICETO STAFF</h2>
           </div>
-          <div className="space-y-4 text-sm leading-relaxed text-slate-200 sm:text-base">
+          <div className="space-y-4 text-sm leading-relaxed text-slate-800 sm:text-base">
             <p>Details of 'A', '8', 'C' and 'D' classification must be notified to the concerned staff.</p>
             <p>However, the records should be maintained and handled by the Station Superintendent personally.</p>
           </div>
         </section>
 
-        <section className="rounded-3xl border border-amber-500/25 bg-slate-900/70 p-6 shadow-xl shadow-black/20 ring-1 ring-amber-500/10 sm:p-8">
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
           <div className="mb-6 flex items-center justify-center gap-4">
             <LetterMark letter="G" tone="amber" />
-            <h2 className="text-lg font-extrabold tracking-wide text-amber-100 sm:text-xl">AWARDSAND PUNISHMENTS</h2>
+            <h2 className="text-lg font-extrabold tracking-wide text-amber-800 sm:text-xl">AWARDSAND PUNISHMENTS</h2>
           </div>
           <ol>
             <NumberedItem label="1." tone="amber" connect>

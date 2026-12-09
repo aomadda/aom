@@ -1,108 +1,81 @@
-import React from 'react'
-
-const circulars = [
-  "SCOUT ACTIVITIES ON THE INDIAN RAILWAYS",
-  "HOLIDAY HOMES",
-  "RAILWAY INSTITUES/CLUBS",
-  "STAFF BENEFIT FUND",
-  "SERVICE BOOK/RECORDS",
-  "JOINING TIME",
-  "RECRUITMENT AGASINT CULTURAL/SCOUTS AND GUIDES QUOTA",
-  "APPRENTICE ACT, 1961-TRAINING OF APPRENTICES IN RAILWAY",
-  "IRREGULAR RETENTION IN SERVICE BEYOND THE AGE OF SUPERANNUATION",
-  "SPECIAL CASUAL LEAVE",
-  "GRANT OF HONORARIUM",
-  "PROCEDURE FOR RECORDING DATE OF BIRTH ON ENTERING RAILWAY SERVICE",
-  "RESERVATION OF RECRUITMENT FOR PHYSICALLY HANDICAPPED",
-  "RECRUITMENT OF SPORTS PERSONS UNDER SPORTS QUOTA",
-  "CASUAL LEAVE",
-  "APPOINTMENT ON COMPASSIONATE GROUNDS",
-  "ASSISTANCE TO RAILWAY EMPLOYEES FOR EDUCATION OF THEIR CHILDREN",
-  "[PART I] PROVISION OF SCHOOLS IN RAILWAY COLONIES FOR THE CHILDREN OF RAILWAY EMPLOYEES",
-  "CONFIRMATION OF NON-GAZATTED RAILWAY SERVANTS",
-  "SUBSTITUTES",
-  "RESIGNATION FROM RAILWAY SERVICE",
-  "ABSORBTION AND UTILIZATION OF SURPLUS STAFF ON THE RAILWAYS",
-  "FACTORIES ACT 1948",
-  "TRANSFER OF NON-GAZATTED RAILWAY SERVANTS",
-  "ABSORPTION OF MEDICALLY DE-CATEGORIESED NON GAZATTED STAFF",
-  "CONTRACT LABOUR UNDER CONTRACT LABOUR [REGULATION & ABOLITION] ACT, 1970",
-  "LEGAL AND FINANCIAL ASSISTANCE TO RAILWAY SERVANTS",
-  "CONFIDENTIAL REPORTS ON NON-GAZATTED RAILWAY SERVANTS",
-  "TRAINING OF NON-GAZATTED DIRECT RECRUITS",
-  "FORWARDING OF APPLICATION FOR POSTS OUTSIDE RAILWAYS",
-  "PROMOTION OF NON GAZATTED STAFF TO SELECTION POSTS",
-  "RECRUITMENT RULES AND RECRUITMENT OF NON GAZATTED STAFF",
-  "EXTENSION IN SERVICE/RE-EMPLOYMENT OF RAILWAY SERVANTS AFTER SUPER ANNUATION",
-  "SENIORITY OF NON-GAZATTED STAFF",
-  "RETIREMENT",
-  "ARREARS CLAIMS AND INVESTIGATION TEHREOF",
-  "PROMOTION OF NON-GAZATTED STAFF/TO NON-SELECTION POSTS",
-  "CANTEENS ON INDIAN RAILWAYS",
-  "ADVANCES AND THEIR RECOVERY",
-  "DEPUTATION/SECONDMENT OF NON-GAZATTED RAILWAY EMPLOYEES OUTSIDE THE RAILWAYS",
-  "LEAVE RESERVE- PROVISION OF IN NON-GAZATTED CATEGORIES",
-  "CULTURAL ACTIVITIES ON RAILWAYS",
-  "TRADE TEST FOR PROMOTION IN ARTISAN CATEGOREIS",
-  "IN-SERVICE TRAINING TO NON-GAZATTED RAILWAY STAFF",
-  "INDIGENOUS SYSTEM OF MEDICINE-HOMEOPATHIC/AYURVEDIC DISPENSARIES",
-  "DRAWAL OF INCREMENTS OF NON-GAZATTED STAFF CONSOLIDATION OF INSTRUCTIONS",
-  "HOLIDAYS",
-  "CASUAL LABOUR",
-  "ALLOTMENT OF QUARTERS AND RETENTION THEREOF ON TRANSFER ETC.",
-  "HOUSE BUILDING ADVANCE",
-  "RESERVATION FOR SCHEDULED CASTES/SCHEDULED TRIBES IN RAILWAY SERVICES",
-  "RE-EMPLOYMENT INCLUDING EMPLOYMENT OF CONSULTANTS",
-  "PENSION SCHEME AND RETIREMENT BENIFITS ON ABSORBTION IN PUBLIC SECTOR",
-  "QUALIFYING SERVICE FOR PENSIONARY PURPOSES",
-  "EMOLUMENTS/AVERAGE EMOLUMENT FOR PENSIONARY BENIFITS",
-  "FIXATION OF PAY- CONSOLIDATION OF INSTRUCTIONS",
-  "DEPUTATION",
-  "INCREMENTS-CONSOLIDATION",
-  "PAYMENT OF WAGES ACT",
-  "PENSION AND RETIREMENT/DEATH GRATUITY",
-  "COMMUTATION OF PENSION",
-  "STATE RAILWAY PROVIDENT FUND RULES FOR RAILWAY SERVANTS",
-  "CONDUCT OF PENSION ADALATS ON RAILWAYS",
-  "SUSPENSION OF RAILWAY EMPLOYEES- MASTER CIRCULAR",
-  "FACILITIES GRANTED TO ALL INDIA SC/ST EMPLOYEES ASSOCIATION",
-  "PENALTIES AND DISCIPLINARY AUTHORITES",
-  "IMPORTANT POINTS TO BE KEPT IN VIEW WHILE HANDLING DISCIPLINARY CASE",
-  "INSTRUCTIONS GOVERNING PROMOTION FROM GROUP 'C' TO GROUP 'B'.",
-]
+import { EstTopicPage, EstCard, EstList } from '@/components/topics/establishment-rules/EstTopicShell'
 
 const MasterCirculars = () => {
   return (
-    <div className="min-h-screen bg-linear-to-br from-slate-900 via-slate-800 to-cyan-900/20 py-10 px-2 sm:px-3 lg:px-8">
-      <div className="max-w-7xl mx-auto space-y-6">
-        {/* Title Section */}
-        <section className="bg-slate-800/80 rounded-2xl shadow-xl shadow-cyan-500/10 border border-slate-700/80 overflow-hidden">
-          <div className="bg-linear-to-r from-cyan-600 via-cyan-600 to-teal-600 text-white px-6 py-5 relative overflow-hidden">
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(255,255,255,0.08),transparent)]" />
-            <h1 className="text-xl sm:text-2xl font-bold tracking-tight relative z-10 text-center">LIST OF MASTER CIRCULARS</h1>
-          </div>
-
-          <div className="p-6 sm:p-8">
-            <div className="grid gap-3 sm:grid-cols-1 lg:grid-cols-2">
-              {circulars.map((title, i) => (
-                <div
-                  key={i}
-                  className="group flex gap-4 rounded-lg bg-slate-700/30 px-3 py-3 transition-colors hover:bg-slate-700/50"
-                >
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cyan-500/20 text-cyan-400 text-sm font-bold">
-                    {i + 1}
-                  </span>
-                  <div className="min-w-0 flex-1">
-                    <span className="text-cyan-400/80 text-xs font-medium">MASTER CIRCULAR</span>
-                    <p className="text-slate-200 text-sm leading-relaxed mt-0.5">{title}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      </div>
-    </div>
+    <EstTopicPage title={`LIST OF MASTER CIRCULARS`}>
+      <EstCard>
+        <EstList color={0} items={[
+          { mark: `1`, text: `SCOUT ACTIVITIES ON THE INDIAN RAILWAYS` },
+          { mark: `2`, text: `HOLIDAY HOMES` },
+          { mark: `3`, text: `RAILWAY INSTITUES/CLUBS` },
+          { mark: `4`, text: `STAFF BENEFIT FUND` },
+          { mark: `5`, text: `SERVICE BOOK/RECORDS` },
+          { mark: `6`, text: `JOINING TIME` },
+          { mark: `7`, text: `RECRUITMENT AGASINT CULTURAL/SCOUTS AND GUIDES QUOTA` },
+          { mark: `8`, text: `APPRENTICE ACT, 1961-TRAINING OF APPRENTICES IN RAILWAY` },
+          { mark: `9`, text: `IRREGULAR RETENTION IN SERVICE BEYOND THE AGE OF SUPERANNUATION` },
+          { mark: `10`, text: `SPECIAL CASUAL LEAVE` },
+          { mark: `11`, text: `GRANT OF HONORARIUM` },
+          { mark: `12`, text: `PROCEDURE FOR RECORDING DATE OF BIRTH ON ENTERING RAILWAY SERVICE` },
+          { mark: `13`, text: `RESERVATION OF RECRUITMENT FOR PHYSICALLY HANDICAPPED` },
+          { mark: `14`, text: `RECRUITMENT OF SPORTS PERSONS UNDER SPORTS QUOTA` },
+          { mark: `15`, text: `CASUAL LEAVE` },
+          { mark: `16`, text: `APPOINTMENT ON COMPASSIONATE GROUNDS` },
+          { mark: `17`, text: `ASSISTANCE TO RAILWAY EMPLOYEES FOR EDUCATION OF THEIR CHILDREN` },
+          { mark: `18`, text: `[PART I] PROVISION OF SCHOOLS IN RAILWAY COLONIES FOR THE CHILDREN OF RAILWAY EMPLOYEES` },
+          { mark: `19`, text: `CONFIRMATION OF NON-GAZATTED RAILWAY SERVANTS` },
+          { mark: `20`, text: `SUBSTITUTES` },
+          { mark: `21`, text: `RESIGNATION FROM RAILWAY SERVICE` },
+          { mark: `22`, text: `ABSORBTION AND UTILIZATION OF SURPLUS STAFF ON THE RAILWAYS` },
+          { mark: `23`, text: `FACTORIES ACT 1948` },
+          { mark: `24`, text: `TRANSFER OF NON-GAZATTED RAILWAY SERVANTS` },
+          { mark: `25`, text: `ABSORPTION OF MEDICALLY DE-CATEGORIESED NON GAZATTED STAFF` },
+          { mark: `26`, text: `CONTRACT LABOUR UNDER CONTRACT LABOUR [REGULATION & ABOLITION] ACT, 1970` },
+          { mark: `27`, text: `LEGAL AND FINANCIAL ASSISTANCE TO RAILWAY SERVANTS` },
+          { mark: `28`, text: `CONFIDENTIAL REPORTS ON NON-GAZATTED RAILWAY SERVANTS` },
+          { mark: `29`, text: `TRAINING OF NON-GAZATTED DIRECT RECRUITS` },
+          { mark: `30`, text: `FORWARDING OF APPLICATION FOR POSTS OUTSIDE RAILWAYS` },
+          { mark: `31`, text: `PROMOTION OF NON GAZATTED STAFF TO SELECTION POSTS` },
+          { mark: `32`, text: `RECRUITMENT RULES AND RECRUITMENT OF NON GAZATTED STAFF` },
+          { mark: `33`, text: `EXTENSION IN SERVICE/RE-EMPLOYMENT OF RAILWAY SERVANTS AFTER SUPER ANNUATION` },
+          { mark: `34`, text: `SENIORITY OF NON-GAZATTED STAFF` },
+          { mark: `35`, text: `RETIREMENT` },
+          { mark: `36`, text: `ARREARS CLAIMS AND INVESTIGATION TEHREOF` },
+          { mark: `37`, text: `PROMOTION OF NON-GAZATTED STAFF/TO NON-SELECTION POSTS` },
+          { mark: `38`, text: `CANTEENS ON INDIAN RAILWAYS` },
+          { mark: `39`, text: `ADVANCES AND THEIR RECOVERY` },
+          { mark: `40`, text: `DEPUTATION/SECONDMENT OF NON-GAZATTED RAILWAY EMPLOYEES OUTSIDE THE RAILWAYS` },
+          { mark: `41`, text: `LEAVE RESERVE- PROVISION OF IN NON-GAZATTED CATEGORIES` },
+          { mark: `42`, text: `CULTURAL ACTIVITIES ON RAILWAYS` },
+          { mark: `43`, text: `TRADE TEST FOR PROMOTION IN ARTISAN CATEGOREIS` },
+          { mark: `44`, text: `IN-SERVICE TRAINING TO NON-GAZATTED RAILWAY STAFF` },
+          { mark: `45`, text: `INDIGENOUS SYSTEM OF MEDICINE-HOMEOPATHIC/AYURVEDIC DISPENSARIES` },
+          { mark: `46`, text: `DRAWAL OF INCREMENTS OF NON-GAZATTED STAFF CONSOLIDATION OF INSTRUCTIONS` },
+          { mark: `47`, text: `HOLIDAYS` },
+          { mark: `48`, text: `CASUAL LABOUR` },
+          { mark: `49`, text: `ALLOTMENT OF QUARTERS AND RETENTION THEREOF ON TRANSFER ETC.` },
+          { mark: `50`, text: `HOUSE BUILDING ADVANCE` },
+          { mark: `51`, text: `RESERVATION FOR SCHEDULED CASTES/SCHEDULED TRIBES IN RAILWAY SERVICES` },
+          { mark: `52`, text: `RE-EMPLOYMENT INCLUDING EMPLOYMENT OF CONSULTANTS` },
+          { mark: `53`, text: `PENSION SCHEME AND RETIREMENT BENIFITS ON ABSORBTION IN PUBLIC SECTOR` },
+          { mark: `54`, text: `QUALIFYING SERVICE FOR PENSIONARY PURPOSES` },
+          { mark: `55`, text: `EMOLUMENTS/AVERAGE EMOLUMENT FOR PENSIONARY BENIFITS` },
+          { mark: `56`, text: `FIXATION OF PAY- CONSOLIDATION OF INSTRUCTIONS` },
+          { mark: `57`, text: `DEPUTATION` },
+          { mark: `58`, text: `INCREMENTS-CONSOLIDATION` },
+          { mark: `59`, text: `PAYMENT OF WAGES ACT` },
+          { mark: `60`, text: `PENSION AND RETIREMENT/DEATH GRATUITY` },
+          { mark: `61`, text: `COMMUTATION OF PENSION` },
+          { mark: `62`, text: `STATE RAILWAY PROVIDENT FUND RULES FOR RAILWAY SERVANTS` },
+          { mark: `63`, text: `CONDUCT OF PENSION ADALATS ON RAILWAYS` },
+          { mark: `64`, text: `SUSPENSION OF RAILWAY EMPLOYEES- MASTER CIRCULAR` },
+          { mark: `65`, text: `FACILITIES GRANTED TO ALL INDIA SC/ST EMPLOYEES ASSOCIATION` },
+          { mark: `66`, text: `PENALTIES AND DISCIPLINARY AUTHORITES` },
+          { mark: `67`, text: `IMPORTANT POINTS TO BE KEPT IN VIEW WHILE HANDLING DISCIPLINARY CASE` },
+          { mark: `68`, text: `INSTRUCTIONS GOVERNING PROMOTION FROM GROUP 'C' TO GROUP 'B'.` },
+        ]} />
+      </EstCard>
+    </EstTopicPage>
   )
 }
 

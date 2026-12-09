@@ -1,13 +1,11 @@
-import React from 'react'
 import UTSApplication from '@/components/information-technology-apps/UTS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
 
-const UTSApplicationPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <UTSApplication />
-    </ITApplicationsPageLayout>
-  )
+export const metadata = {
+  title: `UNRESERVED TICKETING SYSTEM (UTS) | AOM Adda`,
 }
 
-export default UTSApplicationPage
+const UTSPage = () => {
+  return <UTSApplication />
+}
+
+export default UTSPage

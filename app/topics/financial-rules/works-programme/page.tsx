@@ -1,4 +1,8 @@
-import React from 'react'
+import { FinTopicPage, FinCard, FinH2, FinP, FinList } from '@/components/topics/financial-rules/FinTopicShell'
+
+export const metadata = {
+  title: 'The number of stages in Works Programme. | AOM Adda',
+}
 
 const stages = [
   'Advance Planning',
@@ -26,64 +30,19 @@ const stageNotes = [
   },
 ]
 
-const tones = [
-  'border-emerald-400/25 from-emerald-950/30 text-emerald-50 border-emerald-400/20 bg-emerald-500/10',
-  'border-sky-400/25 from-sky-950/30 text-sky-50 border-sky-400/20 bg-sky-500/10',
-  'border-amber-400/25 from-amber-950/30 text-amber-50 border-amber-400/20 bg-amber-500/10',
-  'border-teal-400/25 from-teal-950/30 text-teal-50 border-teal-400/20 bg-teal-500/10',
-]
-
 const WorksProgrammePage = () => {
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[#07090d]">
-      <div className="pointer-events-none absolute inset-0 bg-linear-to-b from-slate-950 via-[#0c1210] to-slate-950" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_90%_50%_at_50%_-18%,rgba(16,185,129,0.16),transparent_58%)]" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_40%_30%_at_100%_20%,rgba(56,189,248,0.08),transparent)]" />
-
-      <div className="relative mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:py-12">
-        <article className="overflow-hidden rounded-3xl border border-slate-500/30 bg-slate-900/55 shadow-[0_28px_90px_-18px_rgba(0,0,0,0.65)] ring-1 ring-white/6 backdrop-blur-xl">
-          <div className="h-1.5 bg-linear-to-r from-emerald-500 via-sky-400 to-amber-400" />
-
-          <header className="border-b border-emerald-500/15 bg-linear-to-br from-slate-900/90 via-slate-900/70 to-emerald-950/30 px-5 py-8 text-center sm:px-10">
-            <h1 className="bg-linear-to-r from-emerald-100 via-teal-100 to-sky-100 bg-clip-text text-2xl font-bold tracking-tight text-transparent sm:text-3xl">
-              The number of stages in Works Programme.
-            </h1>
-          </header>
-
-          <div className="space-y-4 px-4 py-6 sm:px-8 sm:py-8">
-            <ol className="grid gap-3 sm:grid-cols-2">
-              {stages.map((stage, index) => (
-                <li
-                  key={stage}
-                  className="flex gap-3 rounded-2xl border border-emerald-400/20 bg-linear-to-br from-emerald-950/35 via-slate-900/40 to-slate-900/20 px-4 py-4 ring-1 ring-white/4"
-                >
-                  <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-linear-to-br from-emerald-200 to-emerald-500 text-sm font-extrabold text-emerald-950 shadow-md ring-1 ring-emerald-100/50">
-                    {index + 1}
-                  </span>
-                  <p className="text-[15px] leading-[1.7] text-slate-100">{stage}</p>
-                </li>
-              ))}
-            </ol>
-
-            {stageNotes.map((stage, index) => {
-              const [border, from, title, rule, wash] = tones[index].split(' ')
-
-              return (
-                <section
-                  key={stage.title}
-                  className={`overflow-hidden rounded-2xl border bg-linear-to-br via-slate-900/40 to-slate-900/20 ${border} ${from}`}
-                >
-                  <div className={`border-b px-4 py-4 sm:px-5 ${rule} ${wash}`}>
-                    <h2 className={`text-[15px] font-semibold leading-relaxed sm:text-base ${title}`}>{stage.title}</h2>
-                  </div>
-                  <p className="px-4 py-5 text-[15px] leading-[1.85] text-slate-200 sm:px-5 sm:text-base">{stage.text}</p>
-                </section>
-              )
-            })}
-          </div>
-        </article>
-      </div>
-    </div>
+    <FinTopicPage title="The number of stages in Works Programme.">
+      <FinCard>
+        <FinList color={2} items={stages.map((text, index) => ({ mark: String(index + 1), text }))} />
+      </FinCard>
+      {stageNotes.map((stage, index) => (
+        <FinCard key={stage.title}>
+          <FinH2 tone={index}>{stage.title}</FinH2>
+          <FinP>{stage.text}</FinP>
+        </FinCard>
+      ))}
+    </FinTopicPage>
   )
 }
 

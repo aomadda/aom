@@ -1,13 +1,11 @@
-import React from 'react'
 import TDMS from '@/components/information-technology-apps/TDMS'
-import ITApplicationsPageLayout from '../ITApplicationsPageLayout'
+
+export const metadata = {
+  title: `TRACTION DISTRIBUTION MANAGEMENT SYSTEM (TDMS) | AOM Adda`,
+}
 
 const TDMSPage = () => {
-  return (
-    <ITApplicationsPageLayout>
-      <TDMS />
-    </ITApplicationsPageLayout>
-  )
+  return <TDMS />
 }
 
 export default TDMSPage

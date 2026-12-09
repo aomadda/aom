@@ -24,11 +24,11 @@ export function ListMark({ children }: { children: ReactNode }) {
   const showBadge = text === null || core !== null
 
   if (!showBadge) {
-    return <span className="mt-0.5 shrink-0 text-sm font-bold text-amber-200">{children}</span>
+    return <span className="mt-0.5 shrink-0 text-sm font-bold text-sky-800">{children}</span>
   }
 
   return (
-    <span className="mt-0.5 inline-flex h-7 min-w-9 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-amber-400/25 to-orange-600/25 px-1.5 text-center text-xs font-bold leading-none text-amber-100 ring-1 ring-amber-400/35">
+    <span className="mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full bg-sky-600 px-2 text-center text-xs font-bold leading-none whitespace-nowrap text-white">
       {core ?? children}
     </span>
   )
