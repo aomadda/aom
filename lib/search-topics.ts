@@ -3118,7 +3118,7 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics",
     keywords:
-      "topics establishment rules Establishment Rules APAR CAT Engineering Time Allowance ETA HRMS MACP Quarters Service Rules Staff Benefit Fund Transfers",
+      "topics establishment rules Establishment Rules APAR CAT Engineering Time Allowance ETA MACP Quarters Service Rules Staff Benefit Fund Transfers",
   },
   {
     href: "/general-awareness/world-information/europe-countries",
@@ -6233,14 +6233,6 @@ export const searchTopics: SearchTopic[] = [
     category: "Quizzes",
     parent: "Quizzes › Establishment Rules",
     keywords: "quizzes establishment rules hrms HRMS Human Resource Management System (HRMS)",
-  },
-  {
-    href: "/topics/establishment-rules/hrms",
-    title: "Human Resource Management System (HRMS)",
-    category: "Study Topics",
-    parent: "Topics › Establishment Rules",
-    keywords:
-      "topics establishment rules hrms HRMS Human Resource Management System (HRMS) human resource management system AIMS CRIS IPAS",
   },
   {
     href: "/topics/information-technology-apps/human-resource-management-system",

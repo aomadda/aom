@@ -4889,6 +4889,231 @@ export const generalSubsidiaryRulesQuizzes = {
   correct: 1,
   explanation: 'No, sanction of CRS is not required for closing of manned LC gate after approval of district administration.',
 },
+{
+  question: 'In which of the following circumstances a GDR check is performed at locations without TXR staff?',
+  options: ['After loading/back loading', 'After tippling', 'After the rake is stabled for more than 24 hours', 'All of the above'],
+  correct: 3,
+  explanation: 'All of the above circumstances are considered for GDR check at locations without TXR staff.',
+},
+{
+  question: 'The conventional OHE power supply for train operation is _______',
+  options: ['25 kV, single phase', '25 kV, double phase', '1.5 kV, single phase', '1.5 kV, three phase'],
+  correct: 0,
+  explanation: '25 kV, single phase is the conventional OHE power supply for train operation.',
+},  
+{
+  question: 'A "Semi mechanised system of track renewal wherein pre fabricated rail panels are laid and existing panels removed with minimum labour is known as _______',
+  options: ['BRM', 'DGS', 'PQRS', 'T-28'],
+  correct: 2,
+  explanation: 'PQRS is a semi mechanised system of track renewal wherein pre fabricated rail panels are laid and existing panels removed with minimum labour.',
+},
+{
+  question: 'Can goods traffic commence on a newly constucted line without CRS authorisation?',
+  options: ['Yes', 'No', 'Yes, only for 6 months', 'Yes, only for 3 months'],
+  correct: 0,
+  explanation: 'Yes, goods traffic can commence on a newly constucted line without CRS authorisation.',
+},
+{
+  question: 'Which of the following methods will not improve the section capacity?',
+  options: ['Improving the standard of interlocking at stations', 'Introduction of automatic signalling', 'Introduction of IBS', 'Introduction of HOG trains'],
+  correct: 3,
+  explanation: 'Introduction of HOG trains will not improve the section capacity.',
+},
+{
+  question: 'Shunting operations shall be controlled by which means?',
+  options: ['Verbal directions', 'Hand signals', 'Shunt signals', 'All the above'],
+  correct: 3,
+  explanation: 'Shunting operations shall be controlled by verbal directions, hand signals, and shunt signals.',
+},
+{
+  question: 'Which of the following is NOT a fixed stop signal for approaching train?',
+  options: ['Outer signal', 'Home signal', 'Routing signal', 'Calling On signal'],
+  correct: 3,
+  explanation: 'Calling On signal is not a fixed stop signal for an approaching train.',
+},
+{
+  question: 'What is the purpose of traffic block for de-stressing of track?',
+  options: ['Avoid weld failure', 'Improve drainage', 'Improve riding', 'Avoid buckling'],
+  correct: 3,
+  explanation: 'Traffic block for de-stressing of track is given to avoid buckling.',
+},
+{
+  question: 'How are track circuits bifurcated electrically and physically?',
+  options: ['By SEJ', 'By Transverse bonds', 'By Glued joints', 'None of the above'],
+  correct: 2,
+  explanation: 'Track circuits are bifurcated electrically and physically by glued joints.',
+},
+{
+  question: 'If a signal fails to display any aspect at a location where it is ordinarily shown, the Loco Pilot should _______',
+  options: ['Proceed cautiously with whistling', 'Proceed with 10 kmph', 'Bring the train to halt', 'Proceed cautiously till the next signal'],
+  correct: 2,
+  explanation: 'If a signal fails to display any aspect at a location where it is ordinarily shown, the Loco Pilot should bring the train to halt.',
+},
+{
+  question: 'The CCRS organization under the administrative control of _______',
+  options: ['Ministry of Railways', 'Ministry of Civil Aviation', 'Ministry of Defence', 'None of the above'],
+  correct: 1,
+  explanation: 'The CCRS organization is under the administrative control of Ministry of Civil Aviation.',
+},
+{
+  question: 'Which of the following affects the section capacity adversely?',
+  options: ['Speed differential', 'Automatic signalling', 'Reduction in PSR', 'Additional loop lines'],
+  correct: 0,
+  explanation: 'Speed differential affects the section capacity adversely.',
+},
+{
+  question: 'According to G&SR, in MACLS territory, where more than one distant signals are provided, which aspects the Distant signal will be capable of displaying?',
+  options: ['Attention or Proceed', 'Only Attention', 'Caution or Proceed', 'Caution or Attention or Proceed'],
+  correct: 0,
+  explanation: 'According to G&SR, in MACLS territory where more than one distant signals are provided, the Distant signal will be capable of displaying Attention or Proceed.',
+},
+{
+  question: `Normal aspect of signals:
+  (A) Unless otherwise authorized under special instructions, fixed signals, except automatic signals, shall always show their most restrictive aspect in their normal position.
+  (B) The normal aspect of an Automatic stop signal is "Proceed", where however, the signal ahead is manually operated the aspect normally displayed may be "Caution" or "Attention"`,
+  options: ['A only', 'B only', 'A and B both', 'None of these'],
+  correct: 1,
+  explanation: 'B only is correct.',
+},
+{
+  question: `What are the minimum signals at B class station in multiple aspect signalling territory?`,
+  options: ['Distant, Home', 'Distant, Home, Starter', 'Warner, Home', 'Distant, Home, Starter, Warner'],
+  correct: 1,
+  explanation: 'The minimum signals at B class station in multiple aspect signalling territory are Distant, Home, Starter.',
+},
+{
+  question: `(A) A semi-automatic stop signal shall be provided with white illuminated letter "A" against black background when working as an Automatic stop signal and letter "A" extinguished when working as Manual stop signal.
+  (B) Repeating signal in Semaphore signalling territory shall be provided with a distinguished marker with letter "R" in black on white circular disc`,
+  options: ['Both (A) and (B)', 'Only (A)', 'Only (B)', 'Neither (A) nor (B)'],
+  correct: 0,
+  explanation: 'Both (A) and (B) are correct.',
+},
+{
+  question: `Protection of trains stopeed between stations is explained in which rule of the General Rules?`,
+  options: ['GR 6.03', 'GR 6.04', 'GR 6.05', 'GR 6.06'],
+  correct: 0,
+  explanation: 'Protection of trains stopeed between stations is explained in GR 6.03.',
+},
+{
+  question: `When a Shunt signal is taken OFF it authorizes the Loco Pilot to draw ahead with caution for shunting purposes althrough stop signal, if any, above it is at ON.
+  (B) In case Shunt signals are not provided, hand signals may be used for shunting.`,
+  options: ['Both (A) and (B)', 'Only (A)', 'Only (B)', 'Neither (A) nor (B)'],
+  correct: 1,
+  explanation: 'Both (A) and (B) are correct.',
+},
+{
+  question: `A Calling-on signal, where provided, shall be fixed below a Stop signal governing the approach of a train. A Calling-on signal may be provided below any stop signal under special instructions.
+  (B) A Calling-on signal, when taken OFF, calls on the Loco Pilot of a train to draw ahead with caution, after the train has been brought to a stop even though the Stop signal above is at ON and indicates to the Loco Pilot that he should be prepared to stop short of any obstruction.`,
+  options: ['Both (A) and (B)', 'Only (A)', 'Only (B)', 'Neither (A) nor (B)'],
+  correct: 2,
+  explanation: 'Only (B) is correct.',
+},
+{
+  question: `(A) Every train shall be run on each secton of the railway within the limits of speed sanctioned for that section by special instructions.
+  (B) The Loco Pilot shall observe the sanctioned sectional speed except when either one speedometer in case of electric loco or two speedometers in case of other locomotives are defective. In such cases of defective speedometers both the maximum permissible speed and booked speed of coaching trains shall be rediced to ten percent from the speed otherwise permissible.`,
+  options: ['A and B', 'A only', 'B only', 'Neither A nor B'],
+  correct: 1,
+  explanation: 'The correct answer is A only.',
+},
+{
+  question: `Waving in repeated motions a green flag by day, or white light by night, up and down vertically as high and as low as possible indicates _______`,
+  options: ['Fouling clear', 'Fouling not clear', 'Train parting', 'Proceed with caution'],
+  correct: 2,
+  explanation: 'The correct answer is Train parting.',
+},
+{
+  question: `There are 8 Automatic signalling sections in a Block section between two block stations in Automatic block system and one fo the Automatic signal has been modified to Modified Semi automatic signal. The maximum number of trains that can be permitted in the block section between the two block station when "A" marker is extinguished in the Modified Semi automatic signal shall be _______`,
+  options: ['1', '2', '3', '4'],
+  correct: 1,
+  explanation: 'The correct answer is 2.',
+},
+{
+  question: `When the gate is closed to road traffic, clearance between the road surface level and the boom shall be _______`,
+  options: ['0.5 m to 0.8 m', '0.8 m to 1 m', '1 m to 1.2 m', 'None of these'],
+  correct: 1,
+  explanation: 'The correct answer is 0.8 m to 1 m.',
+},
+{
+  question: `(A) When SM's key is taken out from the Signal Control Panel, it shall not be possible to change the last operated position of any signalling gear from control panel.
+  (B) It shall be possible to put back the signal to ON position and alter the route when SM's key is taken out from the Signal Control Panel to prevent an accident.`,
+  options: ['A and B', 'A only', 'B only', 'Neither A nor B'],
+  correct: 1,
+  explanation: 'The correct answer is A only.',
+},
+{
+  question: `(A) The interlocking of Catch/Slip siding points shall be such that the key required to set the siding points cannot be released from the instruments in the TRAIN GOINT TO/ TRAIN COMING FROM position.`,
+  options: ['A only', 'B only', 'Neither A nor B', 'A and B'],
+  correct: 1,
+  explanation: 'The correct answer is B only.',
+},
+{
+  question: `(A) Where track circuit or axle counter has been provided between the Starter and Advanced starter, a train waiting for an authority to proceed may be allowed to draw out upto Advnaced starter for despatch.
+  (B) A sand hump or snag dead end shall not be obstructed for any purpose and when it has become obstructed, it shall cease to be a substitute for the adequate distance for the purpose of taking OFF signals.`,
+  options: ['A only', 'B only', 'Neither A nor B', 'A and B'],
+  correct: 3,
+  explanation: 'The correct answer is A and B.',
+},
+{
+  question: `(A) Where it is not possible to obtain 200 meters of continuous visibility of any stop signal (due to site constraints), then a suitable speed restriction shall be imposed.
+  (B) The minimum visibility of Distant signal shall be 200 meters.`,
+  options: ['A only', 'B only', 'Neither A nor B', 'A and B'],
+  correct: 1,
+  explanation: 'The correct answer is A only.',
+},
+{
+  question: `When a stop signal is a semi automatic stop signal and protects points in addition to the level crossing and wehn the points are not correctly set and locked for their route then _______`,
+  options: ['Letter A marker shall be lit', 'Letter AG marker shall be lit', 'Neither A nor B', 'Both A and B'],
+  correct: 2,
+  explanation: 'The correct answer is Neither A nor B.',
+},
+{
+  question: `(A) In order to maintain safety for through running points for  derailing switch may be inserted on main line in exceptional circumstances under special instructions.
+  (B) If derailing switch is provided on loop lines/branch line joining main line, through movement on such line is permitted.`,
+  options: ['A and B', 'Only A', 'Only B', 'Neither A nor B'],
+  correct: 2,
+  explanation: `The correct answer is Only B.`,
+},
+{
+  question: `Unless otherwise directly by approved special instrucions, the adequate distance for granting line clear on Absolute block system shall not be less than -
+  (A) 400 meters in case of two-aspect lower quadrant signalling or two aspect colour light signalling, and
+  (B) 180 meters in case of multiple-aspect signalling or modified lower quadrant signalling`,
+  options: ['A and B', 'Only A', 'Only B', 'Neither A nor B'],
+  correct: 0,
+  explanation: `The correct answer is A and B.`,
+},
+{
+  question: `(A) Where track circuit of axle counter has been provded between the Starter and Advanced starter, a train waiting for an authority to proceed may be allowed to draw out upto a Advanced starter for despatch.
+  (B) A sand hump or snag dead end shall not be obstructed for any purpose and when it has become obstructed, it shall cease to be a substitute for the adequate distance for the purpose of taking OFF signals.`,
+  options: ['A and B', 'Only A', 'Only B', 'Neither A nor B'],
+  correct: 0,
+  explanation: `The correct answer is A and B.`,
+},
+{
+  question: `(A) All messages and written authorities shall be prepared on prescribed forms or prescribed forms or prescribed under special instructions and shall be stamped with the station stamp.
+  (B) If the authorised printed form is not available for any reason or in exceptional circumstances a manuscript form containing all the particulars as contained in the prescribed form is issued as an emergency measure, reasons therfre shall be recorded in the Station Diary.
+  `,
+  options: ['A and B', 'Only A', 'Only B', 'Neither A nor B'],
+  correct: 0,
+  explanation: `The correct answer is A and B.`,
+},
+{
+  question: `A derailing switch shall be deemed to ba an efficent substitute for the adequate distance for taking OFF a Home signal of a station otherwise than a terminal station under ______`,
+  options: ['Special instructions', 'Approved special instructions', 'Derailing switch cannot be used', 'None of the above'],
+  correct: 1,
+  explanation: `The correct answer is Approved special instructions.`,
+},
+{
+  question: `Which of the following contributes to enhancement of the line capacity?`,
+  options: ['Splitting block section with provision of IBS', 'Introducing Automatic block system of working', 'Doubling the single line section', 'All of the above'],
+  correct: 2,
+  explanation: `The correct answer is All of the above.`,
+},
+{
+  question: `Which of the following is provided to avoid surface crossing of trains?`,
+  options: ['Y connection', 'Rail Flyover', 'Road Over Bridge', 'Road under Rail flyover'],
+  correct: 1,
+  explanation: `The correct answer is Rail Flyover.`,
+},
 
 
 

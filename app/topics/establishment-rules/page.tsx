@@ -147,14 +147,6 @@ const establishmentTopics = [
     color: 'from-stone-500 to-neutral-600',
   },
   {
-    href: '/topics/establishment-rules/hrms',
-    title: 'HRMS',
-    subtitle: 'Human resource system',
-    description: 'AIMS HRMS portal, self-service, manuals, and settlement-related overview for employees.',
-    icon: Users,
-    color: 'from-cyan-500 to-sky-600',
-  },
-  {
     href: '/topics/establishment-rules/initial-and-in-service-training',
     title: 'Initial and In-service Training',
     subtitle: 'Training',

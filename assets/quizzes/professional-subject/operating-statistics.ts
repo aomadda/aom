@@ -133,11 +133,21 @@ export const operatingStatistics = {
   },
 
   {
-    question:
-      "",
-    options: ["Primary unit", "Secondary unit", "Derived unit", "Fundamental unit"],
+    question: 'In operating statistics, Wagon Kilometer per Wagon Day is a ______ unit',
+    options: ['Primary', 'Secondary', 'Fundamental', 'Derived'],
     correct: 3,
-    explanation: "Fundamental unit",
-  },
+    explanation: 'Wagon Kilometer per Wagon Day is a derived unit.',
+},{
+  question: 'In operating statistics, which of the following is a derived unit?',
+  options: ['Tonne-kilometers', 'Passenger-kilometers', 'Engine hours', 'Earning per passenger km'],
+  correct: 3,
+  explanation: 'Earning per passenger km is a derived unit.',
+},
+{
+  question: 'In operating statistics, which is NOT a Primary Unit?',
+  options: ['Distance', 'Duration', 'Quantity', 'Commodity'],
+  correct: 3,
+  explanation: 'Commodity is not a Primary Unit in operating statistics.',
+},
 ],
 }

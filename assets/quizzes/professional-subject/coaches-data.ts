@@ -14,6 +14,19 @@ export const coachesData = {
   correct: 1,
   explanation: 'No, it cannot be turned out to work a coaching link.',
 },
+{
+  question: 'LHB, Vestibuled, Non AC, 3 Tier sleeper coach will have the code ______',
+  options: ['LWACCN', 'LWFCZAC', 'LWGSCN', 'None of the above'],
+  correct: 2,
+  explanation: 'LWGSCN is the code for LHB, Vestibuled, Non AC, 3 Tier sleeper coach.',
+},
+{
+  question: `(A) ICF RA may be permitted only as a last vehicle in LHB rakes.
+  (B) The provision of spacer/adopters should be made on ICF design RA to avoid the problem of longitudinal jerks.`,
+  options: ['A only', 'B only', 'A and B both', 'None of these'],
+  correct: 2,
+  explanation: 'A and B both are correct.',
+},
   
   
 ],

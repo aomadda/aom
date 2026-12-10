@@ -74,22 +74,102 @@ export const timingsWise = {
     correct: 0,
     explanation: 'Warning boards are provided at 500 m and 250 m before a neutral section.',
 },
-
-
-
-
+{
+    question: 'Subject to exigencies of service, headquarter rest for all running staff will be _______ hours, regardless of duration of incoming trip',
+    options: ['8', '12', '16', '24'],
+    correct: 2,
+    explanation: '16 hours is the headquarter rest for all running staff, regardless of duration of incoming trip.',
+},
+{
+    question: 'A division should ideally prepare rolling block program for a period of _______ weeks',
+    options: ['20', '22', '24', '26'],
+    correct: 3,
+    explanation: '26 weeks is the ideal period for preparing rolling block program.',
+},
+{
+    question: 'What is the frequency of crew review by the division?',
+    options: ['Monthly', 'Quarterly', 'Six monthly', 'Annual'],
+    correct: 3,
+    explanation: 'Crew review by the division is done annually.',
+},
+{
+    question: 'How much clear maintenance time should be ensured for primary examination of mainline coaching trains?',
+    options: ['4 hours', '6 hours', '8 hours', '10 hours'],
+    correct: 1,
+    explanation: '6 hours of clear maintenance time should be ensured for primary examination of mainline coaching trains.',
+},
+{
+    question: 'What is the target time for turning out of ART by day from the time of sounding siren?',
+    options: ['30 minutes', '45 minutes', '60 minutes', '20 minutes'],
+    correct: 0,
+    explanation: '30 minutes is the target time for turning out of ART by day from the time of sounding siren.',
+},
+{
+    question: 'The POH periodicity of ICF coaches is _______',
+    options: ['12 months', '18 months', '24 months', '36 months'],
+    correct: 1,
+    explanation: 'The POH periodicity of ICF coaches is 18 months.',
+},
+{
+    question: 'Power plan to be prepared _______',
+    options: ['Monthly', 'Quarterly', 'Once in 6 months', 'Once in a year'],
+    correct: 2,
+    explanation: 'Power plan is to be prepared once in 6 months.',
+},
+{
+    question: 'The frequency fo reviewing the Disaster Management Plan is _______',
+    options: ['Annually', 'Quarterly', 'Monthly', 'Weekly'],
+    correct: 0,
+    explanation: 'The frequency fo reviewing the Disaster Management Plan is Annually.',
+},
+{
+    question: 'As per the Operating Manual, the pick up period before taking up independent charge connected with train working at road side stations is _______',
+    options: ['2 days', '3 days', '5 days', '7 days'],
+    correct: 0,
+    explanation: 'As per the Operating Manual, the pick up period before taking up independent charge connected with train working at road side stations is 2 days.',
+},
 
 {
-    question: ``,
-    options: [
-        "",
-        "",
-        "",
-        ""
-    ],
-    correct: 0,
-    explanation: "",
+    question: `The duration of the Initial Training for Station Master on induction through Departmental Examination is _______`,
+    options: ['45 days', '60 days', '90 days', '120 days'],
+    correct: 2,
+    explanation: 'The duration of the Initial Training for Station Master on induction through Departmental Examination is 90 days.',
 },
+{
+    question: `In the Following Train System, a train shall follow another train from a station at an interval of not less than _______`,
+    options: ['10 minutes', '15 minutes', '20 minutes', '25 minutes'],
+    correct: 1,
+    explanation: 'In the Following Train System, a train shall follow another train from a station at an interval of not less than 15 minutes.',
+},
+{
+    question: `Free time for unloading of BCN type wagon under Engine on load scheme is given as _______`,
+    options: ['4 days', '5 days', '6 days', 'None of these'],
+    correct: 3,
+    explanation: 'The correct answer is None of these.',
+},
+{
+    question: `Time schedule for acceptance of Accident inquiry report by Sr.DSO in case of yard accidents is _______ days`,
+    options: ['D + 7', 'D + 10', 'D + 15', 'D + 20'],
+    correct: 1,
+    explanation: `The correct answer is D + 10.`,
+},
+{
+    question: `DRM may sanction and permit NI work for _______ days for faster execution of capacity enhancement of infrastructure development work.`,
+    options: ['2', '3', '4', '5'],
+    correct: 1,
+    explanation: `The correct answer is 3.`,
+},
+{
+    question: `The target for acceptance of Inquiry report by DRM/GM is _______ days`,
+    options: ['D + 7', 'D + 10', 'D + 15', 'D + 20'],
+    correct: 1,
+    explanation: `The correct answer is D + 10.`,
+},
+
+
+
+
+
   
 ],
 }

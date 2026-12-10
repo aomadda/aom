@@ -101,5 +101,36 @@ export const overDimensionalConsignment = {
   correct: 2,
   explanation: 'Horizontal distance from center of track to signal post, OHE mast etc, is called as Implantation distance.',
 },
+{
+  question: 'One consignment has gross clearance of 7 inches (17.78 cm) from minimum fixed structure profile. What is its ODC classification?',
+  options: ['A class', 'B class', 'C class', 'Not permitted as ODC'],
+  correct: 1,
+  explanation: 'B class is the ODC classification for a consignment with gross clearance of 7 inches (17.78 cm) from minimum fixed structure profile.',
+},
+{
+  question: 'In case of ODC, what is the minimum gross clearance from the overhead contact wire that can be permitted over electrified section?',
+  options: ['100 mm', '150 mm', '200 mm', '250 mm'],
+  correct: 0,
+  explanation: '100 mm is the minimum gross clearance from the overhead contact wire that can be permitted over electrified section.',
+},
+{
+  question: 'Which class of ODC can be moved during day and night?',
+  options: ['Class A', 'Class B', 'Class C', 'Both A and B'],
+  correct: 3,
+  explanation: 'Both Class A and Class B ODC can be moved during day and night.',
+},
+{
+  question: 'The allowance for bounce for calculating net clearance between the consignment and fixed structure shall be _______',
+  options: ['50 mm', '58.8 mm', '64.8 mm', '76.2 mm'],
+  correct: 3,
+  explanation: 'The allowance for bounce for calculating net clearance between the consignment and fixed structure shall be 76.2 mm.',
+},
+{
+  question: 'Within how many days, Railways should give permission for movement of Over Dimensional Consignment (ODC) through Railway Level crossing if requisite fee is paid by the party in time?',
+  options: ['D + 3', 'D + 5', 'D + 7', 'D + 10'],
+  correct: 2,
+  explanation: 'Railways should give permission for movement of Over Dimensional Consignment (ODC) through Railway Level crossing if requisite fee is paid by the party in time within D + 7 days.',
+},
+
 ],
 }

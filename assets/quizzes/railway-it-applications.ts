@@ -45,6 +45,42 @@ export const railwayItApplications = {
         correct: 0,
         explanation: 'Approval of ESP is done on eDAS portal.',
     },
+    {
+        question: 'E-RR is generated through which of the following?',
+        options: ['ICMS', 'PAM', 'RMS', 'TMS'],
+        correct: 3,
+        explanation: 'E-RR is generated through TMS.',
+    },
+    {
+        question: 'In the context of safety, what is TCAS?',
+        options: ['Train Control and Automatic Signalling', 'Train Collision Avoidance System', 'Traffic Control And Safety', 'None of the above'],
+        correct: 1,
+        explanation: 'Train Collision Avoidance System is the correct answer.',
+    },
+    {
+        question: 'Coaching revenue statistics is detailed in which statement generated from CRIS/ICMS?',
+        options: ['1-A', '4-A', '5-A', '6-A'],
+        correct: 3,
+        explanation: '6-A is the correct answer.',
+    },
+    {
+        question: 'What is the purpose of giving block for CSM?',
+        options: ['For screening of ballast', 'For correction of turnouts', 'For tamping of plain track', 'None of the above'],
+        correct: 2,
+        explanation: 'For tamping of plain track is the correct answer.',
+    },
+    {
+        question: 'Which of the following is NOT developed by CRIS?',
+        options: ['ICMS', 'SATSANG', 'SFOORTI', 'KAVACH'],
+        correct: 3,
+        explanation: 'KAVACH is not developed by CRIS.',
+    },
+    {
+        question: 'Which of the following activities cannot be done in CMS?',
+        options: ['CTR entry', 'Reporting of unusual incidents on run', 'Breathalyser test', 'RS value simulation'],
+        correct: 3,
+        explanation: 'RS value simulation cannot be done in CMS.',
+    },
 
   
 ],

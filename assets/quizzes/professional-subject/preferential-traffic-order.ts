@@ -85,5 +85,29 @@ export const preferentialTrafficOrder = {
   correct: 1,
   explanation: 'According to the Preferentail Traffic Order, levy sugar for PDS sponsored by FCI is under B priority.',
 },
+{
+  question: 'What is the priority of the cement traffic under the Preferential Traffic Order?',
+  options: ['A', 'B', 'C', 'D'],
+  correct: 3,
+  explanation: 'D is the lowest priority of the cement traffic under the Preferential Traffic Order.',
+},
+{
+  question: 'According to the Preferential Traffic Order, who is the Accepting authority for programmed traffic of Fertilizer under Priority C',
+  options: ['Ministry of Finance', 'Ministry of Railways', 'Zonal Railways', 'Railway Board'],
+  correct: 2,
+  explanation: 'Zonal Railways is the Accepting authority for programmed traffic of Fertilizer under Priority C.',
+},
+{
+  question: 'Which of the following commodities has he highest classification rate?',
+  options: ['Food grains', 'Bagged cement', 'Steel coils', 'POL'],
+  correct: 2,
+  explanation: 'Steel coils have the highest classification rate.',
+},
+{
+  question: 'According to Preferential Traffic Order, imported coal traffic when sponsored by consignors or coal importers is transported under which priority?',
+  options: ['A', 'B', 'C', 'D'],
+  correct: 2,
+  explanation: 'Imported coal traffic when sponsored by consignors or coal importers is transported under priority C.',
+},
 ],
 }

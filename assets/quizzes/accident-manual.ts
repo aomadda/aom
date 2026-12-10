@@ -2820,6 +2820,43 @@ export const accidentManualQuizzes = {
       correct: 0,
       explanation: 'IRCTC (Indian Railway Catering and Tourism Corporation) handles booking of Full Tariff Rate (FTR) trains.',
   },
+
+
+
+
+  
+  {
+    question: `(A) The cases of Averted Collisions may be inquired into by a committee of Sr. or Jr. scale officers with DRM as the accepting authority.
+    (B) All yard accidents shall be inquired into by a committee of Sr. Supervisors with Sr.DSO/DSO as the accepting authority.`,
+    options: ['A and B', 'Only A', 'Only B', 'Neither A nor B'],
+    correct: 0,
+    explanation: `The correct answer is A and B.`,
+},
+{
+  question: `(A) All cases of Derailment falling under D1 to D2 categories shall be inquired by Dy.CSO from Safety department, to be nominated by GM with GM as accepting authority unless the same is being inquired by CRS.
+  (B) In case foreign rialway staff is held primariy responsible tha accident inquiry case shall be accepted by AGM of the Railway where accident occurred.`,
+  options: ['A and B', 'Only A', 'Only B', 'Neither A nor B'],
+  correct: 0,
+  explanation: `The correct answer is A and B.`,
+},
+{
+  question: `Under which category of accident is "Fire in Trains" classified?`,
+  options: ['Class A', 'Class B', 'Class C', 'Class D'],
+  correct: 1,
+  explanation: `The correct answer is Class B.`,
+},
+{
+  question: `A train entering a block section without any authority to proceed constitutes accident under which category?`,
+  options: ['Class E', 'Class F', 'Class G', 'Class H'],
+  correct: 2,
+  explanation: `The correct answer is Class G.`,
+},
+{
+  question: `Which of the following is the first priority task of Railway servant at the site of a serious accident?`,
+  options: ['To attend the injuered person', 'To protect the adjacent line in case of double line section', 'To preserve clues of accident', 'To report the accident to the higher authority'],
+  correct: 1,
+  explanation: `The correct answer is To protect the adjacent line in case of double line section.`,
+},
     ]
   },
 };

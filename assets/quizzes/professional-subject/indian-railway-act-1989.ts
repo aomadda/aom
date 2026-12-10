@@ -165,6 +165,36 @@ export const indianRailwayAct1989 = {
   correct: 2,
   explanation: 'Provision of Alarm Chain is made in the passenger carrying trains under Section 59 of the Railway Act 1989.',
 },
+{
+  question: 'Under which section of the Railway Act 1989 accommodation works are constructed and maintained by the Railways',
+  options: ['Section 15', 'Section 16', 'Section 17', 'Section 18'],
+  correct: 1,
+  explanation: 'Section 16 of the Railway Act 1989 states that accommodation works are constructed and maintained by the Railways.',
+},
+{
+  question: 'With the latest amendment of Railway Act, 1989, which of the following acts has been repealed?',
+  options: ['Indian Railway Board Act 1905', 'Indian Railway Act 1890', 'Both A and B', 'None of the above'],
+  correct: 2,
+  explanation: 'Both Indian Railway Board Act 1905 and Indian Railway Act 1890 have been repealed with the latest amendment of Railway Act, 1989.',
+},
+{
+  question: 'Under which section of the Railway Act 1989, railway board has been empowered to charge freight over route, which may not be the shortest between loading point and destination?',
+  options: ['Section 71', 'Section 72', 'Section 73', 'Section 74'],
+  correct: 0,
+  explanation: 'Section 71 of the Railway Act 1989 empowers Railway Board to charge freight over a route which may not be the shortest between loading point and destination.',
+},
+{
+  question: 'Which section of the Railway Act 1989 deals with the Reportable accidents?',
+  options: ['Section 113', 'Section 114', 'Section 115', 'Section 116'],
+  correct: 0,
+  explanation: 'Section 113 of the Railway Act 1989 deals with Reportable accidents.',
+},
+{
+  question: `Untoward incidents are covered under which section of the Railway Act 1989?`,
+  options: ['Section 114', 'Section 114A', 'Section 124', 'Section 124A'],
+  correct: 3,
+  explanation: `The correct answer is Section 124A.`,
+},
   
 ],
 }

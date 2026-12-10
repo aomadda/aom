@@ -100,6 +100,18 @@ export const nationalRailPlanQuizzes = {
                 correct: 2,
                 explanation: "Vision 2024 is described as a subset ot the plan in relation to the National Rail Plan"
             },
+            {
+                question: 'What is the Modal share of Railways (in %) in freight traffic by 2030 as envisaged under the National Rail Plan?',
+                options: ['30-35', '40-45', '50-55', '60-65'],
+                correct: 1,
+                explanation: '40-45% is the Modal share of Railways (in %) in freight traffic by 2030 as envisaged under the National Rail Plan.',
+            },
+            {
+                question: 'How many Highly Utilized Network (HUN) Routes have been identified under the National Rail Plan?',
+                options: ['10', '11', '12', '13'],
+                correct: 1,
+                explanation: '11 is the number of Highly Utilized Network (HUN) Routes have been identified under the National Rail Plan.',
+            },
             
         ]
     }

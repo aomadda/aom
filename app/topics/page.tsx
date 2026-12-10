@@ -18,7 +18,6 @@ import {
   Signal,
   Sparkles,
   TrendingUp,
-  Users,
   FileCheck,
   Clock,
   TriangleAlert,
@@ -158,16 +157,6 @@ const topicSections: { heading: string; blurb: string; items: TopicCard[] }[] = 
     heading: 'Establishment & service',
     blurb: 'HR, career, rules, pension, housing, and transfers.',
     items: [
-      {
-        href: '/topics/hrms',
-        title: 'HRMS',
-        subtitle: 'Human resource system',
-        description: 'AIMS HRMS portal, self-service, manuals, and settlement-related overview for employees.',
-        icon: Users,
-        gradient: 'from-cyan-600 to-teal-700',
-        ring: 'ring-cyan-500/30',
-        iconBg: 'bg-cyan-500/20',
-      },
       {
         href: '/topics/apar',
         title: 'APAR',

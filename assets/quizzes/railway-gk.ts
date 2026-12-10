@@ -2114,6 +2114,30 @@ export const railwayGkQuizzes = {
             correct: 0,
             explanation: "Gujarat's Kevadiya Railway Station has been renamed Ekta Nagar Railway Station. This renaming was approved by the Ministry of Railways in January 2022 for the station near the Statue of Unity in Narmada district (Vadodara division), with the new station code EKNR."
           },
+          {
+            question: 'Theme based tourist circuit trains introduced by Indian Railways, to showcase India\'s rich culture and heritage and managed by service providers are called _______',
+            options: ['Vande Bharat', 'NAMO Bharat rapid rail', 'Bharat Gaurav', 'Aastha special'],
+            correct: 2,
+            explanation: 'Bharat Gaurav trains are theme based tourist circuit trains introduced by Indian Railways.',
+        },
+        {
+          question: 'In the five digit numbering system of coaching trains, Suvidha train number starts with _______',
+          options: ['5', '6', '7', '8'],
+          correct: 3,
+          explanation: 'In the five digit numbering system of coaching trains, Suvidha train number starts with 8.',
+      },
+      {
+        question: `Which of the following organization is related to Bullet train in India?`,
+        options: ['IRFC', 'RVNL', 'RLDA', 'NHSRC'],
+        correct: 3,
+        explanation: `The correct answer is NHSRC.`,
+    },
+    {
+      question: `Which of the following scheme is related to Station Redevelopment works?`,
+      options: ['Amrit Bharat Station scheme', 'Vande Bharat Station Scheme', 'Mahatma Gandhi Station Scheme', 'None of the above'],
+      correct: 0,
+      explanation: `The correct answer is Amrit Bharat Station scheme.`,
+  },
 
         ]
       },

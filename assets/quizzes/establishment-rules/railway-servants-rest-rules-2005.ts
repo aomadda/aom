@@ -576,6 +576,12 @@ Point 14: ST`,
           explanation: "PCPO",
           },
           {
+            question: 'According to HOER, what is the classification of employment of a Goods Loco Pilot performing train running duties?',
+            options: ['Continuous', 'Intensive', 'Essentially Intermittent', 'Excluded'],
+            correct: 0,
+            explanation: 'Continuous is the classification of employment of a Goods Loco Pilot performing train running duties.',
+        },
+          {
             question:
             ``,
           options: ["", "", "", ""],

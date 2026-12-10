@@ -5665,6 +5665,169 @@ export const operatingManualQuizzes = {
       correct: 1,
       explanation: 'Revenue freight traffic statstics is based on Electronic RR.',
   },
+  {
+    question: 'Which is NOT a method of controlling terminal detention?',
+    options: ['Engine on load working', 'Round the clock working', 'Mechanized loading/unloading', 'Terminal restriction'],
+    correct: 3,
+    explanation: 'Terminal restriction is NOT a method of controlling terminal detention.',
+},
+{
+  question: 'In the context of container operation what is DSDC?',
+  options: ['Domestic Superfast Delivery Container', 'Double Stack Dwarf Container', 'Double Stack Delivery Container'],
+  correct: 2,
+  explanation: 'Double Stack Dwarf Container is the DSDC.',
+},
+{
+  question: 'In the context of container operation what is DSDC?',
+  options: ['Domestic Superfast Delivery Container', 'Double Stack Dwarf Container', 'Double Stack Delivery Container'],
+  correct: 2,
+  explanation: 'Double Stack Dwarf Container is the DSDC.',
+},
+{
+  question: 'Charges levied by Railways on customers for handling of Railway owned rakes at goods sheds are called _______',
+  options: ['Land lease charges', 'Stabling charges', 'Terminal charges', 'Terminal access charges'],
+  correct: 2,
+  explanation: 'Terminal charges are levied by Railways on customers for handling of Railway owned rakes at goods sheds.',
+},
+{
+  question: 'How many TEUs are carried in a fully loaded double stack container rake?',
+  options: ['150', '180', '200', '250'],
+  correct: 1,
+  explanation: '180 TEUs are carried in a fully loaded double stack container rake.',
+},
+{
+  question: 'Which of the following parameters best captures the freight operation performance?',
+  options: ['Total interchange', 'Engine km per day', 'NTKM per Wagon Day', 'WTR'],
+  correct: 2,
+  explanation: 'NTKM per Wagon Day best captures the freight operation performance.',
+},
+{
+  question: 'Which of the following category of trains does NOT require ordering?',
+  options: ['EUR rake', 'Mixed train', 'Container train', 'Scheduled M/Exp train'],
+  correct: 3,
+  explanation: 'Scheduled Mail/Express train does not require ordering.',
+},
+{
+  question: 'Power plan indicates which of the following?',
+  options: ['The maximum number of locos required for freight services section wise', 'The minimum number of locos required for freight services section wise', 'The number of locos required for freight services in peak loading period', 'The daily average number of locos required for freight services section wise'],
+  correct: 3,
+  explanation: 'Power plan indicates the daily average number of locos required for freight services section wise.',
+},
+{
+  question: 'Which of the following is NOT a tamping machine',
+  options: ['CSM', '09-3X', 'T-28', 'None of the above'],
+  correct: 2,
+  explanation: 'T-28 is not a tamping machine.',
+},
+{
+  question: 'Which of the following Track Machine is used for tamping',
+  options: ['CSM', 'TRT', 'T-28', 'DGS'],
+  correct: 0,
+  explanation: 'CSM is used for tamping.',
+},
+{
+  question: 'TRT Machine is used for _______',
+  options: ['Tamping of plain track', 'Tamping of turnout', 'Laying of track', 'Laying of turnout'],
+  correct: 2,
+  explanation: 'TRT Machine is used for laying of track.',
+},
+{
+  question: '09-3X Machine is used for _______',
+  options: ['Plain track tamping', 'Curved track tamping', 'Turnout tamping', 'Consolidation of track'],
+  correct: 0,
+  explanation: '09-3X Machine is used for plain track tamping.',
+},
+{
+  question: 'Bare POL = _______',
+  options: ['PDD - HOR + PAD', 'PDD + HOR - PAD', 'PDD + HOR + PAD', 'PDD - HOR - PAD'],
+  correct: 2,
+  explanation: 'Bare POL = PDD + HOR + PAD.',
+},
+{
+  question: 'CSM Machine is used for _______',
+  options: ['Ballast screening of Plain & Turnout tracks', 'Plain track tamping', 'Shoulder ballast cleaning', 'Consolidation of newly tampered track'],
+  correct: 1,
+  explanation: 'CSM Machine is used for plain track tamping.',
+},
+{
+  question: 'PQRS Machine is used for _______',
+  options: ['Turnout replacement', 'Laying of track', 'Consolidation of track', 'All of the above'],
+  correct: 1,
+  explanation: 'PQRS Machine is used for laying of track.',
+},
+{
+  question: 'In which annexure of the Special Traction Working Rule, the precautions to be taken for transverse movement during power block is mentioned?',
+  options: ['Annexure-I', 'Annexure-II', 'Annexure-III', 'Annexure-IV'],
+  correct: 3,
+  explanation: 'The precautions to be taken for transverse movement during power block is mentioned in Annexure-IV of the Special Traction Working Rule.',
+},
+{
+  question: 'EUUYN button is used for _______',
+  options: ['Emergency Overlap Release', 'Emergency Route Cancellation', 'Emergency Route Release', 'Common button to introduce auto working of main singal'],
+  correct: 2,
+  explanation: 'EUUYN button is used for Emergency Route Release.',
+},
+{
+  question: `For the purpose of NI Working-
+  (A) For a group of maximum of three sets of points operated from the ground, one goomty should be made.
+  (B) Under no circumstances should 2 ends of the same points/crossing be with different goomties`,
+  options: ['Only A is correct', 'Only B is correct', 'Both A and B are correct', 'Both A and B are incorrect'],
+  correct: 2,
+  explanation: 'Both A and B are correct.',
+},
+{
+  question: `(A) Division may specify different stacking periods for different stations depending upon the number of rakes handled, but in no case stacking period will exceed seven days.
+  (B) Permission for advance stacked for period upto 10 days must be granted with the approval of DRM on recommendation of Sr.DCM & Sr.DOM, and for the period beyond 10 days with the approval of GM on recommendation of CCM & COM`,
+  options: ['Only A is correct', 'Only B is correct', 'Both A and B are correct', 'Both A and B are incorrect'],
+  correct: 1,
+  explanation: 'Only B is correct.',
+},
+{
+  question: 'A Railway Goods Shed is handling 12 rakes per month. The class of Goods Shed is _______',
+  options: ['Class-I', 'Class-II', 'Class-III', 'Class-IV'],
+  correct: 1,
+  explanation: `The class of Goods Shed is Class-II. 
+  2.1 Railway Premises (Goods Sheds, Stations, etc.) will be classified into three groups as prescribed below on the basis of average number of rakes dealt with during the period from 1st January to 30th April.
+  Group I: More than 12 rakes per month.
+  Group II: 7 to 12 rakes per month.
+  Group III: Less than 7 rakes per month.`,
+},
+{
+  question: 'Classification of Goods Sheds should be reviewed every year in the month of _______',
+  options: ['January', 'May', 'July', 'October'],
+  correct: 1,
+  explanation: 'Classification of Goods Sheds should be reviewed every year in the month of May.',
+},
+{
+  question: 'The Goods Sheds where the average number of rakes dealt is less than 7 per month are classified as _______',
+  options: ['Class-I', 'Class-II', 'Class-III', 'Class-IV'],
+  correct: 2,
+  explanation: 'The Goods Sheds where the average number of rakes dealt is less than 7 per month are classified as Class-III.',
+},
+{
+  question: 'Railway Premises (Goods Sheds) are classified into _______ groups',
+  options: ['Three', 'Four', 'Five', 'Six'],
+  correct: 0,
+  explanation: 'Railway Premises (Goods Sheds) are classified into three groups.',
+},
+{
+  question: 'The interdistance between block sections A - B, B -C, C -D, ...... J - K, K -L, L -M is 10 km on a single line section. A goods train started from L towards B at 07:20 AM with an average speed of 60 kmph. A superfast train was started from A towards M at 07:55 AM with an average speed of 100 kmph. At what station the goods train will be regulated to cross the Superfast train so that there will be minimum detention to the goods train?',
+  options: ['F', 'G', 'H', 'I'],
+  correct: 0,
+  explanation: 'The goods train will be regulated to cross the Superfast train at station F so that there will be minimum detention to the goods train.',
+},
+{
+  question: `Which of the following is NOT the objective of marshalling a train?`,
+  options: ['Safety', 'Operational expediency', 'Customer convenience', 'Operating efficiency'],
+  correct: 2,
+  explanation: `The correct answer is Customer convenience.`,
+},
+{
+  question: `Which of the following is known as Electronic Interlocking?`,
+  options: ['Route Relay interlocking', 'Panel interlocking', 'Solid state interlocking', 'None of the above'],
+  correct: 2,
+  explanation: `The correct answer is Solid state interlocking.`,
+},
       ],
       
       

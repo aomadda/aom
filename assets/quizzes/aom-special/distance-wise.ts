@@ -101,6 +101,78 @@ export const distanceWise = {
     correct: 0,
     explanation: '1000 m is the adequate distance between the distant signal and the first stop signal.',
 },
+{
+    question: 'During movement of ODCs in 25 kV AC, electrified section, OHE must be switched off when the clearance from the contact wire is less than _______',
+    options: ['100 mm', '150 mm', '200 mm', '250 mm'],
+    correct: 2,
+    explanation: '200 mm is the clearance from the contact wire.',
+},
+{
+    question: 'What is the adequate distance beyond the first stop signal that is required to be kept clear for granting line clear in MACLS territory?',
+    options: ['120 m', '180 m', '300 m', '400 m'],
+    correct: 1,
+    explanation: '180 m is the adequate distance beyond the first stop signal that is required to be kept clear for granting line clear in MACLS territory.',
+},
+{
+    question: 'What is the minimum length of platform line you will plan to handle 22 coach LHB train plus one VPU plus one locomotive?',
+    options: ['600 m', '650 m', '700 m', '750 m'],
+    correct: 0,
+    explanation: '600 m is the minimum length of platform line to handle 22 coach LHB train plus one VPU plus one locomotive.',
+},
+{
+    question: 'When checking an ESP, how much minimum radius of curve will you accept as per SOD for BG?',
+    options: ['100 m', '150 m', '175 m', '200 m'],
+    correct: 2,
+    explanation: '175 m is the minimum radius of curve that will be accepted as per SOD for BG when checking an ESP.',
+},
+{
+    question: 'The height of the center line of the red signal should be _______ above rail level',
+    options: ['3 m', '3.5 m', '3.65 m', '3.85 m'],
+    correct: 2,
+    explanation: 'The height of the center line of the red signal should be 3.65 m above rail level.',
+},
+{
+    question: 'The length of the Calling ON track circuit for Reception signal should be _______',
+    options: ['65 m', '70 m', '75 m', '80 m'],
+    correct: 0,
+    explanation: 'The length of the Calling ON track circuit for Reception signal should be 65 m.',
+},
+{
+    question: 'The perpendicular distance between the Gauge Face of two rails in Standard Gauge is _______',
+    options: ['1435 mm', '1430 mm', '1425 mm', '1420 mm'],
+    correct: 0,
+    explanation: 'The perpendicular distance between the Gauge Face of two rails in Standard Gauge is 1435 mm.',
+},
+{
+    question: `Minimum clear available length of one siding a t any station where it is intended to cross trains shall be _______`,
+    options: ['777 m', '786 m', 'Length of longest train permitted in the section plus 35 m', 'Length of longest train permitted in the section plus 25 m'],
+    correct: 2,
+    explanation: `The correct answer is Length of longest train permitted in the section plus 35 m.`,
+},
+{
+    question: `The 2nd W/L board at unmanned level crossing shall be placed at a distance of _______`,
+    options: ['100 m', '200 m', '250 m', '300 m'],
+    correct: 2,
+    explanation: `The correct answer is 250 m.`,
+},
+{
+    question: `The maximum length of wheel flat permitted in BCN wagons is _______`,
+    options: ['50 mm', '60 mm', '65 mm', '70 mm'],
+    correct: 1,
+    explanation: `The correct answer is 60 mm.`,
+},
+{
+    question: `The maximum height of the Rolling stock on Double stack container route is _______`,
+    options: ['6250 mm', '6438 mm', '6500 mm', '6827 mm'],
+    correct: 3,
+    explanation: `The correct answer is 6827 mm.`,
+},
+{
+    question: `On a dobule line section, where a sand hump of approved design is not provided, except under approved special instructions, the adequate distance required beyond the starter for taking OFF a two-aspect colour light Home signal for an approaching train shall be _______`,
+    options: ['120 m', '180 m', '240 m', '300 m'],
+    correct: 1,
+    explanation: `The correct answer is 180 m.`,
+},
 
 
 

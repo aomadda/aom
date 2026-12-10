@@ -19,5 +19,24 @@ export const planHeads = {
   correct: 3,
   explanation: 'Which of the following works is not proposed under PH 53 is Provision of high level platform.',
 },
+{
+  question: 'In the planning process, work of doubling of line will be proposed under Plan Head _______',
+  options: ['15', '16', '17', '18'],
+  correct: 0,
+  explanation: '15 is the Plan Head for the doubling of line.',
+},
+
+{
+  question: 'PCOM is the plan head coordinator for _______',
+  options: ['PH 16', 'PH 33', 'PH 42', 'PH 53'],
+  correct: 0,
+  explanation: 'PH 16 is the plan head coordinator for PCOM.',
+},
+{
+  question: `Under which Plan Head the development of station is done under Amrit Bharat Station scheme?`,
+  options: ['Plan Head 16', 'Plan Head 17', 'Plan Head 33', 'Plan Head 53'],
+  correct: 3,
+  explanation: `The correct answer is Plan Head 53.`,
+},
 ],
 }

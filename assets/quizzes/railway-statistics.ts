@@ -159,6 +159,42 @@ export const railwayStatisticsQuizzes = {
                 correct: 3,
                 explanation: 'Which member of the Railway Board is responsible for compilation of operating and other types of railway statistics is Member, Finance.',
             },
+            {
+                question: 'What was the originating freight loading achieved by Indian Railways in 2024-25?',
+                options: ['1617 million tonnes', '1650 million tonnes', '1683 million tonnes', '1716 million tonnes'],
+                correct: 0,
+                explanation: '1617 million tonnes was the originating freight loading achieved by Indian Railways in 2024-25.',
+            },
+            {
+                question: `Arrange the commodities in descending order in terms of Originating Loading transported by Indian Railways in 2024-25`,
+                options: ['Coal, Iron ore, Cement, Iron & Steel, Food grains', 'Coal, Iron ore, Iron & Steel, Food grains, Cement', 'Coal, Iron ore, Cement, Food grains, Iron & Steel', 'Coal, Iron ore, Iron & Steel, Cement, Food grains'],
+                correct: 0,
+                explanation: 'Coal, Iron ore, Cement, Iron & Steel, Food grains is the correct order.',
+            },
+            {
+                question: `The Originating Loading (Revenue) in Million Tonnes of Indian Railways for the year 2024-25 was _______`,
+                options: ['1589.95', '1575.38', '1617.30', '1650.00'],
+                correct: 2,
+                explanation: 'The Originating Loading (Revenue) in Million Tonnes of Indian Railways for the year 2024-25 was 1617.30.',
+            },
+            {
+                question: `The Working Ratio of Indian Railways for the year 2024-25 was _______`,
+                options: ['91.60', '92.50', '93.00', '93.50'],
+                correct: 0,
+                explanation: 'The Working Ratio of Indian Railways for the year 2024-25 was 91.60.',
+            },
+            {
+                question: `The Punctuality Index (in percentage) of Mail/Express trains (BG) of Indian Railways for the year 2024-25 was _______`,
+                options: ['75.20', '77.12', '88.00', '88.50'],
+                correct: 1,
+                explanation: 'The Punctuality Index (in percentage) of Mail/Express trains (BG) of Indian Railways for the year 2024-25 was 77.12.',
+            },
+            {
+                question: `Which of the following commodity constitutes the highest share of the freight in Indian Railways?`,
+                options: ['Coal', 'Steel', 'Iron Ore', 'Agricultural Products'],
+                correct: 0,
+                explanation: `The correct answer is Coal.`,
+            },
         ]
     }
 }

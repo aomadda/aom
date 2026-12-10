@@ -406,5 +406,44 @@ export const gatiShaktiCargoTerminal = {
     correct: 0,
     explanation: "In case of theft of any railway asset on Non-Railway land or Railway land leased/lecensed to GCTO, the maintenance of which is with Railway, the cost of such restoration shall be borne by GCTO.",
 },
+{
+  question: 'Who among the following is eligible as a GCT operator?',
+  options: ['Registered company', 'Joint venture', 'Registered society', 'All the above'],
+  correct: 3,
+  explanation: 'Registered company, joint venture, and registered society are all eligible as GCT operators.',
+},
+{
+  question: 'Under the Gati Shakti Policy, who is the Railway Administration?',
+  options: ['DRM', 'GM', 'PCOM', 'Railway Board'],
+  correct: 0,
+  explanation: 'DRM is the Railway Administration under the Gati Shakti Policy.',
+},
+{
+  question: `(A) All GCTs shall have a provision of EIMWB at a suitable location inside the terminal.
+  (B) If a GCT without an EIMWB plans to start loading, shall make arrangement for provision of an EIMWB as per the provisions of the policy. DRM in consultation with CFTM may permit loading at a GCT by nominating an alternative Railway Weighbridge for a period upto 6 months.`,
+  options: ['A only', 'B only', 'Neither A nor B', 'A and B'],
+  correct: 1,
+  explanation: 'The correct answer is B only.',
+},
+{
+  question: `(A) The repayment of capital cost of the new block hut/block station will be made by Railway through 10% rebate on outward traffic loaded at the GCT till such time the captial cost has been repaid to the GCTO.
+  (B) The repayment of capital cost will be done only f the terminal achieves the target of loading one million tonne per annum within two calendar year of commissioning.`,
+  options: ['A only', 'B only', 'Neither A nor B', 'A and B'],
+  correct: 0,
+  explanation: 'The correct answer is A only.',
+},
+{
+  question: `(A) In case of accident inside the Gati Shakti Cargo Terminal, Accident Enquiry shall be conducted jointly by the representative of Railway and GCTO to be nominated by DRM and GCTO representative respectively.
+  (B) The Accepting authority of enquiry report shall be the General Manager whose decision shall be final and binding on GCTO.`,
+  options: ['A and B', 'Only A', 'Only B', 'Neither A nor B'],
+  correct: 1,
+  explanation: `The correct answer is Only A.`,
+},
+{
+  question: `Which of the following is NOT regarding the master circular on Gati Shakti Cargo Terminal?`,
+  options: ['It is applicable for all new goods terminals', 'It is applicable for existing private siding/PFTs that may opt for this', 'The terminal can only be developed in private land', 'It supersedes all the earlier policies on private sidings.'],
+  correct: 2,
+  explanation: `The correct answer is The terminal can only be developed in private land.`,
+},
 ],
 }
