@@ -295,6 +295,62 @@ question:
             correct: 1,
             explanation: `No, because he already has three pending cases.`,
           },
+          {
+            question: 'Under which rule of Raliway Service Conduct Rules is movable and immovable property mentioned?',
+            options: ['Rule 16', 'Rule 17', 'Rule 18', 'Rule 19'],
+            correct: 2,
+            explanation: 'Rule 18 is the rule under which movable and immovable property is mentioned.',
+        },
+        {
+          question: 'Which of the following activity will not amount to violation of the Railway Services Conduct Rules 1966, by a Gazetted Railway Officer?',
+          options: ['Not ensuring integrity and devotion to duty of all Railway servant working under his control and authority', 'Being associated with any organization which takes part in politics', 'Working as office bearer of any association of non-gazetted Railway servants', 'Working of plain black badges at workplace'],
+          correct: 3,
+          explanation: 'Working of plain black badges at workplace is the activity that will not amount to violation of the Railway Services Conduct Rules 1966, by a Gazetted Railway Officer.',
+      },
+      {
+        question: `Which rule of the Railway services (conduct) Rules 1966, prohibits Railway servant from subletting of Government accommodation allotted to him?`,
+        options: [
+            "Rule 16(1)",
+            "Rule 17(1)",
+            "Rule 18(1)",
+            "Rule 15(A)(1)",
+        ],
+        correct: 3,
+        explanation: "Rule 15(A)(1)",
+    },
+    {
+        question: `Which of the following is NOT correct about Rule 17 - Insolvency and Habitual Indebtedness of the Railway services (conduct) Rules 1966?`,
+        options: [
+            "A Railway servant desires to seek the benefit of the Insolvency Act shall apply to Head of the Department for permission to file a Schedule in a court of law",
+            "A Railway servant who seeks the assistance of the Insolvency Court without the previous permssion of the competent authority is liable for removal from service",
+            "A Railway servant who is arrested for debt is liable for dismissal from service",
+            "If a moiety of the pay of a Railway servant is frequently attached for debt, has been continuously so attached for a period exceeding two years, he is not liable for dismissal from service"
+        ],
+        correct: 3,
+        explanation: "If a moiety of the pay of a Railway servant is frequently attached for debt, has been continuously so attached for a period exceeding two years, he is not liable for dismissal from service",
+    },
+    {
+        question: `Which Rule of the Railway services (conduct) Rules 1966, provides that every Railway servant who is in-charge of a work place shall take appropriate steps to prevent sexual harassment to any woman at such work place?`,
+        options: [
+            "Rule 3A(1)",
+            "Rule 3B(2)",
+            "Rule 3C(2)",
+            "Rule 3D(1)",
+        ],
+        correct: 2,
+        explanation: "Rule 3C(2)",
+    },
+    {
+        question: `Which Rule of the Railway services (conduct) Rules 1966, deals with Observance of Government Policies by every Railway servant?`,
+        options: [
+            "Rule 3 A",
+            "Rule 3 B",
+            "Rule 3 C",
+            "Rule 3 D",
+        ],
+        correct: 1,
+        explanation: "Rule 3 B",
+    },
           
         ],
 }

@@ -301,5 +301,16 @@ export const unifiedPensionSystem = {
     correct: 0,
     explanation: "Dismissed employee is the correct answer.",
   },
+  {
+    question: `Under Unified Pension Scheme (UPS), what is the minimum assured monthly payout guaranteed in case of superannuation occurring after 10 years or more of qualifying service, subject to timely and regular credit of contributions and no withdrawals?`,
+    options: [
+        "10,000/-",
+        "15,000/-",
+        "20,000/-",
+        "25,000/-",
+    ],
+    correct: 0,
+    explanation: "10,000/-",
+},
 ],
 }

@@ -35,5 +35,11 @@ export const humanResourceManagementSystem = {
     correct: 0,
     explanation: "HRMS is revised name of IPAS is the correct answer.",
   },
+  {
+    question: 'Which of the following activity of Group C staff of Indian Railway is presently not being handled through HRMS software?',
+    options: ['Leave sanction', 'APAR', 'Issue of Passes and PTOs', 'Claims of Travelling Allowance'],
+    correct: 3,
+    explanation: 'Claims of Travelling Allowance is the activity of Group C staff of Indian Railway that is presently not being handled through HRMS software.',
+},
 ],
 }

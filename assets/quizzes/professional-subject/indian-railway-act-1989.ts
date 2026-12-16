@@ -195,6 +195,104 @@ export const indianRailwayAct1989 = {
   correct: 3,
   explanation: `The correct answer is Section 124A.`,
 },
+{
+  question: `For freight traffic, the issue of RR is mandated by section ________ of the Railway Act, 1989`,
+  options: ['64', '65', '66', '67'],
+  correct: 1,
+  explanation: `The correct answer is 65.`,
+},
+{
+  question: `Which section of the Railway Act 1989 gives protection of action taken in good faith to a railway servant?`,
+  options: ['Section 185', 'Section 186', 'Section 187', 'None of the above'],
+  correct: 1,
+  explanation: `The correct answer is Section 186.`,
+},
+{
+  question: `Which section of the Railway Act 1989 describes compensation on account of untoward incident?`,
+  options: ['Section 123', 'Section 124', 'Section 123A', 'Section 124A'],
+  correct: 3,
+  explanation: `The correct answer is Section 124A.`,
+},
+{
+  question: `Inquiry by CRS into accidents involving passenger carrying trains resulting in loss of human lives is conducted under section ________ of the Railway Act, 1989.`,
+  options: ['113', '114', '115', '116'],
+  correct: 1,
+  explanation: `The correct answer is 114.`,
+},
+{
+  question: `Which section of the Railway Act 1989 authorizes the central government to fix the aximum carrying capacity of wagons?`,
+  options: ['Section 70', 'Section 71', 'Section 72', 'Section 73'],
+  correct: 2,
+  explanation: `The correct answer is Section 72.`,
+},
+{
+  question: `Under which section of the Railway Act 1989, provision of Alarm chain is made in the passenger carrying trains?`,
+  options: ['Section 55', 'Section 56', 'Section 58', 'Section 59'],
+  correct: 3,
+  explanation: `The correct answer is Section 59.`,
+},
+{
+  question: `The lump sum amount of ex-gratia for simple injured passenger in an untoward incident (as defined under section 124-A of the Railway Act, 1989) is _______`,
+  options: ['Rs. 5,000', 'Rs. 10,000', 'Rs. 15,000', 'Rs. 20,000'],
+  correct: 0,
+  explanation: `The correct answer is Rs. 5,000.`,
+},
+{
+  question: `Section 6 of the Railway Act, 1989 deals with _______`,
+  options: ['Appointment of General Manager', 'Appointment of CRS & CCRS', 'Powers of commissioner', 'Duties of the Commissioner'],
+  correct: 3,
+  explanation: `The correct answer is Duties of the Commissioner.`,
+},
+{
+  question: `Chapter XII of the Railway Act, 1989 deals with _______`,
+  options: ['Responsibility of Railway administration as carriers', 'Penalties and offences', 'Regulations of hour of work and period of rest', 'Accidents'],
+  correct: 3,
+  explanation: `The correct answer is Accidents.`,
+},
+{
+  question: `(A) The Rationalization of Routes is done as per section 71 of the Railway Act, 1989.
+  (B) The provisions of the Rationalization scheme shall not apply to ODC, POL traffic and edible salt i.e salt for human consumption.`,
+  options: ['Statement A is correct', 'Statement B is correct', 'Both statements are correct', 'Both statements are incorrect'],
+  correct: 3,
+  explanation: `The correct answer is Both statements are incorrect.`,
+},
+{
+  question: `Section 146 of the Railway Act, 1989 deals with ________`,
+  options: ['Levy of excess charge and fare for travelling without proper pass or ticket', 'Fradulently travelling or attempting to travel without proper pass or ticket', 'Penalty for transfer of tickets', 'Obstructing railway servant in his duties'],
+  correct: 3,
+  explanation: `The correct answer is Obstructing railway servant in his duties.`,
+},
+{
+  question: `Male passenger found travelling in compartment/other place reserved for females is dealt as per section _______ of the Railway Act 1989`,
+  options: ['160', '161', '162', '163'],
+  correct: 2,
+  explanation: `Male passenger found travelling in compartment/other place reserved for females is dealt as per section 162 of the Railway Act 1989.`,
+},
+{
+  question: `What does Section 50(2) of the Indian Railways Act, 1989, provide?`,
+  options: ['The railway administration shall display the stations contact information', 'The railway administration shall display the schedule of the trains services', 'The railway administration shall display the hours during which booking windows at a station shall be kept open for issuing tickets to passengers', 'The railway administration shall dispaly the list of prohibited items on trains'],
+  correct: 2,
+  explanation: `The railway administration shall display the hours during which booking windows at a station shall be kept open for issuing tickets to passengers.`,
+},
+{
+  question: `Which section of the Railway Act, 1989 gives protection of action taken in good faith to a railway servant?`,
+  options: ['Section 185', 'Section 186', 'Section 187', 'Section 188'],
+  correct: 1,
+  explanation: `Section 186.`,
+},
+
+{
+  question: `Power to rationalise the route is done by Railway Board is dealt in section ________ of the Railway Act, 1989`,
+  options: ['70', '71', '72', '73'],
+  correct: 1,
+  explanation: `71.`,
+},
+{
+  question: `Every Railway servant is bound by the General Rules, the subsidiary rules and special instructions under section ______ of the Railway Act, 1989?`,
+  options: ['175', '176', '177', '178'],
+  correct: 0,
+  explanation: `175.`,
+},
   
 ],
 }

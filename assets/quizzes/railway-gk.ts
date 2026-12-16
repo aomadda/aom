@@ -2138,6 +2138,138 @@ export const railwayGkQuizzes = {
       correct: 0,
       explanation: `The correct answer is Amrit Bharat Station scheme.`,
   },
+  {
+    question: `Where is MRCF (Marathwada Railway Control Federation) located?`,
+    options: ['Aurangabad', 'Nagpur', 'Pune', 'Latur'],
+    correct: 3,
+    explanation: `The correct answer is Latur.`,
+},
+{
+  question: `Which coaching depot in Inian Railway became the first Water Neutral Coaching Depot by saving 1.60 lakh litres daily through wastewater treatment and reuse, reducing fresh water dependency?`,
+  options: ['Kankariya', 'Nagpur', 'Ernakulam', 'Kolkata'],
+  correct: 0,
+  explanation: `The correct answer is Kankariya.`,
+},
+{
+  question: `In which of the following zones, 25 Tonne axle load route is not available?`,
+  options: ['ER', 'ECR', 'NCR', 'SWR'],
+  correct: 1,
+  explanation: `The correct answer is ECR.`,
+},
+{
+  question: `Who heads Operating Department at the Railway Board level?`,
+  options: ['Member Operations & Business Development', 'Member (Infrastructure)', 'Member (Finance)', 'Member (Personnel)'],
+  correct: 0,
+  explanation: `The correct answer is Member Operations & Business Development.`,
+},
+{
+  question: `Which member of the Railway Board is responsible for compilation of operating and other types of railway statistics?`,
+  options: ['Member, Operations and Business Development', 'Member, Infrastructure', 'Member, Traction and Rolling Stock', 'Member, Finance'],
+  correct: 3,
+  explanation: `The correct answer is Member, Finance.`,
+},
+{
+  question: `The maximum axle load of any wagons over any portion of Indian Railway at present is ________`,
+  options: ['23 T', '24 T', '25 T', '26 T'],
+  correct: 2,
+  explanation: `The correct answer is 25 T.`,
+},
+{
+  question: `Set of 5th and 6th digit in 16 digit wagon numbering scheme of Indian Railways denotes ________`,
+  options: ['Type of wagon', 'Owning railway', 'Year of manufacture', 'None of the above'],
+  correct: 2,
+  explanation: `The correct answer is Year of manufacture.`,
+},
+{
+  question: `Indian Railway made the Zero based Time Table with the help of _______`,
+  options: ['IIT Madras', 'IIT Bombay', 'IIT Kanpur', 'IIT Delhi'],
+  correct: 1,
+  explanation: `The correct answer is IIT Bombay.`,
+},
+{
+  question: `The maximum axle load of any wagons over any portion of Indian Railway at present is ________`,
+  options: ['20 tonnes', '21 tonnes', '22 tonnes', '25 tonnes'],
+  correct: 3,
+  explanation: `The correct answer is 25 tonnes.`,
+},
+{
+  question: `Indian Railway Institute for Financial Management is located at ________`,
+  options: ['Mumbai', 'Secunderabad', 'Chennai', 'Kolkata'],
+  correct: 1,
+  explanation: `The correct answer is Secunderabad.`,
+},
+{
+  question: `The headquarters of the Commissioner of Railway Safety is at ________`,
+  options: ['Mumbai', 'New Delhi', 'Lucknow', 'Allahabad'],
+  correct: 1,
+  explanation: `The correct answer is New Delhi.`,
+},
+{
+  question: `In which year the Kunzru committee report on Railway accident came?`,
+  options: ['1960', '1961', '1962', '1963'],
+  correct: 2,
+  explanation: `1962.
+  Railway accident committee (Kunzru committee) = 1962.
+  Railway accident inquiry committee (Wanchoo committee) = 1968
+  Railway accident inquiry committee (Sikri committee) = 1978
+  Railway Safety Review Committee (Khanna committee) = 1998
+  High level safety review committee (Kakodkar committee) = 2011`,
+},
+
+{
+  question: `The Headquarter of IRTIM is at ________`,
+  options: ['Mumbai', 'Delhi', 'Lucknow', 'Kolkata'],
+  correct: 2,
+  explanation: `Lucknow.`,
+},
+{
+  question: `The headquarters of Institute of Rail Transport is at ______`,
+  options: ['Mumbai', 'Delhi', 'Chennai', 'Kolkata'],
+  correct: 1,
+  explanation: `Delhi.`,
+},
+{
+  question: `Ghum, the highest station in India and the second highest in the world is located in ______`,
+  options: ['Darjeeling Himalayan Railway', 'Kalka Shimla Railway', 'Nilgiri Mountain Railway', 'None of the above'],
+  correct: 0,
+  explanation: `Darjeeling Himalayan Railway.`,
+},
+{
+  question: `Which of the following zone, 25 Tonne Axle Load route is not available?`,
+  options: ['ECoR', 'NWR', 'SCR', 'SER'],
+  correct: 1,
+  explanation: `NWR.`,
+},
+{
+  question: `CAMTECH is situated at ______`,
+  options: ['Gwalior', 'Allahabad', 'Chennai', 'Mumbai'],
+  correct: 0,
+  explanation: `Gwalior.`,
+},
+{
+  question: `What is the minimum Axle load route prevailing in Indian Railways?`,
+  options: ['20 tonnes', '21 tonnes', '22 tonnes', '23 tonnes'],
+  correct: 2,
+  explanation: `22 tonnes.`,
+},
+{
+  question: `The CCRS organization is under the administrative control of ______`,
+  options: ['Ministry of Railways', 'Ministry of Civil Aviation', 'Ministry of Home Affairs', 'Ministry of Defence'],
+  correct: 1,
+  explanation: `Ministry of Civil Aviation.`,
+},
+{
+  question: `Which of the following is a double decker, AC chair car intercity train?`,
+  options: ['Tejas express', 'Uday express', 'Yuva express', 'Sampark Kranti express'],
+  correct: 1,
+  explanation: `Uday express.`,
+},
+{
+  question: `Which of the following is an economical, unreserved, superfast Mail/Express service?`,
+  options: ['Antyodaya express', 'Hamsafar express', 'Garib Rath express', 'None of the above'],
+  correct: 0,
+  explanation: `Antyodaya express.`,
+},
 
         ]
       },

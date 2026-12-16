@@ -15,6 +15,12 @@ export const modifiedAssuredCareerProgressionQuizzes = {
                 correct: 0,
                 explanation: "1st week of January/July is the correct answer.",
               },
+              {
+                question: 'Maximum number of financial upgradation which can be granted to a Railway servant under MACP is ______',
+                options: ['3', '4', '5', '6'],
+                correct: 0,
+                explanation: '3 is the maximum number of financial upgradation which can be granted to a Railway servant under MACP.',
+            },
         ]
     }
 }

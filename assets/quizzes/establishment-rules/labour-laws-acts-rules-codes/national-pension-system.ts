@@ -491,6 +491,12 @@ export const nationalPensionSystem = {
   explanation: "half",
 },
 {
+  question: 'Which of the following tier is mandatory under National Pension Scheme (NPS) for Railway Employees?',
+  options: ['Tier 1', 'Tier 2', 'Both', 'Not compulsory'],
+  correct: 0,
+  explanation: 'Tier 1 is mandatory under National Pension Scheme (NPS) for Railway Employees.',
+},
+{
   question:``,
   options: ["", "", "", ""],
   correct: 3,

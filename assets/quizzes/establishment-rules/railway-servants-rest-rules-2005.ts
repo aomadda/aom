@@ -581,6 +581,24 @@ Point 14: ST`,
             correct: 0,
             explanation: 'Continuous is the classification of employment of a Goods Loco Pilot performing train running duties.',
         },
+        {
+          question: `According to HOER, what is the classification of employment of Goods Loco Pilot performing train running duties?`,
+          options: ['Continuous', 'Intensive', 'Essentially Intermittent', 'Excluded'],
+          correct: 0,
+          explanation: `The correct answer is Continuous.`,
+      },
+      {
+        question: 'Under HOER(Hours of Employment Regulation) Rules, which category of employees will NOT have roster hours?',
+        options: ['Continuous', 'Essentially Intermittent', 'Excluded', 'Intensive'],
+        correct: 2,
+        explanation: 'Excluded category of employees will NOT have roster hours.',
+    },
+    {
+      question: 'Which is correct in relation to "Railway Servants (Hours of Work and Period of Rest) Rules, 2005"?',
+      options: ['All employements of Railway servants except those excluded from purview of the Hours of Employment Regulations, are assumed to be "Continuous"', 'Employment is considered "Intensive" when the work is of strenuour nature causing mental or physical strain', 'In "Essentially Intermittent" classification of employment, the periods of inaction of less than 5 minutes shall be ignored', 'All the above'],
+      correct: 3,
+      explanation: 'All the above is the correct answer.',
+  },
           {
             question:
             ``,

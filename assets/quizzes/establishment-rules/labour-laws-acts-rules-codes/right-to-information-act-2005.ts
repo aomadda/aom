@@ -270,5 +270,17 @@ export const rightToInformationAct2005 = {
     correct: 3,
     explanation: "A person other than a citizen making a request for information and includes a public authority.",
   },
+  {
+    question: 'A person seeking any information from any Railway office, under Right to Information Act, 2005, has to make request to the _______________',
+    options: ['Central Public Information Officer of that office', 'Head of that office', 'Officer who is custodian of that information', 'Head of Dak Receipt section'],
+    correct: 0,
+    explanation: 'A person seeking any information from any Railway office, under Right to Information Act, 2005, has to make request to the Central Public Information Officer of that office.',
+},
+{
+  question: 'Which section of the Right To Information Act, 2005 deals with the exemption from disclosure of information?',
+  options: ['Section 8', 'Section 9', 'Section 10', 'Section 11'],
+  correct: 0,
+  explanation: 'Section 8 of the Right To Information Act, 2005 deals with the exemption from disclosure of information.',
+},
 ],
 }

@@ -141,6 +141,18 @@ export const bellWhistleCodes = {
     correct: 1,
     explanation: "6 pause 2",
   },
+  {
+    question: `"Two short" whistle code is used for _______`,
+    options: ['Defective signal', 'Call for Guard\'s signal', 'Guard to apply brakes', 'None of the above'],
+    correct: 1,
+    explanation: `"Two short" whistle code is used for Call for Guard's signal.`,
+},
+{
+  question: `Which whistle code is used to denote incomplete arrival of a train?`,
+  options: ['One long one short one long one short', 'Two long two short', 'One long two short', 'Two short one long'],
+  correct: 0,
+  explanation: `One long one short one long one short.`,
+},
   
   
 ],

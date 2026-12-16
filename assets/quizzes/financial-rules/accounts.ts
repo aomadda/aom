@@ -956,6 +956,181 @@ export const accounts = {
         correct: 1,
         explanation: `Open tenders`,
       },
+      {
+        question: `The financial powers of SAG officers for expenditure on food, tentage & lighting etc. at site during NI working is ________`,
+        options: ['2 Lakhs', '5 Lakhs', '8 Lakhs', '10 Lakhs'],
+        correct: 3,
+        explanation: `The correct answer is 10 Lakhs.`,
+    },
+    {
+        question: `DRM\s power of sanction of itemized work under lump sum for Level corssing is ________`,
+        options: ['2 crores', '5 crores', '8 crores', '10 crores'],
+        correct: 1,
+        explanation: `The correct answer is 5 crores.`,
+    },
+    {
+      question: 'The total value of Railway Assets is reflected in which Accounts statement?',
+      options: ['Block accounts', 'Current accounts', 'Final accounts', 'Capital and Revenue Accounts'],
+      correct: 0,
+      explanation: 'The total value of Railway Assets is reflected in the Block accounts.',
+  },
+  {
+      question: 'Administrative approval of Competent authority for  incurring expenditure is accorded at this stage?',
+      options: ['Abstract Estimate', 'Completion Estimate', 'Detailed Estimate', 'Revised Estimate'],
+      correct: 0,
+      explanation: 'Administrative approval of Competent authority for incurring expenditure is accorded at this stage of Abstract Estimate.',
+  },
+  {
+    question: 'The following is not accounted under other coaching earnings?',
+    options: ['Luggage earnings', 'Parcel earnings', 'TTE earnings', 'Passenger Fares'],
+    correct: 3,
+    explanation: 'Passenger Fares is the not accounted under other coaching earnings.',
+},
+{
+  question: 'Which of the is NOT a function of Accounts Department?',
+  options: ['Accounts keeping', 'Budget preparation', 'Financial advice', 'Internal check'],
+  correct: 1,
+  explanation: 'Budget preparation is not a function of Accounts Department.',
+},
+{
+  question: 'Proposal under which of the following funds should mandatorily indicates RoR (Rate of Return)?',
+  options: ['Capital', 'DF', 'DRF', 'RRSK'],
+  correct: 0,
+  explanation: 'Capital is the fund that should mandatorily indicates RoR (Rate of Return).',
+},
+{
+  question: 'Which of the following CANNOT be classified as Revenue Expenditure?',
+  options: ['Expenditure on salary', 'Expenditure on purchase of stock item', 'Expenditure on purchase of non-stock item', 'Expenditure on setting up new wheel lathe'],
+  correct: 3,
+  explanation: 'Expenditure on setting up new wheel lathe cannot be classified as Revenue Expenditure.',
+},
+{
+  question: 'To which head the material issued to workshop are generally charged to?',
+  options: ['MAC', 'Purchase suspense', 'SINT', 'WMS'],
+  correct: 3,
+  explanation: 'WMS is the head to which the material issued to workshop are generally charged to.',
+},
+{
+  question: 'Proposal for a machinery against replacement under Works Programme is proposed in which of the following funds?',
+  options: ['Capital', 'DF', 'DRF', 'RRSK'],
+  correct: 2,
+  explanation: 'DRF is the fund in which the proposal for a machinery against replacement under Works Programme is proposed.',
+},
+{
+  question: 'Who is responsible for custody of the Bank Guarantee submitted by the contractors to Railway?',
+  options: ['Accounts officer', 'Audit officer', 'Cashier', 'Executive officer'],
+  correct: 0,
+  explanation: 'Accounts officer is responsible for custody of the Bank Guarantee submitted by the contractors to Railway.',
+},
+{
+  question: 'Which of the following works will NOT be charged to Depreciation Reserve Fund?',
+  options: ['Construction of new line', 'Track renewal', 'Replacement of existing signalling system', 'Replacement of overage Rolling Stock'],
+  correct: 0,
+  explanation: 'Construction of new line is the work that will NOT be charged to Depreciation Reserve Fund.',
+},
+{
+  question: 'Earnings from "Goods Traffic" is classified under ______',
+  options: ['Abstract X', 'Abstract Y', 'Abstract Z', 'Abstract A'],
+  correct: 1,
+  explanation: 'Abstract Y is the classification for earnings from "Goods Traffic".',
+},
+{
+  question: '_______ of any Audit Inspection Report pertains to minor routine matters, not considered as important matter.',
+  options: ['Part I', 'Part II', 'Part III', 'Part IV'],
+  correct: 1,
+  explanation: 'Part II is the classification for minor routine matters, not considered as important matter.',
+},
+{
+  question: 'The cost of replacements and renewals of existing assets is charged to ______',
+  options: ['Capital fund', 'Revenue fund', 'Development fund', 'Depreciation reserve fund'],
+  correct: 3,
+  explanation: 'Depreciation reserve fund is the classification for the cost of replacements and renewals of existing assets.',
+},
+{
+  question: '"Technical Sanction" is a sanction of the competent authority in case of which type of estimate?',
+  options: ['Abstract estimate', 'Detailed estimate', 'Revised estimate', 'Completion estimate'],
+  correct: 1,
+  explanation: 'Detailed estimate is the correct answer.',
+},
+{
+  question : 'Who is the overall in-charge of Railway Audit function?',
+  options : [
+      'Principal Director of Audit',
+      'Additional Director of Audit',
+      'Deputy Controller & Auditor General of India (Railway)',
+      'Chief Executive Officer of Railway Board'
+  ],
+  correct: 2,
+  explanation: 'Deputy Controller & Auditor General of India (Railway) is the correct answer.',
+},
+{
+  question : 'Which estimate is prepared when it is certain that work cannot be completed within its original sanctioned cost?',
+  options : [
+      'Abstract estimate',
+      'Detailed estimate',
+      'Revised estimate',
+      'Supplementary estimate'
+  ],
+  correct: 2,
+  explanation: 'Revised estimate is the correct answer.',
+},
+{
+  question : 'While registering bills for arranging payment in Accounts office, what is the alloted number called?',
+  options : [
+      'AB No. or CO 6 No.',
+      'EB No. or CO 7 No.',
+      'Check No.',
+      'Claim No.'
+  ],
+  correct: 0,
+  explanation: 'AB No. or CO 6 No. is the correct answer.',
+},
+{
+  question : 'What does Part-II of Audit Note deal with _______',
+  options : [
+      'Minor and routine matters on items noticed by Audit while checking records of Accounts office',
+      'More important and serious matters during checking of executive offices',
+      'Minor matters on noticed by Audit during verification of stations inspection',
+      'None of the above'
+  ],
+  correct: 0,
+  explanation: 'Minor and routine matters on items noticed by Audit while checking records of Accounts office is the correct answer.',
+},
+{
+  question : 'What does Part-I of Audit Inspection Report deal with?',
+  options : [
+      'More important and serious matters',
+      'More important and serious matters on items noticed by Audit during their inspection of initial records in executive offices',
+      'Minor and routine matters in executive offices',
+      'Serious matters on noticed by Audit during verification of stations inspection'
+  ],
+  correct: 1,
+  explanation: 'More important and serious matters on items noticed by Audit during their inspection of initial records in executive offices is the correct answer.',
+},
+{
+  question : 'The transfer of funds originally alloted for expenditure on a specific objective for another objective is called _______',
+  options : [
+      'Reclassification',
+      'Reappropriation',
+      'Revised allocation',
+      'None of the above'
+  ],
+  correct: 1,
+  explanation: 'Reappropriation is the correct answer.',
+},
+{
+  question : 'The proposed annual expenditure included in the budget, may be either _______ or _______',
+  options : [
+      'Sanctioned, Modified',
+      'Voted, Charged',
+      'Voted, Modified',
+      'Sanctioned, Charged'
+  ],
+  correct: 1,
+  explanation: 'Voted, Charged is the correct answer.',
+},
+    
+    
       
       
 ],

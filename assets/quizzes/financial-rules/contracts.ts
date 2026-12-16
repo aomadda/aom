@@ -89,6 +89,23 @@ export const contracts = {
         explanation: `Commercial department`,
       },
       {
+        question: `What is the full form of LOA in matters related to tenders and contracts?`,
+        options: ['Letter of Approval', 'Line of Action', 'List of Annexure', 'Letter of Acceptance'],
+        correct: 3,
+        explanation: `The correct answer is Letter of Acceptance.`,
+    },
+    {
+      question : 'What does sanction of variation in a contract depend upon?',
+      options : [
+          'Availability of estimate provision',
+          'Availability of adequate funds',
+          'Ensuring reasonability of rate',
+          'All of the above'
+      ],
+      correct: 3,
+      explanation: 'All of the above is the correct answer.',
+  },
+      {
         question: ``,
         options: ["", "", "", ""],
         correct: 2,

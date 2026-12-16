@@ -665,6 +665,12 @@ export const tenders = {
     correct: 1,
     explanation: "21 days is the correct answer.",
   },
+  {
+    question: 'Purpose of taking "Bid Security" in tenders is to ______',
+    options: ['For due perfromance of contract during execution', 'To keep tender offer open till such date as specified in tender', 'For fulfilment of maintenance requirements', 'To execute work with good quality'],
+    correct: 1,
+    explanation: 'To keep tender offer open till such date as specified in tender is the purpose of taking "Bid Security" in tenders.',
+},
   
 ],
 }

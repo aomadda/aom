@@ -97,5 +97,11 @@ export const otherPassRules = {
         correct: 0,
         explanation: "Cancellation e-pass is the correct answer.",
       },
+      {
+        question: 'Which of the following is the type of metal pass?',
+        options: ['Silver, Gold, Copper', 'Aluminium, Silver, Gold', 'Bronze, Silver, Gold', 'Gold, Platinum, Silver'],
+        correct: 2,
+        explanation: 'Bronze, Silver, Gold is the type of metal pass.',
+    },
 ],
 }

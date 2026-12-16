@@ -361,6 +361,20 @@ export const indianRailwayEstablishmentManualQuizzes = {
   explanation: "Railway Board Federationlevel",
 },
 {
+  question: `As per the Indian Railway Establishment Manual-
+  (A) No person who has more than one wife living or who having a spouse living, marries in any case in which such marraige is void by reason of its taking place during the lifetime of such spouse, shall be eligible for appointment in the Railway service; and 
+  (B) No woman whose marriage is void by reason of the husband having a wife living at the time of such marriage, or who has a wife living at the time of such marriage, shall be eligible for appointment in the Railway service.
+  Provided that the General Manager may, if satisfied, that tere are special grounds for so ordering, exempt any person from the operation of his rule.`,
+  options: [
+      "Only (A)",
+      "Only (B)",
+      "Both (A) and (B)",
+      "Neither (A) nor (B)",
+  ],
+  correct: 2,
+  explanation: "Both (A) and (B)",
+},
+{
   question: ``,
   options: [
       "",

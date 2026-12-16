@@ -100,5 +100,11 @@ export const studyLeave = {
         correct: 3,
         explanation: "180 days",
       },
+      {
+        question: 'During Study leave availed in India, an employee is eligible for __________',
+        options: ['Pay and DA', 'Pay and Da, Study allowance', 'Pay, DA, HRA', 'Pay, DA, HRA, Study allowance'],
+        correct: 2,
+        explanation: 'Pay, DA, HRA is the eligible for during Study leave availed in India, an employee.',
+    },
 ],
 }

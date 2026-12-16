@@ -32,6 +32,17 @@ or ₹1,40,000, whichever is higher.`,
                 correct: 2,
                 explanation: "2 years is the correct answer.",
               },
+              {
+                question: `Which of the following is NOT considered a break in service for the purpose of determining continuous employment for a substitute?`,
+                options: [
+                    "Unauthorized absence from duty",
+                    "Personal leave exceeding 30 days",
+                    "Any stoppage of work, regardless of the reason",
+                    "Medical treatment for injries sustained on duty under the Employees Compensation Act, 1923"
+                ],
+                correct: 3,
+                explanation: "Medical treatment for injries sustained on duty under the Employees Compensation Act, 1923",
+            },
         ]
     }
 }

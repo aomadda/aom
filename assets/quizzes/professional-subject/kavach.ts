@@ -622,5 +622,83 @@ export const kavachQuizzes = {
           correct: 2,
           explanation: "Movement authority is the correct answer.",
       },
+      {
+        question: `In KAVACH 4.0, what does the TSRMS component manage?`,
+        options: ['Total station revenue management', 'Train suspension and rolling mechanics', 'Temporary speed restriction', 'Time synchronization for rail maintenance staff'],
+        correct: 2,
+        explanation: `Answer is Temporary speed restriction.`,
+    },
+    {
+        question: `KAVACH is certified to what Safety Integrity Level (SIL), which is the highest order for railway signalling?`,
+        options: ['SIL 1', 'SIL 2', 'SIL 3', 'SIL 4'],
+        correct: 3,
+        explanation: `Answer is SIL 4.`,
+    },
+    {
+      question: `How does KAVACH handle the "SOS" functionality during the emergency situation?`,
+      options: ['It triggers emergency on all Kavach-equipped trains within a certain radio range', 'It sends a printed telegram to the nearest Station Master', 'It automatically ejects the Loco Pilot from the cab for safety', 'It activates high-intensity laser to alert the other trains'],
+      correct: 0,
+      explanation: `The correct answer is It triggers emergency on all Kavach-equipped trains within a certain radio range.`,
+  },
+  {
+      question: `In the context of KAVACH, what does the term "Cab Signalling" refer to?`,
+      options: ['Displaying signal aspects and speed limits directly on the DMI inside the locomotive', 'A series of hand signals used between the Loco Pilot and the Guard', 'Voice communication between the Loco Pilot and the Station Master via radio', 'The use of bright LEDs on the front of the locomotive to alert the other trains'],
+      correct: 0,
+      explanation: `The correct answer is Displaying signal aspects and speed limits directly on the DMI inside the locomotive.`,
+  },
+  {
+    question: `Which firm is listed among the Original Equipment Manufacturers (OEMs) of KAVACH?`,
+    options: ['HMT', 'Manganese Steels', 'Medha Servo Drives', 'Rafale'],
+    correct: 2,
+    explanation: `The correct answer is Medha Servo Drives. (Medha is one of the three core companies along with HBL and Kernex that co-developed the system with RDSO)`,
+},
+{
+    question: `What is a major technological enhancement introduced in KAVACH version 4.0 compared to version 3.2?`,
+    options: ['Using physical magnets instead of RFID tags', 'Complete removal of the brake interface unit to save weight', 'Transition to LTE-R based communication', 'The ability to run trains without any onboard computer'],
+    correct: 2,
+    explanation: `The correct answer is Transition to LTE-R based communication.`,
+},
+{
+  question: `In Kavach 4.0, what does the "TSRMS" component manage?`,
+  options: ['Total station revenue management', 'Train suspension & rolling mechanics', 'Temporary speed restrictions', 'Time synchronization for rail maintenance staff'],
+  correct: 2,
+  explanation: `The correct answer is Temporary speed restrictions.`,
+},
+{
+  question: `What is the function of the Network Monitoring System (NMS) in the Kavach ecosystem?`,
+  options: ['Centralized logging of all train movements, radio packets and fault messages', 'Making the Rake link', 'Monitoring the punctuality performance of the train', 'All of the above'],
+  correct: 0,
+  explanation: `The correct answer is Centralized logging of all train movements, radio packets and fault messages.`,
+},
+{
+  question: `Which Kavach operation mode allows a train to move at a restricted speed after it has acknowledged passing a signal at danger?`,
+  options: ['Post trip mode', 'Full supervision mode', 'Isolation mode', 'Shunting mode'],
+  correct: 0,
+  explanation: `The correct answer is Post trip mode.`,
+},
+{
+  question: `In the context of Kavach, what does the term "Cab Signalling" refer to?`,
+  options: ['Displaying signal aspects and speed limits directly on the DMI inise the locomotive', 'A series of hand signals used between the Loco pilot and the Train manager', 'Voice communication between the Loco Pilot and the Station Master via radio', 'Use of bright LEDs on the front of the locomotive to alert other train drivers'],
+  correct: 0,
+  explanation: `The correct answer is Displaying signal aspects and speed limits directly on the DMI inise the locomotive.`,
+},
+{
+  question: `Which of the following is not developed by CRIS?`,
+  options: ['ICMS', 'KAVACH', 'SATSANG', 'SFOORTI'],
+  correct: 1,
+  explanation: `KAVACH.`,
+},
+{
+  question: `Which of these is a "Non-Signalling" based feature of Kavach that works regardless of the interlocking system?`,
+  options: ['Displaying the current location in the passenger coach', 'Protection against train rollback', 'Enabling WIFI for passenger use', 'Alarm chain pulling'],
+  correct: 1,
+  explanation: `Protection against train rollback.`,
+},
+{
+  question: `The predecessor to Kavach, known as the Anti-Collision Device (ACD), faced limitations in multi-line territory primarily because it relied on which technology?`,
+  options: ['Steam-based communication signals', 'GPS for location determination', 'Optical cameras for track scanning', 'Fibre-optic cables exclusively'],
+  correct: 1,
+  explanation: `GPS for location determination.`,
+},
     ]
 }

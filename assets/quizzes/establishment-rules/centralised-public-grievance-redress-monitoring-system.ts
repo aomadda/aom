@@ -338,6 +338,12 @@ export const centralisedPublicGrievanceRedressMonitoringSystem = {
     correct: 1,
     explanation: "Grievance disposal – 21 days; Appeal filing – 30 days; Appeal disposal – 30 days",
   },
+  {
+    question: 'What is correct about CPGRAMS from the following options?',
+    options: ['It is an online platform for citizens to lodge their grievances to public authorities', 'It is a single portal connected to all the Ministries/Departments of Government of India and states', 'Its full form is Centralised Grievance Redressal and Monitoring System', 'All the above'],
+    correct: 3,
+    explanation: 'All the above is the correct answer.',
+},   
         ]
     }
 }

@@ -307,7 +307,19 @@ export const primaryUnits = {
           options: ["Both are deleted from all Railway expenditure classifications", "Both are used only for Revenue Expenditure", "Both are used in Works Expenditure but were deleted from the revised Revenue Expenditure classification", "Both represent salary-related expenditure"],
           correct: 2,
           explanation: "PU 05 (Stores Supplied from Stock) and PU 06 (Freight on Stores) continue in Works Expenditure classification. They were deleted from the revised Revenue Expenditure classification through ACS No. 125."
-        }
+        },
+        {
+          question: `Primary Unit for Children Education Allowance is ________`,
+          options: ['22', '23', '24', '25'],
+          correct: 3,
+          explanation: `The correct answer is 25.`,
+      },
+      {
+        question: 'Payments to contractors for the works done under maintenance are charged to _______',
+        options: ['PU 27', 'PU 32', 'PU 47', 'PU 52'],
+        correct: 1,
+        explanation: 'PU 32 is the programme under which the Payments to contractors for the works done under maintenance are charged to.',
+    },
       ]
       
 }

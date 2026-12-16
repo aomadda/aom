@@ -149,5 +149,11 @@ export const operatingStatistics = {
   correct: 3,
   explanation: 'Commodity is not a Primary Unit in operating statistics.',
 },
+{
+  question: `Tonne kilometer is a _______ unit`,
+  options: ['Primary unit', 'Secondary unit', 'Derived unit', 'Fundamental unit'],
+  correct: 3,
+  explanation: `The correct answer is Fundamental unit.`,
+},
 ],
 }

@@ -63,6 +63,24 @@ export const railwayAllowancesQuizzes = {
                 correct: 1,
                 explanation: "Half average pay or half pay.",
               },
+              {
+                question: 'How much Transport Allowance is paid to a railway employee with disability?',
+                options: ['The normal rate of TA', 'Double the normal rate of TA', 'Triple the normal rate of TA', 'None of the above'],
+                correct: 1,
+                explanation: 'Double the normal rate of TA is paid to a railway employee with disability.',
+            },
+            {
+              question: 'Railway servant is required to report to government any movable property transaction, if value of this transaction exceeds "X" amount. What is the value of "X" amount?',
+              options: ['One month basic pay', 'Two months basic pay', 'Three months basic pay', 'Four months basic pay'],
+              correct: 1,
+              explanation: 'Two months basic pay is the value of "X" amount.',
+          },
+          {
+            question: 'In case both the spouses are Governmen servants, Children Education Allowance is admissible to ______',
+            options: ['Both the spouses', 'Only the male spouse', 'Only the female spouse', 'Any one of the spouses'],
+            correct: 3,
+            explanation: 'Any one of the spouses is the correct answer.',
+        },   
         ]
     }
 }

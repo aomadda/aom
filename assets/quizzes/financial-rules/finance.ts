@@ -511,6 +511,124 @@ export const finance = {
         correct: 2,
         explanation: "Outlay is the correct answer.",
       },
+      {
+        question: `The expenses of Medical Department will be included in which Abstract of Account?`,
+        options: ['Abstract J', 'Abstract K', 'Abstract L', 'Abstract M'], 
+        correct: 0,
+        explanation: `The correct answer is Abstract J.
+        Abstract A = General Superintendence and Services
+        Abstract B = Repairs and Maintenance of Permanent Way and Works
+        Abstract C = Repairs and Maintenance of Motive Power
+        Abstract D = Repairs and Maintenance of Carriages and Wagons
+        Abstract E = Repairs and Maintenance of Plant and Equipment
+        Abstract F = Operating expenses - Rolling stock and equipment
+        Abstract G = Operating expenses - Traffic
+        Abstract H = Operating expenses - Fuel
+        Abstract J = Staff welfare and amentities
+        Abstract K = Miscellaneous working expenses
+        Abstract L = Provident fund, pension and other retirement benefits
+        Abstract M = Appropriation of funds
+        Abstract N = Suspenses
+        Abstract O = Government contribution for defined contribution pension scheme`,
+    },
+    {
+      question: 'What is the parameter that indicates the financial performance of a division?',
+      options: ['Revenue Expenditure', 'Plan head expenditure', 'Capital Expenditure', 'Performance Efficency Index'],
+      correct: 3,
+      explanation: 'Performance Efficency Index is the parameter that indicates the financial performance of a division.',
+  },
+  {
+    question: 'Lower Operating Ratio indicates _______',
+    options: ['Efficient working', 'Poor working', 'No loss no profit', 'None of the above'],
+    correct: 0,
+    explanation: 'Efficient working is the Lower Operating Ratio indicates.',
+},
+{
+  question: 'Irrespective of the purpose for which the land is taken up permanently, the acquisition cost of land is booked to ______',
+  options: ['Capital', 'DF', 'DRF', 'Revenue'],
+  correct: 0,
+  explanation: 'Capital is the correct answer.',
+},
+{
+  question: 'In exercise of their financial powers, the sanctioning authorities must follow the principles of ______',
+  options: ['The expenditure should not be more than required', 'Every employee should exercise the same vigilance as a person of ordinary prudence would exercise for his own money', 'No authority should sanction expenditure for its own advantage', 'All the above'],
+  correct: 3,
+  explanation: 'All the above is the correct answer.',
+},
+
+{
+  question: 'What is NOT correct about "Charged Expenditure"?',
+  options: ['It is voted by Parliament', 'The salary, allowance and pension are charged expenditure', 'It is also known as non-votable expenditure', 'The expenditure is "Charged" on the Consolidated Fund of India'],
+  correct: 0,
+  explanation: 'It is voted by Parliament is the correct answer.',
+},
+{
+  question: 'As per Indian Railway Finance Code for Engineering Department, which of the following works is generally carried out with non-Railway sources of funding?',
+  options: ['Down payment of work', 'Deposit work', 'Zonal contract', 'None of the above'],
+  correct: 1,
+  explanation: 'Deposit work is the correct answer.',
+},
+{
+  question: 'The Appropriate Authority has the right to retire a Government Servant under Rule FR 56(i). It is ______',
+  options: ['A minor penalty', 'A major penalty', 'It can be a minor or major penalty', 'It is not a penalty at all'],
+  correct: 3,
+  explanation: 'It is not a penalty at all is the correct answer.',
+},
+{
+  question : 'Which of these is the major source of funding for Rolling stock in Indian Railways?',
+  options : [
+      'IRFC',
+      'Own internal resources',
+      'Borrowings',
+      'None of the above'
+  ],
+  correct: 0,
+  explanation: 'IRFC is the correct answer.',
+},
+{
+  question : 'What is the parameter that indicates the financial performance of a Zonal railway?',
+  options : [
+      'Earning ratio',
+      'Operating ratio',
+      'Performance efficiency index',
+      'Revenue to expenditure ratio'
+  ],
+  correct: 1,
+  explanation: 'Operating ratio is the correct answer.',
+},
+{
+  question : 'Creation or extension of work charged post can be done only from _______',
+  options : [
+      'EBR',
+      'PPP',
+      'Surplus funds',
+      'Specific provision in the sanctioned estimate'
+  ],
+  correct: 3,
+  explanation: 'Specific provision in the sanctioned estimate is the correct answer.',
+},
+{
+  question: `________ is the practice of comparing business processes and performance metrics to industry bests and best practices from other companies. Dimensions typically measured are Quality, Time and Cost. In Indian Railways, this practice is widely used in Man Power Planning by comparing the best practices and performance metrics followed by different Railways & Production Units on various fields.`,
+  options: [
+      "Benchmarking",
+      "Six Sigma",
+      "Kaizen",
+      "Lean Manufacturing",
+  ],
+  correct: 0,
+  explanation: "Benchmarking",
+},
+{
+  question: `What is the name of the analysis, which is a method of classifying inventory items based on their criticality, viz. Vital, Essential, and Desirable, based on their impact on operations and the consequences of stock outs?`,
+  options: [
+      "HHL analysis",
+      "ABC analysis",
+      "VED analysis",
+      "None of the above",
+  ],
+  correct: 2,
+  explanation: "VED analysis",
+},
   
 ],
 }

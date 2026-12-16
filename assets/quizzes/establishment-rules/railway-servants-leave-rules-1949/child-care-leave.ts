@@ -28,5 +28,11 @@ export const childCareLeave = {
         correct: 3,
         explanation: "For single female Government servants, the CCL may be granted for four spells in a calendar year.",
       },
+      {
+        question: 'What is upper limit of Child Care Leave(CCL) for Railway servants?',
+        options: ['365 days', '450 days', '540 days', '730 days'],
+        correct: 3,
+        explanation: '730 days is the upper limit of Child Care Leave(CCL) for Railway servants.',
+    },
 ],
 }

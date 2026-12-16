@@ -131,6 +131,24 @@ export const overDimensionalConsignment = {
   correct: 2,
   explanation: 'Railways should give permission for movement of Over Dimensional Consignment (ODC) through Railway Level crossing if requisite fee is paid by the party in time within D + 7 days.',
 },
+{
+  question: `A consignment has a gross clearance of 23 cm from minimum fixed structure profile. What will be its ODC class?`,
+  options: ['Class A', 'Class B', 'Class C', 'Not permitted as ODC'],
+  correct: 0,
+  explanation: `The correct answer is Class A.`,
+},
+{
+  question: `What is the gross clearance of "B" class ODC?`,
+  options: ['Less than 6 inches', '6 inches or more but less than 9 inches', '9 inches or more', 'None of the above'], 
+  correct:1,
+  explanation: `The correct answer is 6 inches or more but less than 9 inches.`,
+},
+{
+  question: `C class ODC shall be moved during ________`,
+  options: ['Day light hours', 'Night hours', 'All hours', 'None of these'],
+  correct: 1,
+  explanation: `The correct answer is Day light hours.`,
+},
 
 ],
 }

@@ -195,6 +195,48 @@ export const railwayStatisticsQuizzes = {
                 correct: 0,
                 explanation: `The correct answer is Coal.`,
             },
+            {
+                question: `The Originating Loading (Revenue) in million tonnes of Indian Railways in 2025-26 is _______`,
+                options: ['1617.3', '1670', '1725.8', '1785.3'],
+                correct: 1,
+                explanation: `The correct answer is 1670.`,
+            },
+            {
+                question: `The rate of return on capital (in %) of Indian Railways for the year 2024-25 is _______`,
+                options: ['0.29', '0.35', '0.44', '0.70'],
+                correct: 0,
+                explanation: `The correct answer is 0.29.`,
+            },
+            {
+                question: `The electrified Broad Gauge route on Indian Railway (including DFCCIL) as on 31.03.2026 is ________ km.`,
+                options: ['65,510 km', '67,230 km', '68,439 km', '69,873 km'],
+                correct: 3,
+                explanation: `The correct answer is 69,873 km.`,
+            },
+            {
+                question: `The Freight Yield per Nett Tonne Kiometer (in paise) of Indian Railway for 2024-25 was ________`,
+                options: ['170.31', '173.34', '175.31', '178.34'],
+                correct: 1,
+                explanation: `The correct answer is 173.34.`,
+            },
+            {
+                question: `The total originating passengers (in millions) of Indian Railways in 2024-25 was ________`,
+                options: ['6,905', '7,115', '7,225', '7,293'],
+                correct: 3,
+                explanation: `The correct answer is 7,293.`,
+            },
+            {
+                question: `The average speed of goods train (BG) in kmph for all traction of Indian Railways in 2024-25 was ________`,
+                options: ['23.4', '24.5', '25', '25.3'],
+                correct: 0,
+                explanation: `The correct answer is 23.4.`,
+            },
+            {
+                question: `The Operating Ratio with subsidy of Indian Railways for the year 2024-25 was ________`,
+                options: ['81.70%', '83.5%', '85.35%', '87.25%'],
+                correct: 0,
+                explanation: `The correct answer is 81.70%.`,
+            },
         ]
     }
 }

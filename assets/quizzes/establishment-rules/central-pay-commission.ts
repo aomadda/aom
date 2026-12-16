@@ -41,5 +41,41 @@ export const centralPayCommission = {
     correct: 3,
     explanation: "675/- PM is the correct answer.",
   },
+  {
+    question: 'The rate of Travelling Allowance (as daily allowance) admissible to officers of Level 14 and above in 7th CPC, is presently.',
+    options: ['1200/-', '1500/-', '1800/-', '2100/-'],
+    correct: 1,
+    explanation: '1500/- is the rate of Travelling Allowance (as daily allowance) admissible to officers of Level 14 and above in 7th CPC.',
+},
+
+
+{
+    question: 'What is the maximum amount of Death Cum Retirement Gratuity (DCRG) payable as per 7th CPC? ',
+    options: ['15 lakhs', '20 lakhs', '25 lakhs', '30 lakhs'],
+    correct: 2,
+    explanation: '25 lakhs is the maximum amount of Death Cum Retirement Gratuity (DCRG) payable as per 7th CPC.',
+},
+{
+  question : 'When was 1st July introduced as the uniform date of annual increment of wages for Railway employees?',
+  options : [
+      'After fourth CPC',
+      'After fifth CP',
+      'After sixth CP',
+      'After seventh CP',
+  ],
+  correct: 2,
+  explanation: 'After sixth CP is the correct answer.',
+},
+{
+  question : 'What is the maximum family pension granted by 7th CPC?',
+  options : [
+      '55,000/-',
+      '60,000/-',
+      '69,000/-',
+      '75,000/-',
+  ],
+  correct: 3,
+  explanation: '75,000/- is the correct answer.',
+},
 ],
 }

@@ -109,5 +109,48 @@ export const preferentialTrafficOrder = {
   correct: 2,
   explanation: 'Imported coal traffic when sponsored by consignors or coal importers is transported under priority C.',
 },
+{
+  question: `Military traffic, when sponsered by MILRAIL and approved by Railway Board, comes under _______`,
+  options: ['Priority A', 'Priority B', 'Priority C', 'None of the above'],
+  correct: 0,
+  explanation: `The correct answer is Priority A.`,
+},
+{
+  question: `Transportation of coal for power houses is categorized under which category under priority schedule?`,
+  options: ['Priority A', 'Priority B', 'Priority C', 'Priority D'],
+  correct: 2,
+  explanation: `The correct answer is Priority C.`,
+},
+{
+  question: `Which of the following commodities has the highest classification rate?`,
+  options: ['Cement', 'Coal', 'Fertilizers', 'POL'],
+  correct: 3,
+  explanation: `The correct answer is POL.`,
+},
+{
+  question: `According to the Preferential Traffic Order, levy sugar for PDS sponsored by FCI is under ________ priority?`,
+  options: ['A', 'B', 'C', 'D'],
+  correct: 1,
+  explanation: `The correct answer is B.`,
+},
+{
+  question: `(A) Monday and Thursday will be the nomitated two days for according higher priority to traffic covered under the Premium Indent Scheme.
+  (B) Any traffic can be accorded preferential loading and movement under a higher priority under special orders issued by the Ministry of Railways (Railway Board)`,
+  options: ['A is correct', 'B is correct', 'Both A and B are correct', 'Both A and B are incorrect'],
+  correct: 1,
+  explanation: `The correct answer is B is correct.`,
+},
+{
+  question: `What is the priority of cement traffic under the Preferential Traffic Order?`,
+  options: ['A', 'B', 'C', 'D'],
+  correct: 3,
+  explanation: `The correct answer is D.`,
+},
+{
+  question: `According to the Preferential Traffic Order, who is the Accepting authority for programmed traffic of Fertilizer under Priority C?`,
+  options: ['Ministry of Railways', 'Ministry of Fertilzers', 'Zonal Railways', 'None of the above'],
+  correct: 2,
+  explanation: `The correct answer is Zonal Railways.`,
+},
 ],
 }

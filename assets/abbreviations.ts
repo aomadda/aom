@@ -3788,6 +3788,10 @@ type AbbreviationItem = {
         explanation: "Kavach",
         reference: "--"
       },
+      { acronym: "UHPFRC", fullForm: "Ultra High Performance Fibre Reinforced Concrete",
+        explanation: "",
+        reference: "--"
+      },
       { acronym: "ULIP", fullForm: "Unified Logistics Interface Platform",
         explanation: "Will be added later",
         reference: "--"

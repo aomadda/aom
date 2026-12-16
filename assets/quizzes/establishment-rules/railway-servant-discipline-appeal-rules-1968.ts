@@ -763,6 +763,125 @@ export const railwayServantDisciplineAppealRules1968 = {
             correct: 1,
             explanation: "When a disciplinary proceeding is contemplated or pending.",
           },
+          {
+            question: 'What amount is given as Subsistence Allowance?',
+            options: ['25% of last pay drawn', '50% of last pay drawn', '75% of last pay drawn', '100% of last pay drawn'],
+            correct: 1,
+            explanation: '50% of last pay drawn is given as Subsistence Allowance.',
+        },
+        {
+          question: 'Which standard form is used for deedmed suspension of a Railway servant?',
+          options: ['SF - 1', 'SF - 2', 'SF - 3', 'SF - 4'],
+          correct: 1,
+          explanation: 'SF - 2 is used for deedmed suspension of a Railway servant.',
+      },
+      {
+        question: 'Who is the custodian of listed documents in a departmental enquiry?',
+        options: ['Defence Assistant', 'Inquiry Officer', 'Presenting Officer', 'None of the above'],
+        correct: 2,
+        explanation: 'Presenting Officer is the custodian of listed documents in a departmental enquiry.',
+    },
+    {
+      question: 'Which authority is empowered to order for cut in pension of retired railway servant under DAR proceedings?',
+      options: ['Chairman of the Board', 'GM', 'PCPO', 'President of India'],
+      correct: 3,
+      explanation: 'President of India is the authority empowered to order for cut in pension of retired railway servant under DAR proceedings.',
+  },
+  {
+    question: 'There is a provision to give the document related to disciplinary proceedings to the employee in which language?',
+    options: ['Hindi', 'English', 'Both', 'Hindi or English in the language the employee prefers'],
+    correct: 3,
+    explanation: 'Hindi or English in the language the employee prefers is the language in which there is a provision to give the document related to disciplinary proceedings to the employee.',
+},
+{
+  question: 'In reference to Discipline & Appeal Rules 1968, inquiry is NOT mandatory under Rule _______',
+  options: ['Rule 10', 'Rule 11(i)', 'Rule 12(ii)', 'Rule 14(ii)'],
+  correct: 3,
+  explanation: 'Rule 14(ii) is the rule under which inquiry is NOT mandatory in the Discipline & Appeal Rules 1968.',
+},
+{
+  question: 'Which one of the following is NOT a penalty under Railway Servants Discipline & Appeal Rules 1968?',
+  options: ['Suspension', 'Censure', 'Privilege pass cut', 'Reduction to lower grade'],
+  correct: 0,
+  explanation: 'Suspension is NOT a penalty under Railway Servants Discipline & Appeal Rules 1968.',
+},
+{
+  question: 'In case of minor penalty charge sheet also, an inquiry is required to be held before imposing the punishment, if the penalty proposed is ______',
+  options: ['Is not accepted by the employee', 'Is likely to adversely affect the pension of the employee', 'Is for withholding increments of pay for a period of three years', 'Is for recovery of any amount from his pay'],
+  correct: 1,
+  explanation: 'Is likely to adversely affect the pension of the employee is the condition for which an inquiry is required to be held before imposing the punishment in case of minor penalty charge sheet.',
+},
+{
+  question: 'As per which rule of "The Railway Servants (Discipline & Appeal) Rules, 1968", the Disciplinary Authority may consider to impose a penalty without issuing a formal charge sheet?',
+  options: ['Rule 12', 'Rule 13', 'Rule 14', 'Rule 15'],
+  correct: 2,
+  explanation: 'Rule 14 is the correct answer.',
+},
+{
+  question : 'Which Rule of Railway servants (Discipline & Appeal) Rules, 1968, deals with the period of limitation and appeals',
+  options : [
+      'Rule 20',
+      'Rule 21',
+      'Rule 22',
+      'Rule 23',
+  ],
+  correct: 0,
+  explanation: 'Rule 20',
+},
+{
+  question : 'Which Rule of Railway servants (Discipline & Appeal) Rules, 1968, communicates the procedure for imposing Minor penalties',
+  options : [
+      'Rule 10',
+      'Rule 11',
+      'Rule 12',
+      'Rule 13',
+  ],
+  correct: 1,
+  explanation: 'Rule 11 is the correct answer.',
+},
+{
+  question : 'A detailed procedure under Rule 21 of Railway servants (Discipline & Appeal) Rules, 1968, has been communicated to the Railway Servants about the "Instructions for the submission, Receipt and Transmission of petitions to the Presdient of India". Which of the following contains such procedure?',
+  options : [
+      'Appendix-I of IREC, Volume-I',
+      'Appendix-II of IREC, Volume-I',
+      'Appendix-II of IREC, Volume-I',
+      'Appendix-II of IREC, Volume-II',
+  ],
+  correct: 1,
+  explanation: 'Appendix-II of IREC, Volume-I',
+},{
+  question : 'Deputy Chief Mechanical Engineer, who comes under the control of Chief Workshop Engineer, has issued a major penalty charge sheet to a Group C railway servant. During the course of the inquiry, the charged employee has raised bias against the Inquiry Officer. Who among the following can dispose of the representation of the charged employee raising bias against the Inquiry Officer under Rule 21 of Railway servants (Discipline & Appeal) Rules, 1968?',
+  options : [
+      'Deputy Chief Mechanical Engineer, being the Disicplinary Authority',
+      'Chief Workshop Engineer, being the Appellate Authority',
+      'Principal Chief Mechanical Engineer, being the Revising Authority',
+      'None of the above'
+  ],
+  correct: 2,
+  explanation: 'Principal Chief Mechanical Engineer, being the Revising Authority is the correct answer.',
+},
+{
+  question : 'An order of an interlocutory nature or of the nature of step-in-aid of the final disposal of a disciplinary proceeding other than an order of suspension, has been passed. Which of the following is true about the above.',
+  options : [
+      'No appeal lies against such order',
+      'Appeal can be made against such order',
+      'Such order cannot be passed',
+      'None of the above'
+  ],
+  correct: 0,
+  explanation: 'No appeal lies against such order is the correct answer.',
+},
+{
+  question : 'A Railway servant who has been found involved in supporting a terroris organization and acting against the security of a state can be dismissed from the service. Under which of the following Rules of Railway Servants (Discipline & Appeal) Rules, 1968, the punishment can be imposed?',
+  options : [
+      'Rule 14(i)',
+      'Rule 14(ii)',
+      'Rule 14(iii)',
+      'None of the above',
+  ],
+  correct: 2,
+  explanation: 'Rule 14(iii)',
+},
           
           
 

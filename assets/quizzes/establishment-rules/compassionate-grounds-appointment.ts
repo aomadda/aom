@@ -311,6 +311,12 @@ question:
             correct: 0,
             explanation: "Posted in the same grade is the correct answer.",
           },
+          {
+            question: 'What are the circumstances in which compassionate appointments may be made?',
+            options: ['When Railway servants lose their lives in the course of duty', 'When Railway employees become crippled while in service', 'When an employee\'s wherabouts are not knwon for seven years and settlement dues are not paid on this account', 'All the above'],
+            correct: 3,
+            explanation: 'All the above is the correct answer.',
+        },
           
           
         ],

@@ -15,6 +15,12 @@ export const permanentNegotiatingMachineryQuizzes = {
                 correct: 3,
                 explanation: "The Permanent Negotiating Machinery (PNM) for Indian Railways was established on January 1, 1952. It was established in the year 1951 by V.V. Giri to maintain contact with organized labor, facilitate collective bargaining, and disputes between the Railway Administration and workers through a three-tier structure.",
               },
+              {
+                question: 'Name the forum in Indian Railways for resolving the disputes and differences arising between the administration and the employees?',
+                options: ['PNM', 'PREM', 'JCM', 'CAT'],
+                correct: 0,
+                explanation: 'PNM is the forum in Indian Railways for resolving the disputes and differences arising between the administration and the employees.',
+            },
         ]
     }
 }

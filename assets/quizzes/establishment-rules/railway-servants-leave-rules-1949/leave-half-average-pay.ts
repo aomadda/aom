@@ -49,5 +49,11 @@ export const leaveHalfAveragePay = {
         correct: 0,
         explanation: "10 days is the correct answer.",
       },
+      {
+        question: 'How many days of LHAP can be accumulated to a Railway Employee in his whole service?',
+        options: ['300 days', '400 days', '450 days', 'Unlimited'],
+        correct: 3,
+        explanation: 'Unlimited days of LHAP can be accumulated to a Railway Employee in his whole service.',
+    },
 ],
 }

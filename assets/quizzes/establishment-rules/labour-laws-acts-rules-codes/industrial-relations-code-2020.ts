@@ -68,6 +68,12 @@ export const industrialRelationsCode2020 = {
       correct: 3,
       explanation: "50% or more",
       },
+      {
+        question: `What is the minimum number of women workers who should be ordinarily working in an establishment for it to mandatorily have a creche, in tune with the Factories Act, 1948?`,
+        options: ['10', '20', '30', '40'], 
+        correct: 2,
+        explanation: `The correct answer is 30.`,
+    },
   
 ],
 }

@@ -37,6 +37,12 @@ export const stationWorkingRules = {
     correct: 0,
     explanation: 'Appendix A of the Station Working Rules deals with Working of Level Crossing Gates.',
 },
+{
+    question: `Appendix "E" of Station Working Rules contains ________`,
+    options: ['Working of level crossing gates', 'List of essential equipments provided at stations', 'Anti collision device, TPWS, TCAS', 'Working of DK Station, Halts, IBH, Outlying sidings'],
+    correct: 1,
+    explanation: `The correct answer is List of essential equipments provided at stations.`,
+},
   
   
 ],

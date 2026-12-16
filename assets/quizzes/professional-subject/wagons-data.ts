@@ -105,6 +105,194 @@ export const wagonsData = {
   correct: 2,
   explanation: `The correct answer is 48 wagons.`,
 },
+{
+  question: `Designed Tare weight of BOST wagon is _______`,
+  options: ['22.9 tonnes', '23.2 tonnes', '25.5 tonnes', '27.9 tonnes'],
+  correct: 2,
+  explanation: `The correct answer is 25.5 tonnes.`,
+},
+{
+  question: `The standard rake size of NMG is _______`,
+  options: ['22 wagons', '24 wagons', '25 wagons', '26 wagons'],
+  correct: 2,
+  explanation: `The correct answer is 25 wagons.`,
+},
+{
+  question: `The standard rake size of BFNS is _______`,
+  options: ['42 wagons', '43 wagons', '44 wagons', '45 wagons'],
+  correct: 1,
+  explanation: `The correct answer is 43 wagons.`,
+},
+{
+  question: `The standard rake size of BOBYN is _______`,
+  options: ['52 wagons', '53 wagons', '54 wagons', '55 wagons'],
+  correct: 1,
+  explanation: `The correct answer is 53 wagons.`,
+},
+{
+  question: `The wheel arrangement in the WAG 12B locomotives is _______`,
+  options: ['CO-CO + CO-CO', 'BO-BO + BO-BO', 'RO-RO + CO-CO', 'RO-RO + RO-RO'],
+  correct: 1,
+  explanation: `The correct answer is BO-BO + BO-BO.`,
+},
+{
+  question: `The standard rake size of BOXH is _______`,
+  options: ['58', '59', '60', '61'],
+  correct: 1,
+  explanation: `The correct answer is 59.`,
+},
+{
+  question: `What is the loading tolerance for BCNHL wagon?`,
+  options: ['0.5 ton', '1 ton', '1.5 ton', '2 ton'],
+  correct: 0,
+  explanation: `The correct answer is 0.5 ton.`,
+},
+{
+  question: `The maximum gross load of BOXNS wagons may be _______`,
+  options: ['90 tonnes', '100 tonnes', '110 tonnes', '120 tonnes'],
+  correct: 1,
+  explanation: `The correct answer is 100 tonnes.`,
+},
+{
+  question: `The target time for turning out ARMV from the sounding of the siren is ________ minutes.`,
+  options: ['10', '15', '20', '25'],
+  correct: 2,
+  explanation: `The correct answer is 20 minutes.`,
+},
+{
+  question: `Which of the following is a hopper type wagon?`,
+  options: ['BOBRN', 'BOBYN', 'BCBFG', 'All of the above'],
+  correct: 3,
+  explanation: `The correct answer is All of the above.`,
+},
+{
+  question: `Which of the following is a hopper type wagon?`,
+  options: ['BOBRN', 'BOBYN', 'BCBFG', 'All of the above'],
+  correct: 3,
+  explanation: `The correct answer is All of the above.`,
+},
+{
+  question: `Second class charir car is denoted by code ________`,
+  options: ['WGACCW', 'WGACCN', 'WGSCZ', 'WGACCZ'],
+  correct: 1,
+  explanation: `The correct answer is 2CC.`,
+},
+{
+  question: `Tare weight of Railway wagons is _______`,
+  options: ['Weight of wagon in empty condition', 'Weight of wagon in loaded condition', 'Weight of consignment loaded in wagon', 'None of the above'],
+  correct: 0,
+  explanation: `The correct answer is Weight of wagon in empty condition.`,
+},
+{
+  question: `Minimum number of wagons in a half rake will be ________ for BOXN group permitted under Automatic Rebate scheme for traffic loaded in traditional empty flow direction.`,
+  options: ['26', '27', '28', '29'],
+  correct: 3,
+  explanation: `The correct answer is 29.`,
+},
+{
+  question: `Which stock is used for loading of parcel traffic as deemed VP?`,
+  options: ['NMG', 'BCN', 'BOST', 'VPU'],
+  correct: 1,
+  explanation: `The correct answer is BCN.`,
+},
+{
+  question: `How many TEUs are carried in a fully loaded double stack container rake?`,
+  options: ['140', '160', '180', '200'],
+  correct: 2,
+  explanation: `The correct answer is 180.`,
+},
+{
+  question: `In the new 11 digit numbering system, the numeric code for BTPN wagons is _______`,
+  options: ['10', '20', '30', '40'],
+  correct: 3,
+  explanation: `In the new 11 digit numbering system, the numeric code for BTPN wagons is 40.`,
+},
+{
+  question: `In 11 digit numbering of wagons, BCN wagons number starts with _______`,
+  options: ['1', '2', '3', '4'],
+  correct: 2,
+  explanation: `In 11 digit numbering of wagons, BCN wagons number starts with 3.`,
+},
+{
+  question: `In Goods train, the brakes of atleast ________ wagons should be in working condition in front of brake van.`,
+  options: ['4', '5', '6', '7'],
+  correct: 0,
+  explanation: `4.`,
+},
+{
+  question: `In 11 digit numbering of wagons, BOBYN wagons number starts with ________`,
+  options: ['6', '7', '8', '9'],
+  correct: 1,
+  explanation: `7.`,
+},
+{
+  question: `While doing wagon census, the 5th digit of a 11 digit wagon is not visible. Find the missing digit if the number is 3114___211207.`,
+  options: ['1', '2', '3', '4'],
+  correct: 1,
+  explanation: `2.`,
+},
+{
+  question: `If the first two digits of a wagon in 11 digits is 86, it denotes that the wagon is a ________`,
+  options: ['BOXN', 'BVZC', 'BVZI', 'BOXNHS'],
+  correct: 2,
+  explanation: `BVZI.`,
+},
+{
+  question: `While doing wagon census, the last digit of a 11 digit wagon is not visible. Find the missing digit if the number is 3114221120___`,
+  options: ['5', '6', '7', '8'],
+  correct: 2,
+  explanation: `7.
+  3114221120___
+  1. Add the digits at odd places, 3+1+2+1+2 = 9.
+  2. Add the digits at the even place, 1+4+21+0 = 8.
+  3. Multiply the sum of step 2 with 3, 8*3 = 24.
+  4. Add the sum of step 1 and step 3, 9+24 = 33.
+  5. Find the next multiple of step 4, = 40.
+  6. Find the check digit, Step 5 - Step 4 = 40 - 33 = 7.`,
+},
+{
+  question: `As per the new wagon numbering scheme, what is indicated by the first two digits?`,
+  options: ['Owning railway', 'Wagon type', 'Year of manufacturing', 'Check digit'],
+  correct: 1,
+  explanation: `Wagon type.`,
+},
+{
+  question: `Which form is issued by the TXR staff to report fit wagons?`,
+  options: ['RS-15', 'RS-16', 'RS-17', 'RS-18'],
+  correct: 2,
+  explanation: `RS-17.`,
+},
+{
+  question: `Which form is issued by the TXR staff to report sick wagons?`,
+  options: ['RS-15', 'RS-16', 'RS-17', 'RS-18'],
+  correct: 1,
+  explanation: `RS-16.`,
+},
+{
+  question: `What is indicated by 7th to 10th digit in 11 digit wagon numbering scheme followed in Indian Railways?`,
+  options: ['Wagon Type', 'Owning railway', 'Year of manufacture', 'Individual wagon number'],
+  correct: 3,
+  explanation: `Individual wagon number.`,
+},
+{
+  question: `Under General Purpose Wagon Investment Scheme (GPWIS), which of the following is General Purpose Wagon?`,
+  options: ['BCFCM', 'BCNAHSM2', 'BOXN', 'BLSSA'],
+  correct: 2,
+  explanation: `BOXN.`,
+},
+{
+  question: `In which of the following wagons, Automobile traffic cannot be moved?`,
+  options: ['BCCNM', 'BCCNR', 'BCACM', 'NMG'],
+  correct: 0,
+  explanation: `BCCNM.`,
+},
+
+{
+  question: `What is the minimum composition of Mini Rakes?`,
+  options: ['20 wagons', '23 wagons', '27 wagons', '30 wagons'],
+  correct: 0,
+  explanation: `20 wagons.`,
+},
   
   
 ],

@@ -445,5 +445,146 @@ export const gatiShaktiCargoTerminal = {
   correct: 2,
   explanation: `The correct answer is The terminal can only be developed in private land.`,
 },
+{
+  question: `(A) For the matters pertaining to GCTs, DRM of the concerned division shall be the nodal officer for allissues regarding setting up and/or operation of a GCT.
+  (B) During approval and construction stage for setting up a new GCT, Sr. DCM shall be the co-ordinating officer, and after commissioning of the GCT, Sr.DOM shall be the co-ordinating officer.`,
+  options: ['(A) only', '(B) only', '(A) and (B) are correct', '(A) and (B) are incorrect'],
+  correct: 0,
+  explanation: `Answer is (A) only.`,
+},
+{
+  question: `Under what condition is a GCTO entitled to a 10% freight discount as reimbursement for capital costs?`,
+  options: ['If the GCTO opts to bear the cost of CUF normally borne by Railways', 'If the GCT is located entirely on non-railway land', 'If they handle more than 2 million tonnes of cargo annually', 'If the GCTO provides their own rolling stock for all operators'],
+  correct: 0,
+  explanation: `Answer is If the GCTO opts to bear the cost of CUF normally borne by Railways.`,
+},
+{
+  question: `In case of theft of any railway asset on non-railway land or railway land leased/licensed to GCTO, the maintenace of which is with Railway, the cost of such restoration work shall be borne by ________`,
+  options: ['GCTO', 'Railway', 'Both GCTO and Railway', 'None of the above'],
+  correct: 0,
+  explanation: `Answer is GCTO.`,
+},
+{
+  question: `(A) All GCTs planning to deal with outward cargo shall have a provision of EIMWB at a suitable location inside the terminal.
+  (B) If a GCT without an EIMWB plans to start loading, shall make arrangement for provision of an EIMWB as per the provisions of the policy. DRM in consultation with CFTM may permit loading at a GCT by nominating an alternative Railway Weighbridge for a period upto 6 months.
+  Which of the following statements is correct?`,
+  options: ['Statement A is correct', 'Statement B is correct', 'Both statements are correct', 'Both statements are incorrect'],
+  correct: 3,
+  explanation: `The correct answer is Both statements are correct.`,
+},
+{
+  question: `For a GCT to be set up on Railway land, what is the minimum required experience for the applicant?`,
+  options: ['No prior experience is required if the net worth is high enough', 'One year in any business sector', 'Two years in manufacturing, transportation or logistics', 'Five years in engineering and construction industry'],
+  correct: 2,
+  explanation: `The correct answer is Two years in manufacturing, transportation or logistics.`,
+},
+
+{
+  question: `As per the Gati Shakti Multi Modal Cargo Terminal Policy 2026-
+  (A) For the purpose of mandatory testing of EIMWB, test-wagons shall be provided by Railway on payment of Haulage charges. These haulage charges shall be levied for the actual distance travelled or 100 km, whichever is less.
+  (B) In cases where there is more than one weighbridge located within a GCT, the Hualage charges as above shall be levied for the "first weighbridge" and shall be levied at 25% of the charges for the "first weighbridge" for other weighbridges inside the GCT`,
+  options: ['Statement A is correct', 'Statement B is correct', 'Both statements are correct', 'Both statements are incorrect'],
+  correct: 2,
+  explanation: `The correct answer is Both statements are correct.`,
+},
+{
+  question: `In case of dispute arising in the interpretation of the GCT policy, the decision of ________ will be final and binding`,
+  options: ['PCOM of the Zonal railway', 'PCCM of the Zonal railway', 'DRM of the concerned Division', 'Sr.DOM of the concerned Division'],
+  correct: 2,
+  explanation: `The correct answer is DRM of the concerned Division.`,
+},
+{
+  question: `As per the Gati Shakti Multi Modal Cargo Terminal Policy 2026
+  (A) When any rake is stabled on Indian Railway network for want of acceptance by a GCT or fo reasons attributed to GCTO, stabling charges will be levied.
+  (B) The cost of electricity/diesel consumed by Railway locomotives shall be borne by Railway.`,
+  options: ['Only A is correct', 'Only B is correct', 'Both A and B are correct', 'Both A and B are incorrect'],
+  correct: 2,
+  explanation: `The correct answer is Both A and B are correct.`,
+},
+{
+  question: `According to the Civil Engineering Standards in Annexure - B, what is the minimum rail weight recommended for developing new GCTs?`,
+  options: ['52 kg/m', '54 kg/m', '56 kg/m', '58 kg/m'],
+  correct: 0,
+  explanation: `The correct answer is 52 kg/m.`,
+},
+{
+  question: `Which official serves as the coordinating officer during the approval and construction phases of a new Gati Shakti Multi Modal Cargo Terminal (GCT)?`,
+  options: ['DRM', 'GM', 'Sr.DCM', 'Sr.DOM'],
+  correct: 3,
+  explanation: `The correct answer is Sr.DOM.`,
+},
+{
+  question: `In the context of GCTs, what does the term "Take-off point" specifically refer to?`,
+  options: ['The boundary between Railway land and private land', 'The location of the terminals first loading wharf', 'The stock rail joint of last point and crossing at the serving station', 'The exact spot where a truck enters the terminal'],
+  correct: 2,
+  explanation: `The correct answer is The stock rail joint of last point and crossing at the serving station.`,
+},
+{
+  question: `If a joint venture (JV) or Consortium receives approval for a GCT, what must it do before signing the agreement?`,
+  options: ['Convert into a legal entity such as a Firm, Company or LLP', 'Appoint a new lead member with at least ten years of experience', 'Provide a bank guarantee for 100% of the project cost', 'Submit the PAN cards of all individual partners of consortium'],
+  correct: 0,
+  explanation: `The correct answer is Convert into a legal entity such as a Firm, Company or LLP.`,
+},
+{
+  question: `To migrate an existing Cargo Terminal to the GCT 2026 policy, what condition must the applicant meet regarding legal disputes?`,
+  options: ['The applicant must pay a legal settlement fee to the Zonal railway General Manager', 'Only cases involving claims higher than 10% of the terminal value must be settled', 'Court case may remain active if they are filed in the High court of supreme court', 'All pending arbitration cases and court cases related to the terminal must be withdrawn'],
+  correct: 3,
+  explanation: `The correct answer is All pending arbitration cases and court cases related to the terminal must be withdrawn.`,
+},
+{
+  question: `In case of Gati Shakti Cargo Terminal (GCT) on non-railway land, who is responsible for the maintenance of common user traffic facilities at the station?`,
+  options: ['GCTO', 'Railway', 'Both GCTO and Railway', 'None of the above'],
+  correct: 1,
+  explanation: `Railway.`,
+},
+{
+  question: `In case of Gati Shakti Cargo Terminal (GCT) on non-railway land, who is responsible for maintenance of Common user traffic facilities at the station?`,
+  options: ['GCTO', 'GCTO & Railway', 'Railway', 'None of the above'],
+  correct: 2,
+  explanation: `Railway.`,
+},
+{
+  question: `To whom should the request be submitted by existing Sidings/Terminals to migrate to the "Gati Shakti Multi-Modal Cargo Terminal (GCT) Policy"?`,
+  options: ['Division', 'Zone', 'Railway Board', 'None of the above'],
+  correct: 0,
+  explanation: `Division.`,
+},
+{
+  question: `Maintenance and operation of assets of common user traffic facility created at the serving station at the cost of the Gati Shakti Cargo Terminal Operator (GCTO) shall the responsibility of ______`,
+  options: ['GCTO', 'Will be equally shared by GCTO and Railway', 'Railway', 'Railway subject to fulfulmentof guaranteed traffic by GCTO else by Railway'],
+  correct: 2,
+  explanation: `Railway.`,
+},
+{
+  question: `A GCT shall not be permitted to book and handle the following commodities?`,
+  options: ['Coal', 'Coke', 'Piecemeal Parcel traffic', 'Full parcel rakes'],
+  correct: 3,
+  explanation: `Full parcel rakes.`,
+},
+{
+  question: `(A) FOIS and TMS with limited access shall be installed at the GCT at the cost of GCTO.
+  (B) Complete maintenance of FOIS and TMS shall be done by Railway its own cost.`,
+  options: ['(A) only', '(B) only', '(A) and (B)', 'None of the above'],
+  correct: 2,
+  explanation: `(A) and (B).`,
+},
+{
+  question: `Under "Cargo Aggregator Transportation Product" scheme, how many maximum wagons can be loaded with more than two commodities in Block rake?`,
+  options: ['More than 10 wagons', 'More than 15 wagons', 'More than 20 wagons', 'More than 25 wagons'],
+  correct: 3,
+  explanation: `More than 20 wagons.`,
+},
+{
+  question: `DFC routes have upgraded design features of ______ axle load for bridges and formation.`,
+  options: ['30 tonnes', '31.6 tonnes', '32.5 tonnes', '33.5 tonnes'],
+  correct: 2,
+  explanation: `32.5 tonnes.`,
+},
+{
+  question: `Which of the following commodity is permitted to be carried in Ro-Ro service?`,
+  options: ['Iron ore', 'Coal & Coke', 'Foodgrains', 'Military traffic'],
+  correct: 2,
+  explanation: `Foodgrains.`,
+},
 ],
 }

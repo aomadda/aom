@@ -266,5 +266,56 @@ export const oldPensionSystem = {
     correct: 2,
     explanation: "Either A or B is the correct answer.",
   },
+  {
+    question: 'Which of the following options is the rate of ordinary Family Pension?',
+    options: ['25% of Basic pay (Subject to minimum of 9,000/-)', '30% of Basic pay (Subject to minimum of 9,000/-)', '35% of Basic pay (Subject to minimum of 9,000/-)', '40% of Basic pay (Subject to minimum of 9,000/-)'],
+    correct: 1,
+    explanation: '30% of Basic pay (Subject to minimum of 9,000/-) is the rate of ordinary Family Pension.',
+},
+{
+  question : `(A) If a Railway servant dies as a bachelor or as a widower without any children, dependent pension will be admissible to his parents.
+  (B) In such cases, the financial cirucumstances of the parents shall not be taken into account.`,
+  options : [
+      '(A) only',
+      '(B) only',
+      'Both (A) and (B)',
+      'Neither (A) nor (B)'
+  ],
+  correct: 2,
+  explanation: 'Both (A) and (B) is the correct answer.',
+},
+{
+  question : 'In case both wife and husband are Railway or Government servants and in the event of the death of both husband and wife, the surviving child or children is/are entitled to draw which of the following.',
+  options : [
+      'Only one family pension on account of either mother or father, whichever is beneficial',
+      'Choose any one family pension',
+      'Two family pensions in respect of the deceased parents, subject to the limits specified',
+      'None of the above',
+  ],
+  correct: 2,
+  explanation: 'Two family pensions in respect of the deceased parents, subject to the limits specified is the correct answer.',
+},
+{
+  question : 'If a Railway servant dies while in service, death Gratuity shall be paid to his family members. If the qualifying service is 5 years or more but less than 11 years, which of the following emoluments is payable?',
+  options : [
+      '10 times of monthly emoluments',
+      '15 times of monthly emoluments',
+      '20 times of monthly emoluments',
+      'None of the above',
+  ],
+  correct: 3,
+  explanation: 'None of the above is the correct answer.',
+},
+{
+  question : 'Provident Fund (PF) deduction from pay is being made at what rate?',
+  options : [
+      '1/10 per month or 10% of subscriber\'s emoluments',
+      '1/12 per month or 10% of subscriber\'s basic pay',
+      '1/15 per month or 10% of subscriber\'s basic pay + DA',
+      'None of the above',
+  ],
+  correct: 1,
+  explanation: '1/12 per month or 10% of subscriber\'s basic pay is the correct answer.',
+},
 ],
 }

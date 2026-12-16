@@ -7111,6 +7111,62 @@ export const searchTopics: SearchTopic[] = [
     keywords: "acts official language act 1963 Official Language Act 1963",
   },
   {
+    href: "/acts/official-language-act-1963/official-language-committees",
+    title: "Official Language Committees",
+    category: "Acts & Rules",
+    parent: "Acts › Official Language Act 1963",
+    keywords:
+      "acts official language act 1963 official language committees Official Language Committees rajbhasha hindi TOLIC",
+  },
+  {
+    href: "/acts/official-language-act-1963/official-language-constitutional-chapters",
+    title: "Official Language Constitutional Chapters",
+    category: "Acts & Rules",
+    parent: "Acts › Official Language Act 1963",
+    keywords:
+      "acts official language act 1963 official language constitutional chapters Official Language Constitutional Chapters articles 343 344 345 346 347 348 349 350 351 hindi",
+  },
+  {
+    href: "/acts/official-language-act-1963/official-language-hindi-learning-softwares",
+    title: "Official Language Hindi Learning Softwares",
+    category: "Acts & Rules",
+    parent: "Acts › Official Language Act 1963",
+    keywords:
+      "acts official language act 1963 official language hindi learning softwares Official Language Hindi Learning Softwares Hindi Shabd Sindhu training software",
+  },
+  {
+    href: "/acts/official-language-act-1963/official-language-incentive-schemes",
+    title: "Official Language Incentive Schemes",
+    category: "Acts & Rules",
+    parent: "Acts › Official Language Act 1963",
+    keywords:
+      "acts official language act 1963 official language incentive schemes Official Language Incentive Schemes hindi awards cash prize prabodh praveen pragya",
+  },
+  {
+    href: "/acts/official-language-act-1963/official-language-resolution",
+    title: "Official Language Resolution",
+    category: "Acts & Rules",
+    parent: "Acts › Official Language Act 1963",
+    keywords:
+      "acts official language act 1963 official language resolution Official Language Resolution 1968 hindi programme",
+  },
+  {
+    href: "/acts/official-language-act-1963/official-language-rules-1976",
+    title: "Official Language Rules 1976",
+    category: "Acts & Rules",
+    parent: "Acts › Official Language Act 1963",
+    keywords:
+      "acts official language act 1963 official language rules 1976 Official Language Rules 1976 section 8 twelve rules 1987 2007 2011",
+  },
+  {
+    href: "/acts/official-language-act-1963/official-language-targets-for-the-year",
+    title: "Official Language Targets for the Year",
+    category: "Acts & Rules",
+    parent: "Acts › Official Language Act 1963",
+    keywords:
+      "acts official language act 1963 official language targets for the year Official Language Targets for the Year 2025 26 OL implementation regions",
+  },
+  {
     href: "/quizzes/establishment-rules/labour-laws-acts-rules-codes/old-pension-system",
     title: "Old Pension System (OPS)",
     category: "Quizzes",
@@ -11795,6 +11851,14 @@ export const searchTopics: SearchTopic[] = [
       "topics indian railways operating manual Section Controller Control graph Dy. Controller Engineering-blocks ART M/Van marshalling yards",
   },
   {
+    href: "/acts/official-language-act-1963/sections-of-official-language",
+    title: "Sections of Official Language Act 1963",
+    category: "Acts & Rules",
+    parent: "Acts › Official Language Act 1963",
+    keywords:
+      "acts official language act 1963 sections of official language Sections of Official Language Act 1963 nine sections section 3 english hindi",
+  },
+  {
     href: "/topics/establishment-rules/selection-suitability-trade-tests",
     title: "Selection, Suitability and Trade Tests",
     category: "Study Topics",
@@ -12292,6 +12356,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Accident Manual",
     keywords:
       "topics accident manual TARGET FOR COMPLETION OF CRS INQUIRIES CRS CCRS D+180 six months Safety Directorate",
+  },
+  {
+    href: "/acts/official-language-act-1963/target-for-completion-of-hindi-training-2035",
+    title: "Target for Completion of Hindi Training 2035",
+    category: "Acts & Rules",
+    parent: "Acts › Official Language Act 1963",
+    keywords:
+      "acts official language act 1963 target for completion of hindi training 2035 Target for Completion of Hindi Training 2035 prabodh praveen pragya parangat hindi typing stenography",
   },
   {
     href: "/general-awareness/states-information/telangana",

@@ -261,6 +261,12 @@ export const governmentEMarketplace = {
     correct: 1,
     explanation: "10 days",
     },
+    {
+      question: 'Government e-Market (GeM) is the Public Procurement Portal. What is the correct about GeM?',
+      options: ['It provides transparency and ease of buying', 'There is integrated payment system', 'It enables direct purchase for amounts up to 50,000/-', 'All the above'],
+      correct: 3,
+      explanation: 'All the above is the correct answer.',
+  },
       
       
 ],

@@ -110,5 +110,11 @@ export const leaveAveragePay = {
         correct: 0,
         explanation: "5 days",
       },
+      {
+        question: 'The unavailed period of joining time admissible to a Railway servant shall be credited to his/her which leave account?',
+        options: ['LAP', 'LHAP', 'Casual Leave', 'Restricted Holiday'],
+        correct: 0,
+        explanation: 'The unavailed period of joining time admissible to a Railway servant shall be credited to his/her LAP account.',
+    },
 ],
 }

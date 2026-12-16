@@ -209,6 +209,17 @@ export const indianRailwayEstablishmentCodeQuizzes = {
     explanation: "All of the above",
 },
 {
+    question: `A Railway employee having basic pay of 60,000/- has 200 LAP and 300 LHAP at his credit. Calculate the amount of Leave salary will he get on resignation if the current rate of DA is 60%.`,
+    options: [
+        "3,20,000/-",
+        "4,00,000/-",
+        "4,80,000/-",
+        "5,60,000/-",
+    ],
+    correct: 0,
+    explanation: "3,20,000/- (Rule 550E of the IREC Volume-I)",
+},
+{
     question: ``,
     options: [
         "",
