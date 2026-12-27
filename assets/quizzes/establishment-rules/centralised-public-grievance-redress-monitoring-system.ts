@@ -344,6 +344,28 @@ export const centralisedPublicGrievanceRedressMonitoringSystem = {
     correct: 3,
     explanation: 'All the above is the correct answer.',
 },   
+{
+  question: `Who can lodge grievances in CPGRAMS online platform?`,
+  options: [
+      "Railway employees",
+      "Railway passengers",
+      "All government employees",
+      "Any citizen of India"
+  ],
+  correct: 3,
+  explanation: "Any citizen of India",
+},
+{
+  question: `The Grievance Redressal Avenues available to Railway servants are`,
+  options: [
+      "Staff Facilitation Centre",
+      "Grievance Adalats",
+      "Direct meeting with Officers at all level",
+      "All of the above",
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
         ]
     }
 }

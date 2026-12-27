@@ -177,12 +177,7 @@ export const timingsWise = {
     correct: 1,
     explanation: `The correct answer is 60 minutes.`,
 },
-{
-    question: `The maintenance schedule SS3 for Value Bharat Trainset shall be _______`,
-    options: ['36 months +- 30 days', '36 months +- 45 days', '72 months +- 30 days', '72 months +- 45 days'],
-    correct: 1,
-    explanation: `The correct answer is 36 months +- 45 days.`,
-},
+
 {
     question: `The maintenance schedule D3 of LHB coaches is _______`,
     options: ['Motnhly +- 15 days', 'Quarterly +- 10 days', 'Quarterly +- 15 days', 'Half Yearly +- 15 days'],
@@ -268,12 +263,7 @@ export const timingsWise = {
     correct: 2,
     explanation: `The correct answer is 72.`,
 },
-{
-    question: `If outside station limits, distance between two trains is _______ meters or more, such occurance may not be treated as averted collision`,
-    options: ['300', '400', '500', '600'],
-    correct: 1,
-    explanation: `The correct answer is 400.`,
-},
+
 
 {
     question: `A Railway servant is debarred of taking any alcoholic drink/sedative/narcotic/stimulant drug or preparation within how many hours before the commencement of his duty or when on duty?`,
@@ -1037,6 +1027,1905 @@ export const timingsWise = {
     ],
     correct: 0,
     explanation: "7 days notice period (Rule 1502(2)",
+},
+{
+    question: `What is the maximum amount of continuous leave that can be granted to a Railway servant?`,
+    options: [
+        "24 months",
+        "36 months",
+        "48 months",
+        "60 months"
+    ],
+    correct: 3,
+    explanation: "60 months",
+},
+{
+    question: `Final Modification of Estimate (FME) are usually prepared in which months?`,
+    options: [
+        "December and January",
+        "January and February",
+        "February and March",
+        "March and April"
+    ],
+    correct: 1,
+    explanation: "January and February",
+},
+{
+    question: `For how many months, an employee who retires from service under the provisions of FR 56(i) may be permitted to retain the Railway quarters during the period of earned leave, on payment of normal rent?`,
+    options: [
+        "1 month",
+        "2 months",
+        "3 months",
+        "4 months",
+    ],
+    correct: 3,
+    explanation: "4 months",
+},
+{
+    question: `Central Government employees, including Railway employees, donating their organ to another human being is entitled for how many days of Special Casual Leave (SCL) maximum?`,
+    options: [
+        "35 days",
+        "40 days",
+        "42 days",
+        "45 days",
+    ],
+    correct: 2,
+    explanation: "42 days",
+},
+{
+    question: `What is the maximum age upto which the Chief Information Commissioner & Information Commissioners can hold office?`,
+    options: [
+        "63 years",
+        "65 years",
+        "67 years",
+        "69 years",
+    
+    ],
+    correct: 1,
+    explanation: "65 years",
+},
+{
+    question: `A Railway officer, who is working in Trivendrum Division of Southern Railway at Thiruvananthapuram has been transferred to North-East Frontier Railway at Guwahati, which is located at a distance of 3433 kms away, on administrative grounds and the officer has been permitted to travel by Air (Flight). What is the joining time admissible to that Railway officer?`,
+    options: [
+        "10 days",
+        "12 days",
+        "14 days",
+        "16 days",
+    ],
+    correct: 1,
+    explanation: "12 days",
+},
+{
+    question: `For considering the requests of Railway employees for "Inter Railway Own Request Transfer (IRRT)", General Managers of Zonal Railways/Production Units have been vested with the powers to enhance the minimum required condition of completion of 5 years service upto a maximum of how many years?`,
+    options: [
+        "10 years",
+        "12 years",
+        "14 years",
+        "16 years",
+        ""
+    ],
+    correct: 0,
+    explanation: "10 years",
+},
+{
+    question: `Under the Railway Servants (Hours of Work and Period of Rest) Rules 2005, what is the standard hours of duty prescribed for "Intensive' category employees per week?`,
+    options: [
+        "42 hours",
+        "44 hours",
+        "46 hours",
+        "48 hours",
+    ],
+    correct: 0,
+    explanation: "46 hours",
+},
+{
+    question: `Which of the following is NOT a type of notice issued to contractor for termination of any works contract?`,
+    options: [
+        "48 hours notice",
+        "7 days notice",
+        "15 days notice",
+        "Termination notice"
+    ],
+    correct: 2,
+    explanation: "15 days notice",
+},
+{
+    question: `A temporary Railway servant has completed 4 years of continuous service. If their service is terminated for reasons other than disciplinary action or post expiry, what is their notice entitlement?`,
+    options: [
+        "1 month",
+        "2 months",
+        "3 months",
+        "4 months",
+    ],
+    correct: 0,
+    explanation: "1 month",
+},
+{
+    question: `What is the maximum period of Commuted leave that can be granted in continuation of maternity leave without a medical certificate?`,
+    options: [
+        "30 days",
+        "60 days",
+        "90 days",
+        "120 days",
+    ],
+    correct: 1,
+    explanation: "60 days",
+},
+{
+    question: `As per the request of a Railway servant made while he is in service, the authority which granted him leave of a different kind which was due and admissible to him, within a period of ________ days of the concerned Railway servant joining his duty on the expiry of the relevant spell of leave availed by him.`,
+    options: [
+        "30",
+        "45",
+        "60",
+        "90",
+    ],
+    correct: 0,
+    explanation: "30",
+},
+{
+    question: `For a supply contract, what is the minimum notice period required for a Global tender?`,
+    options: [
+        "15 days",
+        "30 days",
+        "45 days",
+        "60 days",
+    ],
+    correct: 1,
+    explanation: "30 days",
+},
+{
+    question: `While determining the year of allotment of a promotee officer the maximum wieghtage that can be given is _________`,
+    options: [
+        "3 years",
+        "4 years",
+        "5 years",
+        "6 years"
+    ],
+    correct: 2,
+    explanation: "5 years",
+},
+{
+    question: `In self-hospitalisation due to post vasectomy complications, the male employee is entitled to special casual leave for _______`,
+    options: [
+        "7 days",
+        "10 days",
+        "14 days",
+        "Full period of hospitalisation"
+    ],
+    correct: 3,
+    explanation: "Full period of hospitalisation",
+},
+{
+    question: `After being delivered a copy of the articles of charge, the Railway servant shall be required to submit a written statement of his defence within ________`,
+    options: [
+        "7 days",
+        "10 days",
+        "15 days",
+        "25 days"
+    ],
+    correct: 1,
+    explanation: "10 days",
+},
+{
+    question: `Joining time allowed to a Railway servant, in case of transfer to a place 500 kms away and involving change of residence is ________`,
+    options: [
+        "10 days",
+        "12 days",
+        "15 days",
+        "18 days"
+    ],
+    correct: 0,
+    explanation: "10 days",
+},
+{
+    question: `Limited tenders are issued with a Notice period of ______ days for procurement of material by stores department?`,
+    options: [
+        "7",
+        "15",
+        "45",
+        "None of the above"
+    ],
+    correct: 3,
+    explanation: "None of the above",
+},
+{
+    question: "Railway quarters can be retained for a period of _______ on normal rent during LAP not exceeding 120 days",
+    options: [
+        "3 months",
+        "4 months",
+        "5 months",
+        "6 months"
+    ],
+    correct: 1,
+    explanation: "4 months",
+},
+{
+    question: "Retiring employee has to complete how many years of qualifying service for the payment of Pension?",
+    options: [
+        "10 years",
+        "15 years",
+        "20 years",
+        "25 years"
+    ],
+    correct: 0,
+    explanation: "10 years",
+},
+{
+    question: "Children Education Allowance shall be admissible for receipt only for children between the age of _______",
+    options: [
+        "3 to 19 years",
+        "4 to 19 years",
+        "4 to 20 years",
+        "5 to 20 years"
+    ],
+    correct: 3,
+    explanation: "5 to 20 years",
+},
+{
+    question: "Maximum Encashment of Leave in entire tenure, how many days leave can be cashed in full service period?",
+    options: [
+        "45 days",
+        "60 days",
+        "75 days",
+        "90 days"
+    ],
+    correct: 1,
+    explanation: "60 days",
+},
+{
+    question: "Maximum study leave may be granted at a time for how much time?",
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years"
+    ],
+    correct: 0,
+    explanation: "1 year",
+},
+{
+    question: "Minimum notice period for inviting open tenders upto 2 crores with the occurrence of Associate Finance can be reduced to _______",
+    options: [
+        "10 days",
+        "14 days",
+        "21 days",
+        "30 days"
+    ],
+    correct: 1,
+    explanation: "14 days",
+},
+{
+    question: `An order of suspension made or deemed to have been made under Rule 5 shall not be valid after a period of 90 days unless it is extended after review in the manner provided in sub-rule (7) of Rule 5. What is the maximum period for which the extension of suspension shall be granted at a time?`,
+    options: [
+        "120 days",
+        "150 days",
+        "180 days",
+        "240 days"
+    ],
+    correct: 2,
+    explanation: "180 days",
+},
+{
+    question: `What is the minimum qualifying service required for acceptance of a voluntary retirement request on Indian Railways?`,
+    options: [
+        "10 years",
+        "15 years",
+        "20 years",
+        "25 years"
+    ],
+    correct: 2,
+    explanation: "20 years",
+},
+{
+    question: `What is the time limit before which a Railway servant may apply for conversion of leave sanctioned from one kind to another kind?`,
+    options: [
+        "15 days",
+        "30 days",
+        "45 days",
+        "60 days",
+    ],
+    correct: 1,
+    explanation: "30 days",
+},
+{
+    question: `Final Modification Estimates (FME) is usually prepared in which month?`,
+    options: [
+        "January - February",
+        "February - March",
+        "March - April",
+        "April - May"
+    ],
+    correct: 1,
+    explanation: "February - March",
+},
+{
+    question: `For encashment of LAP during service by a Railway servant, a balance of minimum _______ of LAP should be available to his credit after deducting the period of encashment of LAP`,
+    options: [
+        "15 days",
+        "30 days",
+        "45 days",
+        "60 days"
+    ],
+    correct: 1,
+    explanation: "30 days",
+},
+{
+    question: `When a disciplinary case/investigation/criminal prosecution initiated against a Government servant is NOT concluded ever after expiry of a period ________ from the date of meeting of the first Departmental Promotion Committee (DPC), the Appointing authority may review the case and order adhoc promotion in favour of the employee, if the Railway servant is not under suspension, subject to other terms & conditions stipulated.`,
+    options: [
+        "2 years",
+        "3 years",
+        "4 years",
+        "5 years",
+        "None of the above"
+    ],
+    correct: 0,
+    explanation: "2 years",
+},
+{
+    question: `As technical qualification, the tenderer must have successfully completed the prescribed categories of works during _______`,
+    options: [
+        "Last 3 years",
+        "Last 5 years",
+        "Last 7 years",
+        "Last 10 years",
+    ],
+    correct: 2,
+    explanation: "Last 7 years",
+},
+{
+    question: `What is the minimum time required to be away from headquarter on duty (for distance more than 8 km) for claiming 100% Travelling Allowance on Indian Railways?`,
+    options: [
+        "More than 10 hours",
+        "More than 12 hours",
+        "More than 14 hours",
+        "More than 16 hours",
+    ],
+    correct: 1,
+    explanation: "More than 12 hours",
+},
+{
+    question: `For 10 hours of a absence from Head quarter for official duty, to a place 12 kms away from Head quarter, a Railway servant will be granted daily allowance (Travelling allowance) at rate equal to ________ of daily allowance.`,
+    options: [
+        "30%",
+        "50%",
+        "70%",
+        "100%"
+    ],
+    correct: 2,
+    explanation: "70%",
+},
+{
+    question: `A Group B Railway officer shall obtain previous sanction of Government if he wishes to accept any commercial appointment within ________ year of his date of retirement from service as Railway servant`,
+    options: [
+        "1",
+        "2",
+        "3",
+        "4",
+
+    ],
+    correct: 0,
+    explanation: "1",
+},
+{
+    question: `Reservation in promotion for Persons with Benchmark Disabilities (PwBD) will lapse after a period of ________ years if remained unfilled after exchange of category`,
+    options: [
+        "1",
+        "2",
+        "3",
+        "4",
+    ],
+    correct: 1,
+    explanation: "2",
+},
+{
+    question: `The upper age limit for claiming Children Education Allowance in case of Divyang children is ________ years`,
+    options: [
+        "21",
+        "22",
+        "25`",
+        "30"
+    ],
+    correct: 1,
+    explanation: "22",
+},
+{
+    question: `What is the minimum notice period required for submission of application for voluntary retirement?`,
+    options: [
+        "3 months",
+        "6 months",
+        "9 months",
+        "12 months"
+    ],
+    correct: 0,
+    explanation: "3 months",
+},
+{
+    question: `If a tender notice period is set at 21 days, what is the required tender validity period?`,
+    options: [
+        "21 days",
+        "42 days",
+        "63 days",
+        "84 days"
+    ],
+    correct: 2,
+    explanation: `"63 days.".
+    While 90 days is a common standard in some contracts, the specific rule in section 605(4) is based on a multiplier of the notice period. The multiplier is 3, so 21 days x 3 = 63 days.`,
+},
+{
+    question: `How many days of Special Casual Leave is granted to a male Government servant when their wife undergoes tubectomy operation for the second time (in case of failure of the first time)`,
+    options: [
+        "2 days",
+        "3 days",
+        "4 days",
+        "5 days"
+    ],
+    correct: 1,
+    explanation: "3 days",
+},
+{
+    question: `What is the maximum period of Maternity leave that can be granted to a female Railway servant (irrespective of the number of children of surviving children) during the entire service of that female Railway servant in case of miscarriage including abortion on production of medical certificate?`,
+    options: [
+        "30 days",
+        "45 days",
+        "60 days",
+        "90 days"
+    ],
+    correct: 1,
+    explanation: "45 days",
+},
+{
+    question: `The medical standard at the time of re-examination would apply only for employees with service less than ______ years`,
+    options: [
+        "3",
+        "4",
+        "5",
+        "6"
+    ],
+    correct: 3,
+    explanation: "6",
+},
+{
+    question: `Where an application is made to a public authority requesting for an information;
+    (A) Which is held by another public authority, the public authority to which such application is made, shall transfer the application within ______ days`,
+    options: [
+        "5 days",
+        "7 days",
+        "10 days",
+        "15 days"
+    ],
+    correct: 0,
+    explanation: "5 days",
+},
+{
+    question: `The Reporting, Reviewing, and Accepting authorities are required to have atleast ______ days experience of supervising the work and conduct of a sub-ordinate officer to record their assessment in the APAR.`,
+    options: [
+        "45 days",
+        "60 days",
+        "90 days",
+        "120 days"
+    ],
+    correct: 2,
+    explanation: "90 days",
+},
+{
+    question: `Upto what age an unmarried, unemployed son eligible for family pension?`,
+    options: [
+        "21 years or his appoinment whichever is earlier",
+        "22 years or his appoinment whichever is earlier",
+        "23 years or his appoinment whichever is earlier",
+        "25 years or his appoinment whichever is earlier",
+    ],
+    correct: 3,
+    explanation: "25 years or his appoinment whichever is earlier",
+},
+{
+    question: `Periodically Medical Examination (PME) of serving Railway employees who are classified as A1, A2, and A3 should be held _______`,
+    options: [
+        "Once in 4 years from the date of appointment till 45 years of age, then once every 2 years till the age of 55 years and thereafter once every year till retirement",
+        "Once every 2 years from the date of appointment till 40 years of age and thereafter once every year till retirement",
+        "Once in every 3 years from the date of appointment till 40 years of age and thereafter once every year till retirement",
+        "None of the above"
+    ],
+    correct: 0,
+    explanation: "Once in 4 years from the date of appointment till 45 years of age, then once every 2 years till the age of 55 years and thereafter once every year till retirement",
+},
+{
+    question: `For considering the requests of Railway employees for Inter Railway Own Request Transfer (IRRT), General Managers of Zonal Railways/Production Units have been vested with the powers to enhance the minimum required condition of completion of 5 years service upto a maximum of _______ years"`,
+    options: [
+        "10",
+        "12",
+        "15",
+        "20"
+    ],
+    correct: 0,
+    explanation: "10",
+},
+{
+    question: `What is the maximum weightage in seniority that can be granted to Temporary Assistant Officers (Unclassified) upon permanent appointment to Group A junior scale?`,
+    options: [
+        "3 years",
+        "5 years",
+        "7 years",
+        "10 years"
+    ],
+    correct: 1,
+    explanation: "5 years. (Rule 332 allows weightage of half the length of temporary service, subject to a maximum of 5 years)",
+},
+{
+    question: `What is the maximum age limit for a child to qualify a female Railway servant for Child Adoption Leave?`,
+    options: [
+        "Below 3 months",
+        "Below 6 months",
+        "Below 9 months",
+        "Below 1 year"
+    ],
+    correct: 3,
+    explanation: "Below 1 year.",
+},
+{
+    question: `For a Supply Contract, what is the minimum notice period required for a Global Tender?`,
+    options: [
+        "14 days",
+        "21 days",
+        "30 days",
+        "45 days",
+        
+    ],
+    correct: 2,
+    explanation: "30 days. (21 days is the standard minimum for domestic supply and works tenders. Section 605(5) explicitly sets the time limit for a Global Tender at 30 days from the date of publication)",
+},
+{
+    question: `When a disciplinary case/investigation/criminal prosecution initiated against a Government servant is NOT concluded even after expiry of a period ________ from the date of meeting of the first Departmental Promotion Committee (DPC), the Appointing authority may review the case and order adhoc promotion in favour of the employee, if the Railway servant is not uder suspension, subject to other terms and connditions stipulated.`,
+    options: [
+        "2 years",
+        "3 years",
+        "4 years",
+        "5 years",
+    ],
+    correct: 0,
+    explanation: "2 years",
+},
+{
+    question: `As technical qualification, the tenderer must have successfully completed or substantially completed the prescribed categories of works during the last _______ years.`,
+    options: [
+        "3",
+        "5",
+        "7",
+        "10",
+    ],
+    correct: 2,
+    explanation: "7",
+},
+{
+    question: `A Railway employee is granted three financial unpgradations under Modified Assured Career Progression (MACP) Scheme at intervals of _______ years.`,
+    options: [
+        "5",
+        "8",
+        "10",
+        "12"
+    ],
+    correct: 2,
+    explanation: "10",
+},
+{
+    question: `Minimum notice period for inviting Limited/Special tenders is _______ days.`,
+    options: [
+        "14",
+        "21",
+        "28",
+        "30"
+    ],
+    correct: 0,
+    explanation: "14 days",
+},
+{
+    question: `Under the Trade Union Act 1926 what is the minimum qualifying age prescribed for membership of a registered trade union?`,
+    options: [
+        "14 years",
+        "15 years",
+        "18 years",
+        "20 years"
+    ],
+    correct: 1,
+    explanation: "15 years",
+},
+{
+    question: `According to the Employees Compensation Act, a claim for compensation must be prefered within _______ from the date of accident/death of the employee.`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years"
+    ],
+    correct: 1,
+    explanation: "2 years",
+},
+{
+    question: `Under the old pension scheme, the commuted portion of the pension will be restored to full pension after ______`,
+    options: [
+        "15 years from the date of retirement",
+        "Completion of 75 years of age",
+        "15 years from the date of commutation",
+        "Completion of 70 years of age"
+    ],
+    correct: 2,
+    explanation: "15 years from the date of commutation",
+},
+{
+    question: `Reservation in promotion for Persons with Benchmark Disabilities (PwBD) will lapse after a period of ______ years if remained unfilled after exchange of category?`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+        ""
+    ],
+    correct: 1,
+    explanation: "2 years",
+},
+{
+    question: `Minimum notice period of 21 days for open tenders valuing 2 crore rupees can be changed with Finance concurrence to _______`,
+    options: [
+        "28 days",
+        "14 days",
+        "10 days",
+        "7 days"
+    ],
+    correct: 1,
+    explanation: "14 days",
+},
+{
+    question: `A person shall not be qualified for being engaged as an apprentice to undergo apprenticeship training in any designated trade, unless he is not less than ______ years of age, and for designated trades related to hazardous industries, not less than ______ years of age?`,
+    options: [
+        "14, 16",
+        "14, 18",
+        "15, 16",
+        "15, 18",
+    ],
+    correct: 1,
+    explanation: "14, 18",
+},
+{
+    question: `All representations against adverse remarks in APAR should be submitted within ______ from the date of receipt of APAR?`,
+    options: [
+        "15 days",
+        "30 days",
+        "45 days",
+        "60 days",
+    ],
+    correct: 0,
+    explanation: "15 days",
+},
+{
+    question: `Casual Leave entitlement of all Railway servants who becaue of the nature their duties are not allowed to avail themselves of public holidays at all or are allowed to avail themselves only of a few public holidays?`,
+    options: [
+        "8 days",
+        "10 days",
+        "12 days",
+        "14 days",
+    ],
+    correct: 1,
+    explanation: "10 days",
+},
+{
+    question: `As per the Railway servants (Hours of Work and Period of Rest) Rules 2005, the minimum weekly rest for Intensive category shall be ______`,
+    options: [
+        "24 hours",
+        "30 hours",
+        "36 hours",
+        "42 hours",
+    ],
+    correct: 1,
+    explanation: "30 hours",
+},
+{
+    question: `Time limit allowed to Zonal railway for furnishing reply to Provisiona Para is ______`,
+    options: [
+        "2 weeks",
+        "3 weeks",
+        "4 weeks",
+        "5 weeks",
+    ],
+    correct: 0,
+    explanation: "2 weeks",
+},
+{
+    question: `The periodicity of PME after 45 years ad upto 55 years is ______`,
+    options: [
+        "Once in 2 years",
+        "Once in 3 years",
+        "Once in 4 years",
+        "Once in 5 years",
+    ],
+    correct: 0,
+    explanation: "Once in 2 years",
+},
+{
+    question: `Paternity leave in case of adoption of a child below the age of one year by male Railway employee (Adoptive father with less than two surviving children) is ______`,
+    options: [
+        "15 days",
+        "20 days",
+        "25 days",
+        "30 days",
+    ],
+    correct: 0,
+    explanation: "15 days",
+},
+{
+    question: `Casual Leave entitlement to Railway servants who are eligible to avail of all Public Holidays or Workshop Paid Holidays is ______`,
+    options: [
+        "7 days",
+        "8 days",
+        "9 days",
+        "10 days",
+    ],
+    correct: 1,
+    explanation: "8 days",
+},
+{
+    question: `Joining Time admissible to the employee if the distance between the old and new headquarters is more than 2000 kms is ______`,
+    options: [
+        "10 days",
+        "12 days",
+        "15 days",
+        "20 days",
+    ],
+    correct: 2,
+    explanation: "15 days",
+},
+{
+    question: `What is the time limit for submission of claim for Travelling Allowance (TA)?`,
+    options: [
+        "Within 60 days succeeding the date of completion of journey",
+        "Within 90 days succeeding the date of completion of journey",
+        "Within 120 days succeeding the date of completion of journey",
+        "Within 150 days succeeding the date of completion of journey"
+    ],
+    correct: 0,
+    explanation: "Within 60 days succeeding the date of completion of journey",
+},
+{
+    question: `The standard duty hours for ministrial staff working in administrative offices is ________`,
+    options: [
+        "40 hours",
+        "44 hours",
+        "48 hours",
+        "52 hours"
+    ],
+    correct: 0,
+    explanation: "40 hours",
+},
+{
+    question: `The entitlement to Holidays for Office staff is ______`,
+    options: [
+        "12 closed holidays",
+        "14 Paid holidays",
+        "15 Paid holidays and 2 restricted holidays",
+        "16 Paid holidays and 2 restricted holiday"
+    ],
+    correct: 3,
+    explanation: "16 Paid holidays and 2 restricted holiday",
+},
+{
+    question: `How many days of LHAP in a calendar year, a permanent/temporary Raiwlay servant shall be entitled to?`,
+    options: [
+        "10 days",
+        "15 days",
+        "20 days",
+        "25 days"
+    ],
+    correct: 2,
+    explanation: "20 days",
+},
+{
+    question: `How many days of LAP in a calendar year, a permanent/temporary Raiwlay servant shall be entitled to?`,
+    options: [
+        "20 days",
+        "25 days",
+        "30 days",
+        "35 days"
+    ],
+    correct: 2,
+    explanation: "30 days",
+},
+{
+    question: `All eligible Group C staff get weightage at the rate of ________ for every hour of night duty between 22:00 hours to 06:00 hours for payment of Night Duty Allowance.`,
+    options: [
+        "10 minutes",
+        "12 minutes",
+        "15 minutes",
+        "18 minutes"
+    ],
+    correct: 0,
+    explanation: "10 minutes",
+},
+{
+    question: `What is the age relaxation for Direct recruitment for SC/ST/OBC candidates?`,
+    options: [
+        "3 years",
+        "4 years",
+        "5 years",
+        "6 years"
+    ],
+    correct: 2,
+    explanation: "5 years",
+},
+{
+    question: `Encashment of leave on average pay (availing railway pass) while in service cannot be more than _______`,
+    options: [
+        "60 days",
+        "90 days",
+        "120 days",
+        "150 days"
+    ],
+    correct: 0,
+    explanation: "60 days",
+},
+{
+    question: `The upper age limit for claiming reimbursement of Children's Education Allowance is _______`,
+    options: [
+        "Upto 18 years",
+        "Upto 21 years",
+        "Till the time of passing class XII",
+        "20 years or till the time of passing class XII whichever is earlier"
+    ],
+    correct: 3,
+    explanation: "20 years or till the time of passing class XII whichever is earlier",
+},
+{
+    question: `The number of Paternity Leave taken in one spell is _______`,
+    options: [
+        "10 days",
+        "15 days",
+        "20 days",
+        "25 days"
+    ],
+    correct: 1,
+    explanation: "15 days",
+},
+{
+    question: `A Railway servant can be granted leave of any kind for a continuous period not exceeding _______ years`,
+    options: [
+        "2",
+        "3",
+        "4",
+        "5",
+    ],
+    correct: 3,
+    explanation: "5",
+},
+{
+    question: `Period of suspension, unless reviewed, shall not be valid beyond _______`,
+    options: [
+        "30 days",
+        "60 days",
+        "90 days",
+        "120 days"
+    ],
+    correct: 2,
+    explanation: "90 days",
+},
+{
+    question: `After how many years do the Group B officers of organized department in Indian Railways are placed in level-10`,
+    options: [
+        "3 years",
+        "4 years",
+        "5 years",
+        "6 years"
+    ],
+    correct: 1,
+    explanation: "4 years",
+},
+{
+    question: `The amount of LHAP that can be availed of in one spell is ______`,
+    options: [
+        "12 months",
+        "18 months",
+        "24 months",
+        "36 months",
+        
+    ],
+    correct: 2,
+    explanation: "24 months",
+},
+{
+    question: `The residency period for transfer from level-1 to level-2 is ______`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "No residency period",
+    ],
+    correct: 1,
+    explanation: "2 years",
+},
+{
+    question: `What is the minimum service limit for transfer on administrative grounds?`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "No limit",
+    ],
+    correct: 3,
+    explanation: "No limit",
+},
+{
+    question: `In case of availing Child Care Leave, the age of dependent disabled children should be upto ______`,
+    options: [
+        "21 years",
+        "24 years",
+        "25 years",
+        "No limit",
+    ],
+    correct: 3,
+    explanation: "No limit",
+},
+{
+    question: `What is the time period for transfer of application to other Public authority for request of information under section 6(3) of the RTI Act, 2005?`,
+    options: [
+        "3 days",
+        "5 days",
+        "7 days",
+        "10 days",
+        
+    ],
+    correct: 1,
+    explanation: "5 days",
+},
+{
+    question: `What is the minimum qualifying service required to qualify for benefits under the Retired Employees Liberalised Health Scheme (RELS)?`,
+    options: [
+        "10 years",
+        "15 years",
+        "20 years",
+        "None of the above",
+    ],
+    correct: 3,
+    explanation: "None of the above",
+},
+{
+    question: `For selections, vacancies are calculated on the basis of existing vacancies in the cadre plus those anticipated in the next ______ months.`,
+    options: [
+        "12 months",
+        "15 months",
+        "18 months",
+        "24 months",
+    ],
+    correct: 1,
+    explanation: "15 months",
+},
+{
+    question: `When can two consecutive suitability tests for the same post be held?`,
+    options: [
+        "Within six months of the previous test",
+        "One year after the announcement of the result of the last suitability test",
+        "Within one year of the expiry of the last panel",
+        "None of the above"
+    ],
+    correct: 1,
+    explanation: "One year after the announcement of the result of the last suitability test",
+},
+{
+    question: `For making officiating arrangements in other than field units, the minimum duration of a vacancy should be _______ days.`,
+    options: [
+        "30 days",
+        "45 days",
+        "60 days",
+        "90 days"
+    ],
+    correct: 1,
+    explanation: "45 days",
+},
+{
+    question: `According to the Factories Act 1948, no adult worker shall be allowed to work in a factory more than _______ hours per day and _______ hours per week.`,
+    options: [
+        "8 hours and 48 hours",
+        "9 hours and 48 hours",
+        "10 hours and 48 hours",
+        "11 hours and 48 hours",
+    ],
+    correct: 1,
+    explanation: "9 hours and 48 hours",
+},
+{
+    question: `According to the Employees Compensation Act 1923, a claim for compensation must be preferred within _______ from the date of accident/death of an employee.`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+    ],
+    correct: 1,
+    explanation: "2 years",
+},
+{
+    question: `In a trade test, a failed staff is eligible to re-appear in the fresh trade test after _______ months.`,
+    options: [
+        "6 months",
+        "1 year",
+        "18 months",
+        "2 years",
+    ],
+    correct: 0,
+    explanation: "6 months",
+},
+{
+    question: `No disciplinary proceedings can be initiated against a retired Railway servant for an offence that had taken place more than ________ before the issue of the charge sheet.`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+    ],
+    correct: 3,
+    explanation: "4 years",
+},
+{
+    question: `For calculation of final settlement, the average emoluments are normally calculated on the basis of the emuluments drawn by the Railway servant during the ______ of his service.`,
+    options: [
+        "Last month",
+        "Last 3 months",
+        "Last 6 months",
+        "Last 12 months",
+    ],
+    correct: 0,
+    explanation: "Last month",
+},
+{
+    question: `What is the age relaxation to Non-gazetted staff applying to higher posts?`,
+    options: [
+        "40 years",
+        "45 years",
+        "50 years",
+        "55 years",
+    ],
+    correct: 0,
+    explanation: "40 years",
+},
+{
+    question: `If a Special Leave Petition (SLP) is to be filed against the order of a High Court in the Supreme Court, it should be filed within ______ months from the date of the judgement.`,
+    options: [
+        "2 months",
+        "3 months",
+        "4 months",
+        "5 months",
+    ],
+    correct: 1,
+    explanation: "3 months",
+},
+{
+    question: `Temporary Railway employees with over 3 years continuous service, shall be entitled to a notice of ______ months before termination from service.`,
+    options: [
+        "1 month",
+        "2 months",
+        "3 months",
+        "4 months",
+    ],
+    correct: 0,
+    explanation: "1 month",
+},
+
+{
+    question: `If an employee is promoted o granted financial upgradation under MACP on 1st January, what will be the date of next increment?`,
+    options: [
+        "1st January of the following year",
+        "1st July of the following year or as opted by the employee",
+        "1st July of the current year and the completion of one year thereafter",
+        "None of the above",
+    ],
+    correct: 2,
+    explanation: "1st July of the current year and the completion of one year thereafter",
+},
+{
+    question: `(A) In the case of temporary transfer, the staff can claim TA for a maximum of 180 days.
+    (B) Composite Transfer Grant (CTG) is payable to an employee if the period of temporary transfer exceeds 180 days.`,
+    options: [
+        "Only A is correct",
+        "Only B is correct",
+        "Both A and B are correct",
+        "Both A and B are incorrect",
+    ],
+    correct: 0,
+    explanation: "Only A is correct",
+},
+{
+    question: `A Railway servant who has officiated in a higher grade/post for ________ months or more should not be reverted for unsatisfactory work without following the procedure prescribed in the Railway servants (Discipline & Appeal) Rules, 1968.`,
+    options: [
+        "6 months",
+        "12 months",
+        "18 months",
+        "24 months",
+    ],
+    correct: 2,
+    explanation: "18 months",
+  },
+  {
+    question: `Unless the President approves, no temporary Railway servant shall be granted extraordinary leave on one occation in excess of ______ days without a medical certificate.`,
+    options: [
+        "30 days",
+        "60 days",
+        "90 days",
+        "120 days",
+    ],
+    correct: 2,
+    explanation: "90 days",
+},
+{
+    question: `Employees proceeding on study leave are entitled to House Rent Allowance (HRA) and Compensatory (City) Allowance for the first _______ days of the study leave without production of any certificate.`,
+    options: [
+        "90 days",
+        "120 days",
+        "150 days",
+        "180 days",
+    ],
+    correct: 3,
+    explanation: "180 days",
+},
+{
+    question: `In case of Railway school teachers LAP is credited in advance in two installments of _______ days each on 1st January and 1st July of every year.`,
+    options: [
+        "5 days",
+        "10 days",
+        "15 days",
+        "20 days",
+    ],
+    correct: 0,
+    explanation: "5 days",
+},
+{
+    question: `Railway employees can avail All India Leave Travel Concession (AILTC) facilities once in a block of _______ years on surrender of privilege passes of the calendar year.`,
+    options: [
+        "2 years",
+        "3 years",
+        "4 years",
+        "Every year",
+    ],
+    correct: 2,
+    explanation: "4 years",
+},
+{
+    question: `Substitutes (Other than teachers) engaged in Railways are eligible for acquiring of temporary status after completion of ________ months continuous service.`,
+    options: [
+        "3 months",
+        "4 months",
+        "5 months",
+        "6 months",
+    ],
+    correct: 0,
+    explanation: "3 months",
+},
+{
+    question: `Daily Allowance is admissible during temporary transfer for a period of _______ days.`,
+    options: [
+        "90 days",
+        "120 days",
+        "150 days",
+        "180 days",
+    ],
+    correct: 3,
+    explanation: "180 days",
+},
+{
+    question: `No woman shall be entitled to maternity benefit unless she has actually worked in an establishment of the employer from whom she claims maternity benefit, for a period of not less than ________ days in the 12 months immediately preceding the date of her expected delivery.`,
+    options: [
+        "60 days",
+        "70 days",
+        "80 days",
+        "90 days",
+    ],
+    correct: 2,
+    explanation: "80 days",
+},
+{
+    question: `The average period for payment of overtime allowance to the staff operating Track machines is ________`,
+    options: [
+        "2 weeks",
+        "3 weeks",
+        "4 weeks",
+        "5 weeks"
+    ],
+    correct: 2,
+    explanation: "4 weeks",
+},
+{
+    question: `A Running staff was on LAP for one day during the averaging period for payment of overtime allowance. While calculating the extra hours of duty performed by the running staff in the averagin overtime period, the credit to be allowed for the day of leave is ________ hours`,
+    options: [
+        "6 hours 51 minutes",
+        "7 hours 17 minutes",
+        "7 hours 25 minutes",
+        "7 hours 42 minutes",
+    ],
+    correct: 2,
+    explanation: "7 hours 25 minutes",
+},
+{
+    question: `Number of Special Casual Leaves (SCL) granted to male Railway employee when his wife undergoes tubectomy operation is ________`,
+    options: [
+        "3 days",
+        "5 days",
+        "7 days",
+        "10 days",
+    ],
+    correct: 2,
+    explanation: "7 days",
+},
+{
+    question: `Number of Special Casual Leaves (SCL) granted to female Railway employee for insertion of IUD is ________`,
+    options: [
+        "1 day",
+        "2 days",
+        "3 days",
+        "4 days",
+    ],
+    correct: 0,
+    explanation: "1 day",
+},
+{
+    question: `Casual leave entitlement to Railway servants who are eligible to avail of all Public holidays or Workshop paid holidays is ________`,
+    options: [
+        "8 days",
+        "10 days",
+        "12 days",
+        "15 days",
+    ],
+    correct: 0,
+    explanation: "8 days",
+},
+{
+    question: `Number of days of Special Casual Leave (SCL) admissible to woman Railway employee when her husband undergoes vasectomy operation is ________`,
+    options: [
+        "1 day",
+        "2 days",
+        "3 days",
+        "4 days",
+    ],
+    correct: 0,
+    explanation: "1 day",
+},
+{
+    question: `Number of days of Special Casual Leave (SCL) admissible to male Railway employee undergoes for  self-vasectomy operation is ________`,
+    options: [
+        "3 days",
+        "4 days",
+        "5 days",
+        "6 days",
+    ],
+    correct: 3,
+    explanation: "6 days",
+},
+{
+    question: `Number of days of Special Casual Leave (SCL) admissible to woman Railway employee for self Tubectomy operation is ________`,
+    options: [
+        "10 days",
+        "12 days",
+        "14 days",
+        "15 days",
+    ],
+    correct: 2,
+    explanation: "14 days",
+},
+{
+    question: `Every Railway administration shall send each financial year a return in Form B appended to the Railway servants HOER rules 2005, so as to reach Regional Labour Commissioner not later than the ________ following the end of the financial year to which it relates.`,
+    options: [
+        "15th day of May",
+        "31st day of May",
+        "1st day of June",
+        "15th day of June",
+    ],
+    correct: 0,
+    explanation: "15th day of May",
+},
+{
+    question: `It is correct to say that the appointing authority shall, if is of the opinion that it is in the public interest to do so, have the absolute right to retire a group C employee of ________ age under 1802 R II.`,
+    options: [
+        "50 years",
+        "55 years",
+        "60 years",
+        "65 years",
+    ],
+    correct: 1,
+    explanation: "55 years",
+},
+{
+    question: `Every Gazetted Officer has to submit immovable property return annually before ________ to the Railway administration.`,
+    options: [
+        "31st January",
+        "31st March",
+        "31st April",
+        "31st December"
+    ],
+    correct: 0,
+    explanation: "31st January",
+},
+{
+    question: `Railway quarters can be retained for a period of ________ months on normal rent during LAP not exceeding 120 days`,
+    options: [
+        "2 months",
+        "3 months",
+        "4 months",
+        "5 months"
+    ],
+    correct: 2,
+    explanation: "4 months",
+},
+{
+    question: `What is the required training period for Electrical Signal Maintainer Gr.III recruited under Direct Recruitment?`,
+    options: [
+        "6 months",
+        "12 months",
+        "18 months",
+        "24 months",
+    ],
+    correct: 1,
+    explanation: "12 months",
+},
+{
+    question: `________ years of age relaxation is given to OBC candidates through direct recruitment in Railway Board examinations?`,
+    options: [
+        "2 years",
+        "3 years",
+        "4 years",
+        "5 years",
+    ],
+    correct: 1,
+    explanation: "3 years",
+},
+{
+    question: `What is the minimum service limit for transfer on administrative ground?`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "No minimum service limit",
+    ],
+    correct: 3,
+    explanation: "No minimum service limit",
+},
+{
+    question: `Period of suspension, unless reviewed, shall not be valid beyond _______`,
+    options: [
+        "45 days",
+        "60 days",
+        "90 days",
+        "120 days",
+    ],
+    correct: 2,
+    explanation: "90 days",
+},
+{
+    question: `The recovery of "Advance of Pay" on amount of transfer, is to be completed within _______ after effecting the transfer.`,
+    options: [
+        "2 months in equal instalments",
+        "3 months in equal instalments",
+        "4 months in equal instalments",
+        "5 months in equal instalments",
+    ],
+    correct: 1,
+    explanation: "3 months in equal instalments",
+},
+{
+    question: `The service rendered as Substitute by Teachers shall be counted for pensionary benefits from the date of completion of ________ of continuous service as Substitute, followed by absorption in a regular Group C post or Group D (erstwhile) post, without any break?`,
+    options: [
+        "2 months",
+        "3 months",
+        "4 months",
+        "5 months"
+    ],
+    correct: 1,
+    explanation: "3 months",
+},
+{
+    question: `Maximum encashment of Leave on Average Pay at as single instance is permitted upto ________ days`,
+    options: [
+        "5 days",
+        "10 days",
+        "15 days",
+        "20 days"
+    ],
+    correct: 1,
+    explanation: "10 days",
+},
+{
+    question: `For advertised tenders, the notice period for large value works shall not be less than ________ days`,
+    options: [
+        "14 days",
+        "21 days",
+        "28 days",
+        "35 days"
+    ],
+    correct: 1,
+    explanation: "21 days",
+},
+{
+    question: `On receipt of Letter of Acceptance of a work with the completion period less than 2 years, the contractor shall submit the detailed programme of work indicating the time schedule of various items of works in the form of Bar Chart/PERT/CPT within ________ days`,
+    options: [
+        "15 days",
+        "30 days",
+        "45 days",
+        "60 days"
+    ],
+    correct: 1,
+    explanation: "30 days",
+},
+{
+    question: `What is the minimum qualifying service required for eligibility of complimentary pass?`,
+    options: [
+        "10 years",
+        "15 years",
+        "20 years",
+        "25 years",
+    ],
+    correct: 2,
+    explanation: "20 years",
+},
+{
+    question: `As technical qualification, the tenderer must have successfully completed or substantially completed the prescribed categories of works during _______`,
+    options: [
+        "last 3 years",
+        "last 5 years",
+        "last 7 years",
+        "last 10 years",
+    ],
+    correct: 2,
+    explanation: "last 7 years",
+},
+{
+    question: `The currency of sanction accorded to an estimate shall ordinarily be __________`,
+    options: [
+        "3 years",
+        "4 years",
+        "5 years",
+        "6 years",
+    ],
+    correct: 2,
+    explanation: "5 years",
+},
+{
+    question: `Average emoluments shall be determined with reference to the emoluments drawn by Railway servant during last ________ months of his service`,
+    options: [
+        "6 months",
+        "8 months",
+        "10 months",
+        "12 months",
+    ],
+    correct: 2,
+    explanation: "10 months",
+},
+{
+    question: `In respect of Railway medical service officers study leave may be granted for ________ months for acquiring post graduate qualification?`,
+    options: [
+        "12 months",
+        "18 months",
+        "24 months",
+        "36 months",
+    ],
+    correct: 3,
+    explanation: "36 months",
+},
+{
+    question: `Reservation in promotion for Persons with Benchmark Disabilities (PwBDs) will lapse after a period of ________ years if remained unfilled after exchange of category?`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+    ],
+    correct: 1,
+    explanation: "2 years",
+},
+{
+    question: `For construction of new house, the maximum amount of House Building Allowance which can be sanctioned is equal to _______ basic pay, subject to a maximum of _______ lakh rupees?`,
+    options: [
+        "14 months, 15 lakh",
+        "24 months, 20 lakh",
+        "34 months, 25 lakh",
+        "44 months, 30 lakh",
+    ],
+    correct: 2,
+    explanation: "34 months, 25 lakh",
+},
+{
+    question: `Minimum notice period for quotation is ?`,
+    options: [
+        "7 days",
+        "10 days",
+        "14 days",
+        "21 days",
+    ],
+    correct: 0,
+    explanation: `7 days.
+    1. 30 Days – Normal Tenders
+    2. 21 Days – E Tenders – No Finance Concurrence – Up to Rs. 1 Crore
+    3. 14 Days - E Tenders – With Finance Concurrence – Up to Rs. 2 Crore
+    4. 14 Days – Limited / Special Limited Tenders
+    5. 7 Days – Quotations ( can be reduced to 1 day in case of urgency)`,
+},
+{
+    question: `As per GCC of services, minimum technical eligibility criteria is?`,
+    options: [
+        "Successful completion of atleast one work of 35% value of work during last 3 years",
+        "Successful completion of atleast one work of 35% value of work during last 7 years",
+        "Successful completion of two works of 50% value of the work during last 3 years",
+        "Successful completion of three works of 50% value of the work during last 7 years",
+    ],
+    correct: 0,
+    explanation: `Successful completion of atleast one work of 35% value of work during last 3 years.
+    1. 35 % of Advertised Value of Tender in the previous 3 FYs and Current FY
+    2. Satisfactorily completed a SSS - Similar Single Service (like RRR) Contract (which is specified by the competent authority. )
+    3. Satisfactorily completed means - Subject to payment of Bills.
+    4. By Private Individuals - Not accepted
+    5. By Public listed companies / Private ltd companies / Trusts whose annual turnover is Rs. 500 Crores and above.`,
+},
+{
+    question: `The term of Committee on Subordinate Legislation is ______`,
+    options: [
+        "6 months",
+        "1 year",
+        "2 years",
+        "3 years"
+    ],
+    correct: 1,
+    explanation: "1 year",
+},
+{
+    question: `Railway Convention Committee (RCC) constituted once in every ______ years`,
+    options: [
+        "2 years",
+        "3 years",
+        "4 years",
+        "5 years"
+    ],
+    correct: 3,
+    explanation: "5 years",
+},
+{
+    question: `A person can be chosen as a member of the executive or office bearer of a Trade Union after attaing the age of _______`,
+    options: [
+        "18 years",
+        "20 years",
+        "21 years",
+        "22 years"
+    ],
+    correct: 0,
+    explanation: "18 years",
+},
+{
+    question: `Staff belonging to SC/ST category can register their grievances with the Staff Welfare inspector at Unit or Divisional level, Headquarters level, such grievances should be resolved within _______ days.`,
+    options: [
+        "15 days",
+        "30 days",
+        "45 days",
+        "60 days"
+    ],
+    correct: 1,
+    explanation: "30 days",
+},
+{
+    question: `Any railway servant aggrieved by the declaration of classification made under rule 3 of Hours of Work and Period of Rest 2005, may within ________ days from the date of such declaration, prefer an appeal to the Regional Labour Commissioner.`,
+    options: [
+        "30 days",
+        "45 days",
+        "60 days",
+        "90 days"
+    ],
+    correct: 3,
+    explanation: "90 days",
+},
+{
+    question: `What is the minimum service required for a Railway servant to apply for Inter Railway Mutual Transfer (IRMT)?`,
+    options: [
+        "3 years",
+        "4 years",
+        "5 years",
+        "No minimum service required"
+    ],
+    correct: 3,
+    explanation: "No minimum service required",
+},
+{
+    question: `What is the minimum service required for payment of DLI?`,
+    options: [
+        "3 years",
+        "4 years",
+        "5 years",
+        "No minimum service required"
+    ],
+    correct: 2,
+    explanation: "5 years",
+},
+{
+    question: `Refusal of promotion - Debarred for _______ years and retained in the same station.`,
+    options: [
+        "1",
+        "2",
+        "3",
+        "4",
+    ],
+    correct: 0,
+    explanation: `1 (Refusal of promotion after 1 year debarment, his/her name shall be deleted from the panel and can be transferred to any other station)`,
+},
+{
+    question: `Minimum residency period for promotion ________ years, unless a longer period is prescribed.`,
+    options: [
+        "1",
+        "2",
+        "3",
+        "4",
+    ],
+    correct: 1,
+    explanation: `2`,
+},
+{
+    question: `Pre promotional training for the safety category posts covering entire syllabus to the SC/ST employees is not less than ________ hours.`,
+    options: [
+        "60",
+        "72",
+        "84",
+        "96",
+    ],
+    correct: 0,
+    explanation: `60`,
+},
+{
+    question: `After retirement of ________ years, initiation of Departmental proceedings needs the approval of the President of India.`,
+    options: [
+        "2",
+        "3",
+        "4",
+        "5",
+    ],
+    correct: 2,
+    explanation: `4`,
+},
+{
+    question: `Minimum how many years of service is required in parent Railway for transfer to other Railway on request?`,
+    options: [
+        "2 years",
+        "3 years",
+        "4 years",
+        "5 years",
+    ],
+    correct: 3,
+    explanation: `5 years. (For mutual transfer request minimum service is not required)`,
+},
+{
+    question: `Persons with disabilities are eligible for addition Casual leaves of _______ days in a calendar year.`,
+    options: [
+        "2",
+        "3",
+        "4",
+        "5",
+    ],
+    correct: 2,
+    explanation: `4 days.`,
+},
+{
+    question: `At Divisional level Permanent Negotiang Machinery (PNM) with an Union is conducted once in ________ months.`,
+    options: [
+        "2 months",
+        "3 months",
+        "4 months",
+        "5 months",
+    ],
+    correct: 0,
+    explanation: `2 months`,
+},
+{
+    question: `Minimum service required in lower grade for promotion to higher grade is ________ years.`,
+    options: [
+        "2 years",
+        "3 years",
+        "4 years",
+        "5 years",
+    ],
+    correct: 0,
+    explanation: `2 years`,
+},
+{
+    question: `Daily working hours of work-shop staff should not be more than ________ hours.`,
+    options: [
+        "8 hours",
+        "9 hours",
+        "10 hours",
+        "1 hours",
+    ],
+    correct: 1,
+    explanation: `9 hours`,
+},
+{
+    question: `A newly recruited Group C emmployee will be on probation for ________ years.`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+    ],
+    correct: 1,
+    explanation: `2 years`,
+},
+{
+    question: `What is the maximum period for which a minor penalty of witholding of increment can be imposed?`,
+    options: [
+        "2 years",
+        "3 years",
+        "4 years",
+        "5 years",
+    ],
+    correct: 1,
+    explanation: `3 years`,
+},
+
+{
+    question: `In case of minor son/daughter, application for appointment on compassionate grounds should be submitted within _______ period from the date of attaining majority.`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+    ],
+    correct: 1,
+    explanation: `2 years`,
+},
+{
+    question: `Annual Pension Adalat are held normally on ________ day of every year.`,
+    options: [
+        "1st January",
+        "15th January",
+        "1st December",
+        "15th December"
+    ],
+    correct: 3,
+    explanation: `15th December`,
+},
+{
+    question: `What is the minimum qualifying service required to qualify for medical benefits under the RELHS-1997 scheme in case of Voluntary Retirement?`,
+    options: [
+        "10 years",
+        "15 years",
+        "20 years",
+        "25 years"
+    ],
+    correct: 2,
+    explanation: `20 years`,
+},
+{
+    question: `For selections, vacancies are calculated on the basis of existing vacancies in the cadre plus those anticipated during the next _______ months.`,
+    options: [
+        "12 months",
+        "18 months",
+        "24 months",
+        "30 months",
+    ],
+    correct: 2,
+    explanation: `24 months`,
+},
+{
+    question: `The maximum period for which a Railway servant can ordinarily be placed under suspension in the first instance is ________`,
+    options: [
+        "30 days",
+        "45 days",
+        "60 days",
+        "90 days",
+    ],
+    correct: 3,
+    explanation: `90 days.`,
+},
+{
+    question: `Employees who are selected and promoted to Group B posts will be on probation for a period of ________`,
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years",
+    ],
+    correct: 0,
+    explanation: `1 year.`,
+},
+{
+    question: `What is the maximum period of leave that can be granted to an Apprentice Mechanic in Railway workshop on full stipend?`,
+    options: [
+        "Not exceeding 15 days in a year",
+        "Not exceeding 16 days in a year",
+        "Not exceeding 17 days in a year",
+        "Not exceeding 18 days in a year",
+    ],
+    correct: 1,
+    explanation: `Not exceeding 16 days in a year.`,
+},
+{
+    question: `In terms of Factories Act, 1948, "adult" means a person, who has completed ________ years of age.`,
+    options: [
+        "16 years",
+        "18 years",
+        "20 years",
+        "21 years",
+    ],
+    correct: 1,
+    explanation: `18 years.`,
+},
+{
+    question: `What is the notice period required to terminate the services of Probationary Officers and Group A & B Railway Servants on probation?`,
+    options: [
+        "1 month",
+        "2 months",
+        "3 months",
+        "4 months",
+    ],
+    correct: 2,
+    explanation: `3 months.`,
+},
+{
+    question: `In the case of Substitutes, authorised absence of not exceeding ________ during the preceding six months period is not considered as "Break in Service"`,
+    options: [
+        "10 days",
+        "15 days",
+        "20 days",
+        "25 days",
+    ],
+    correct: 2,
+    explanation: `20 days.`,
+},
+{
+    question: `Under Employees Compensation Act, 1923, within what time limit, the compensation to be paid?`,
+    options: [
+        "One month from the date it fell due",
+        "Two months from the date it fell due",
+        "Three months from the date it fell due",
+        "Four months from the date it fell due",
+    ],
+    correct: 0,
+    explanation: `One month from the date it fell due.`,
+},
+{
+    question: `When running staff are put to officiate in a "Running post" for more than ________ days, their pay in the higher post shall be fixed under the normal rules.`,
+    options: [
+        "20 days",
+        "25 days",
+        "30 days",
+        "45 days",
+    ],
+    correct: 2,
+    explanation: `30 days.`,
+},
+{
+    question: `The service rendered as Substitute by Teachers shall be counted for pensionary benefits from the date of completion of ________ of continuous service as Substitute followed by absorption in a regular Group C or Group D (erstwhile) post, without any break.`,
+    options: [
+        "3 months",
+        "4 months",
+        "5 months",
+        "6 months",
+    ],
+    correct: 0,
+    explanation: `3 months.`,
+},
+{
+    question: `The minimum age for direct recruitment to the post of Station Master in Indian Railways is ________ years.`,
+    options: [
+        "18 years",
+        "20 years",
+        "21 years",
+        "22 years",
+    ],
+    correct: 1,
+    explanation: `20 years.`,
+},
+{
+    question: `As per section 62(2)(a) of the Industrial Relations Code 2020, an employer of an industrial establishment shall not "Lock-out" any of his workers without giving them notice of Lock-out, within ________ days before the date of intended Lock-out.`,
+    options: [
+        "30 days",
+        "45 days",
+        "60 days",
+        "75 days",
+    ],
+    correct: 2,
+    explanation: `60 days.`,
+},
+{
+    question: 'What is the periodicity (in years) of the first POH of BCN/BCNA wagons?',
+    options: ['3', '4', '5', '6'],
+    correct: 3,
+    explanation: '6 years is the periodicity of the first POH of BCN/BCNA wagons.',
 },
 
 

@@ -1,80 +1,20 @@
-'use client'
+import { railwayGkQuizzes } from '@/assets/quizzes/railway-gk'
+import AomExamTest from '@/components/aom-tests/AomExamTest'
+import type { AomExamQuestion } from '@/lib/aom-exam'
 
-import QuizAttemptFooter from '@/components/quizzes/QuizAttemptFooter'
+const QUIZ_ID = 'railway-gk'
 
-import React from 'react'
-import { usePathname } from 'next/navigation'
+export default function RailwayGkQuizPage() {
+  const questions = (railwayGkQuizzes.quizzes ?? []) as AomExamQuestion[]
 
-import { RAILWAY_GK_QUIZ_CHAPTERS } from '@/lib/railway-gk-quiz-chapters'
-
-const RailwayGkQuizzesPage = () => {
-  const pathname = usePathname()
-
-            return (
-    <div className="min-h-screen bg-linear-to-br from-pink-50 via-rose-50 to-orange-50 py-8 sm:py-12">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mb-8 text-center sm:mb-12">
-          <h1 className="mb-4 bg-linear-to-r from-pink-600 via-rose-600 to-orange-600 bg-clip-text text-3xl font-bold text-transparent sm:mb-6 sm:text-4xl md:text-5xl lg:text-6xl">
-            Railway GK
-          </h1>
-
-          <div className="mx-auto max-w-3xl rounded-xl border border-white/20 bg-white/80 p-4 shadow-lg backdrop-blur-sm sm:rounded-2xl sm:p-6">
-            <p className="mb-3 text-sm text-gray-600 sm:mb-4 sm:text-base md:text-lg">
-              Practice Railway GK questions chapter-wise in exam mode
-            </p>
-            <p className="text-xs text-gray-500 sm:text-sm">
-              Choose a chapter below and attempt it with timer, palette, and answer key
-            </p>
-          </div>
-            </div>
-
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 sm:gap-6 lg:gap-8">
-          {RAILWAY_GK_QUIZ_CHAPTERS.map((chapter) => {
-            const href = `/quizzes/railway-gk/${chapter.slug}`
-            const isActive = pathname === href
-                return (
-              <div key={chapter.slug}>
-                <div
-                  className={`flex h-full flex-col overflow-hidden rounded-xl border border-white/20 bg-white/90 shadow-lg backdrop-blur-sm transition-all duration-300 hover:shadow-2xl sm:rounded-2xl ${
-                    isActive ? 'ring-2 ring-rose-500 ring-offset-2' : ''
-                  }`}
-                >
-                  <div className={`relative overflow-hidden bg-linear-to-r ${chapter.color} p-4 sm:p-6`}>
-                    <div className="absolute inset-0 bg-black/5" />
-                    <div className="relative z-10 flex items-start justify-between">
-                      <div className="flex-1">
-                        <div className="mb-2 text-3xl sm:text-4xl">{chapter.icon}</div>
-                        <h3 className="mb-1 line-clamp-2 text-lg font-bold text-white sm:text-xl">
-                          {chapter.shortTitle}
-                        </h3>
-                      </div>
-            </div>
-          </div>
-
-                  <div className="flex flex-1 flex-col p-4 sm:p-6">
-                    <p className="mb-4 flex-1 line-clamp-3 text-sm text-gray-600 sm:text-base">
-                      {chapter.description}
-                    </p>
-
-                    <QuizAttemptFooter href={href} colorClass={chapter.color} />
-                  </div>
-                </div>
-              </div>
-                )
-              })}
-          </div>
-
-        <div className="mt-12 text-center">
-          <div className="inline-block rounded-xl border border-white/20 bg-white/60 p-6 shadow-lg backdrop-blur-sm">
-            <p className="text-sm text-gray-600">
-              <span className="font-semibold text-rose-600">{RAILWAY_GK_QUIZ_CHAPTERS.length}</span>{' '}
-              Railway GK quizzes available
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
+  return (
+    <AomExamTest
+      title="Railway GK"
+      categoryId="railway-gk"
+      quizId={QUIZ_ID}
+      questions={questions}
+      backHref="/quizzes"
+      backLabel="Back to Quizzes"
+    />
   )
 }
-
-export default RailwayGkQuizzesPage

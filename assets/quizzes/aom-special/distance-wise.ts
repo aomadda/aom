@@ -522,7 +522,7 @@ export const distanceWise = {
     explanation: `100 mm.`,
 },
 {
-    question: `During movement of ODCs in 25 kV AC electrified sections, OHEM must be switched off when the clearance from the contact wire is less than ______`,
+    question: `During movement of ODCs in 25 kV AC electrified sections, OHE must be switched off when the clearance from the contact wire is less than ______`,
     options: ['200 mm', '250 mm', '270 mm', '300 mm'],
     correct: 0,
     explanation: `200 mm.`, 
@@ -544,6 +544,80 @@ export const distanceWise = {
     correct: 1,
     explanation: '25 kms',
 },
+{
+    question: `The Trip allowance to the running staff working the Coal Pilots shall be paid at what rate for eight hours of work?`,
+    options: [
+        "120 km",
+        "140 km",
+        "160 km",
+        "180 km",
+    ],
+    correct: 2,
+    explanation: "160 km",
+},
+{
+    question: `Each Railway shall identify sections and circumstances which do not have the potential for enabling the running staff to earn adequate kilometrage within the stipulated duty hours and the Running staff shall be paid Minimum Guaranteed Kilometrage Allowance (MGKA), at the rate of _________ for the full stipulated duty hours`,
+    options: [
+        "100 km",
+        "110 km",
+        "120 km",
+        "130 km"
+        
+    ],
+    correct: 2,
+    explanation: "120 km",
+},
+{
+    question: `When running staff are detained at outstations for more than 16 hours from the time they sign off duty, they shall be credited with ______ as "Outstation Detention Allowance", for every 24 hours or part thereof after the expiry of 16 hours from the time they sign off duty?`,
+    options: [
+        "70 kms",
+        "80 kms",
+        "90 kms",
+        "100 kms",
+    ],
+    correct: 0,
+    explanation: "70 kms",
+},
+{
+    question: `Transport Allowance is given to Railway employees whose residence is at least ________ km away from the place of office?`,
+    options: [
+        "1.5 km",
+        "2 km", 
+        "3 km",
+        "No such restriction on distance",
+    ],
+    correct: 3,
+    explanation: "No such restriction on distance",
+},
+{
+    question: `For Fixed Medical Allowance, the miminum distance required from residence to Railway hospital is ________ kms.`,
+    options: [
+        "2 kms",
+        "2.5 kms",
+        "3 kms",
+        "3.5 kms",
+    ],
+    correct: 1,
+    explanation: `2.5 kms.`,
+},
+{
+    question: `For Breakdown specials and Medical Relief Trains, the computation of kilometrage shall be at the rate of _________ per hour from "signing on" to "signing off"`,
+    options: [
+        "20 kms",
+        "25 kms",
+        "30 kms",
+        "35 kms",
+    ],
+    correct: 1,
+    explanation: `25 kms.`,
+},
+{
+    question: `If outside station limits, distance between two trains is _______ meters or more, such occurance may not be treated as averted collision`,
+    options: ['300', '400', '500', '600'],
+    correct: 1,
+    explanation: `The correct answer is 400.`,
+},
+
 
 
 

@@ -29,7 +29,7 @@ export const authorizationPermissions = {
     question: 'According to the Preferential Traffic Order, who is the Accepting authority for programmed traffic of POL under Priority C?',
     options: ['Central Government', 'DRM', 'Railway Board', 'General Manager'],
     correct: 2,
-    explanation: 'According to the Preferential Traffic Order, the Railway Board is the Accepting authority for programmed traffic of POL under Priority C.',
+    explanation: 'Railway Board',
 },
 {
     question: 'Who is the principal technical advisor to Central Government on matters pertaining to Commissioners of Railway Safety?',
@@ -490,8 +490,549 @@ export const authorizationPermissions = {
     correct: 0,
     explanation: 'Sr.DCM is the correct answer.',
 },
+{
+    question: `What does Annexure-I of MSOP contain?`,
+    options: [
+        "Negative powers of GM",
+        "Powers of DRM",
+        "Items requiring personal approval of GM",
+        "Powers of PHOD/CHOD"
+    ],
+    correct: 0,
+    explanation: "Negative powers of GM",
+},
+{
+    question: "All requests for Compassionate Ground Appointment (CGA) submitted within the prescribed period of 5 years from the date of death/medical invalidation or 2 years of attained majority for ward registerred earlier as minor, whichever is later, shall be finalized/decided by _______",
+    options: [
+        "DRM/CWM/PHOD",
+        "GM",
+        "Railway Board",
+        "None of the above"
+    ],
+    correct: 1,
+    explanation: "GM",
+},
+{
+    question: `Who among the following has been vested with the right of withholding or withdrawing a pension or gratuity, or both, either in full or in part, whether permanently or for a specified period?`,
+    options: [
+        "The Railway Board",
+        "The General Manager",
+        "The Divisional Railway Manager",
+        "The President of India"
+    ],
+    correct: 3,
+    explanation: "The President of India",
+},
+{
+    question: `According to Article 112(1) of the Indian Constitution, who is responsible for causing the "Annual financial statement" to be laid before the House of the Parliament?`,
+    options: [
+        "The President",
+        "The Prime Minister",
+        "The Speaker of the Lok Sabha",
+        "The Chief Justice of India",
+    ],
+    correct: 0,
+    explanation: "The President",
+},
+{
+    question: "Who is the Chairman of Headquarter level committee of SBF?",
+    options: [
+        "DRM",
+        "GM",
+        "AGM",
+        "PCSO"
+    ],
+    correct: 3,
+    explanation: "PCSO",
+},
+{
+    question: `Who is the President of the PREM meeting at Divisional level?`,
+    options: [
+        "ADRM",
+        "DRM",
+        "DPO",
+        "DOM"
+    ],
+    correct: 1,
+    explanation: "DRM",
+},
+{
+    question: `In Railways, when the wrongful/excess payment has been made to Railway employee, who among the following has got powers to accord sanction for waiver from the recovery of overpayments upto 2,00,000/-?`,
+    options: [
+        "GM with PFA concurrence",
+        "Chairman & CEO with the concurrence of the concurrence of Member (Finance)",
+        "Department of Expenditure, Ministry of Finance",
+        "None of the above"
+    ],
+    correct: 1,
+    explanation: "Chairman & CEO with the concurrence of the concurrence of Member (Finance)",
+},
+{
+    question: `RRC functions are direct contorl of ________`,
+    options: [
+        "RRCB",
+        "RRB in the jurisdiction of the Railway",
+        "PCPO of concerned zone",
+        "None of the above"
+    ],
+    correct: 2,
+    explanation: "PCPO of concerned zone",
+},
+{
+    question: `Which ministry decides a Railway line be strategic?`,
+    options: [
+        "Ministry of Railways",
+        "Ministry of Finance",
+        "Ministry of Home Affairs",
+        "Ministry of Defence"
+    ],
+    correct: 3,
+    explanation: "Ministry of Defence",
+},
+{
+    question: `After retirement of Railway employee, a charge-sheet to him can be issued only by the _______`,
+    options: [
+        "Commissioner of Railway",
+        "General Manager",
+        "Railway Board",
+        "President of India"
+    ],
+    correct: 3,
+    explanation: "President of India",
+},
+{
+    question: `Who is the competent authority to first time appointments to a Group A post?`,
+    options: [
+        "General Manager",
+        "Railway Board",
+        "Minister of Railways",
+        "President of India"
+    ],
+    correct: 3,
+    explanation: "President of India",
+},
+{
+    question: `The posts are declared as "Selection" or "Non-selection" for the purppose of promotion by _______ depending upon the requirement of the service.`,
+    options: [
+        "DRM",
+        "GM",
+        "PHOD",
+        "Railway Board"
+    ],
+    correct: 3,
+    explanation: "Railway Board",
+},
+{
+    question: `Who is the President and Secretary for "Participation of Railway Employees in the Management (PREM)" meetings from Railway side at Division level?`,
+    options: [
+        "DRM & Sr.DPO",
+        "DRM & Sr.DSO",
+        "ADRM & Sr.DPO",
+        "ADRM & Sr.DSO",
+    ],
+    correct: 0,
+    explanation: "DRM & Sr.DPO",
+},
+{
+    question: `General Financial Rules (GFR) are framed by ______`,
+    options: [
+        "CAG",
+        "NITI Aayog",
+        "Ministry of Finance",
+        "Ministry of Commerce"
+    ],
+    correct: 2,
+    explanation: "Ministry of Finance",
+},
+{
+    question: `Powers to dispense with tenders and accept quotation for works valuing 10 laksh rupees rest with _______`,
+    options: [
+        "GM",
+        "DRM",
+        "JAG",
+        "PHOD"
+    ],
+    correct: 3,
+    explanation: "PHOD",
+},
+{
+    question: `Trial and Expenditure works up to 10 lakhs rupees can be sanctioned by ________`,
+    options: [
+        "DRM",
+        "GM",
+        "PHOD",
+        "Railway Board"
+    ],
+    correct: 1,
+    explanation: "GM",
+},
+{
+    question: `Where the Appointing authority is not available, who should be treated as the Appointing authority?`,
+    options: [
+        "DRM",
+        "GM",
+        "Controlling Officer",
+        "CPO"
+    ],
+    correct: 1,
+    explanation: "GM",
+},
+{
+    question: `The order for arrear claims beyond three years for amount more than 10,000/- shall be given by ______`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Railway Board"
+    ],
+    correct: 3,
+    explanation: "Railway Board",
+  },
+  {
+    question: `Who is the authority competent to grant lower/upper age relaxation for recruitment of sportspersons in the Railway through talent scouting?`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Railway Board"
+    ],
+    correct: 3,
+    explanation: "Railway Board",
+},
+{
+    question: `Who is competent to reappoint an employee who has resigned from services?`,
+    options: [
+        "Brach Officer",
+        "DRM",
+        "GM",
+        "Railway Board",
+    ],
+    correct: 0,
+    explanation: "Branch Officer",
+},
+{
+    question: `Who is the appointing authority for Group D in level-1(GP 1800/-)`,
+    options: [
+        "Junior Scale Officer",
+        "Senior Scale Officer",
+        "JAG Officer",
+        "SAG Officer",
+    ],
+    correct: 0,
+    explanation: "Junior Scale Officer",
+},
+{
+    question: `Who among these is authorized to decide the final HOER classification of Engineering Gatemen at level crossing gates?`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Sr.DPO"
+    ],
+    correct: 2,
+    explanation: "PCPO",
+},
+{
+    question: `Who is the accepting authority to accept the resignation of the Group A/Jr.Scale officer?`,
+    options: [
+        "GM",
+        "PHOD",
+        "Railway Board",
+        "President"
+    ],
+    correct: 3,
+    explanation: "President",
+},
+{
+    question: `Joining time can be extended upto 30 days by ________`,
+    options: [
+        "DRM",
+        "GM",
+        "Sr.DPO",
+        "PCPO"
+    ],
+    correct: 0,
+    explanation: "DRM",
+},
+{
+    question: `Extension of Joining time beyond 30 days is granted by ________`,
+    options: [
+        "DRM",
+        "GM",
+        "Sr.DPO",
+        "Railway Board"
+    ],
+    correct: 3,
+    explanation: "Railway Board",
+},
+{
+    question: `Under Conduct rules, _________ may permit collection of subscription for celebrating religious festivals in respect of all staff working under him.`,
+    options: [
+        "GM",
+        "DRM",
+        "PCPO",
+        "Railway Board",
+    ],
+    correct: 0,
+    explanation: "GM",
+},
+{
+    question: `Who is the appointing authority for the post in Level-1?`,
+    options: [
+        "Junior scale officer",
+        "Senior scale officer",
+        "JAG officer",
+        "DRM",
+    ],
+    correct: 0,
+    explanation: "Junior scale officer",
+},
+{
+    question: `Who is empowered to grant permission to change the classification of Railway employees under HOER?`,
+    options: [
+        "GM",
+        "DRM",
+        "PCPO",
+        "Railway Board"
+    ],
+    correct: 2,
+    explanation: "PCPO",
+},
+{
+    question: `Variation beyond 150% of the contract value requires the sanction of _______`,
+    options: [
+        "DRM",
+        "GM",
+        "PHOD",
+        "Railway Board"
+    ],
+    correct: 1,
+    explanation: "GM",
+},
+{
+    question: `Who is the competent authority to confirm an officer in Group A on probation if he has satisfactorily completed his probation period?`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Railway Board",
+    ],
+    correct: 1,
+    explanation: "GM",
+},
+{
+    question: `Under the Industrial Disputes Act 1947, the person who mediates and promotes the settlement of industrial disputes is known as ________`,
+    options: [
+        "Coordinating officer",
+        "Conciliation officer",
+        "Liason officer",
+        "Dispute resolution officer",
+    ],
+    correct: 1,
+    explanation: "Conciliation officer",
+},
+{
+    question: `Who presides over the Divisional Staff Benefit Fund committee?`,
+    options: [
+        "DRM",
+        "ADRM",
+        "Sr.DPO",
+        "Sr.DFM",
+    ],
+    correct: 2,
+    explanation: "Sr.DPO",
+},
+{
+    question: `RRC functions under the direct control of the`,
+    options: [
+        "RRCB",
+        "RRB in the jurisdiction of the Railway",
+        "PCPO of concerned Railway",
+        "None of the above",
+    ],
+    correct: 2,
+    explanation: "PCPO of concerned Railway",
+},
+{
+    question: `Who is empowered to grant study leave to a JAG officer for pursuing a course outside India?`,
+    options: [
+        "GM",
+        "PCPO",
+        "Railway Board",
+        "Ministry of Railways"
+    ],
+    correct: 2,
+    explanation: "Railway Board",
+},
+{
+    question: `All out-of-turn transfers in Indian Railways can be accepted by _______`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Railway Board"
+    ],
+    correct: 1,
+    explanation: "GM",
+},
+{
+    question: `3 member committee for selections of Non-gazetted posts below Grade Pay 4200/- level of not less than _______`,
+    options: [
+        "JAG",
+        "JTS",
+        "STS",
+        "None of the above"
+    ],
+    correct: 2,
+    explanation: `STS (Senior Time Scale)`,
+},
+{
+    question: `4 member committee for selections of Non-gazetted posts Grade Pay 4200/- and abovelevel of not less than _______`,
+    options: [
+        "JAG",
+        "JTS",
+        "STS",
+        "None of the above"
+    ],
+    correct: 0,
+    explanation: `JAG (Junior Administrative Grade)`,
+},
+{
+    question: `3 member committee for selections of Gazetted posts - level of not less than _______`,
+    options: [
+        "JAG",
+        "SAG",
+        "HAG",
+        "None of the above"
+    ],
+    correct: 0,
+    explanation: `HAG (Higher Administrative Grade)`,
+},
+
+{
+    question: `Supplementary exam for selections - normally not more than one, if second supplementary exam, with the approval of _______`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Railway Board"
+    ],
+    correct: 2,
+    explanation: `PCPO (Principal Chief Personnel Officer)`,
+},
+{
+    question: `Trade test is conducted by Junior Time Scale (JTS) officer and the result will be approved by _______ officer`,
+    options: [
+        "JAG",
+        "SAG",
+        "HAG",
+        "None of the above"
+    ],
+    correct: 0,
+    explanation: `JAG (Junior Administrative Grade)`,
+},
+{
+    question: `For Group C staff, where records or appointment letter to show the actual authority of such staff are not available ________ will become the Appointing Authority.`,
+    options: [
+        "DRM",
+        "GM",
+        "PHOD",
+        "PCPO"
+    ],
+    correct: 1,
+    explanation: `GM`,
+},
+{
+    question: `Who is the competent authority to create a Group C posts?`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Railway Board"
+    ],
+    correct: 0,
+    explanation: `DRM`,
+},
+{
+    question: `Who is competent to impose the Penalty of Compulsory Retirement, Removal or dismissal from service?`,
+    options: [
+        "Appointing Authority",
+        "Disciplinary Authority",
+        "Controlling Officer",
+        "Railway Board"
+    ],
+    correct: 1,
+    explanation: `Disciplinary Authority`,
+},
+{
+    question: `Who is the competent to grant upper age relaxation in making appointments on compassionate grounds to a candidate under consideration for offer a post in level-6 of 7th CPC Pay Matrix?`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Railway Board"
+    ],
+    correct: 1,
+    explanation: `GM`,
+},
+{
+    question: `Powers to relax lower age limit upto one year in case of candidate under consideration for appointment on sports quota rests with ________`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Railway Board"
+    ],
+    correct: 3,
+    explanation: `Railway Board`,
+},
+{
+    question: `Who is competent to fix the initial pay of candidate appointed on compassionate grounds at a stage higher than that normally admissible under the rules, if the same warrant?`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Railway Board"
+    ],
+    correct: 3,
+    explanation: `Railway Board`,
+},
+{
+    question: `Who is the competent authority to approve the recruitment under Scouts & Guides quota & Cultural Quota and Open advertisement sports quota?`,
+    options: [
+        "DRM",
+        "GM",
+        "PCPO",
+        "Railway Board"
+    ],
+    correct: 1,
+    explanation: `GM`,
+},
+{
+    question: `Where a selection panel has been approved by DRM in a Division and the panel needs modification on account of procedural irregularities, who among the following is the Approving Authority?`,
+    options: [
+        "PHOD",
+        "GM",
+        "PCPO",
+        "Head of the Department",
+    ],
+    correct: 0,
+    explanation: `PHOD.`,
+},
 
 
+
+{
+    question: `In Ministry of Railways, who has got the power to accord approval for creation of new posts equivalent to SAG and above levels (pay level-14 and above)?`,
+    options: [
+        "Railway Board",
+        "Railway Minister",
+        "Finance Minister",
+        "Appointment committee of the Cabinet"
+    ],
+    correct: 3,
+    explanation: `Appointment committee of the Cabinet.`,
+},
 {
     question: ``,
     options: [

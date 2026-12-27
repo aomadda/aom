@@ -149,6 +149,54 @@ export const overDimensionalConsignment = {
   correct: 1,
   explanation: `The correct answer is Day light hours.`,
 },
+{
+  question: 'Sanction for movement of C class ODC is issued by _______',
+  options: ['CRS', 'DRM', 'GM', 'PCOM'],
+  correct: 0,
+  explanation: 'CRS is the issuing authority for sanction for movement of C class ODC.',
+},
+{
+  question: 'Who will be the Nodal Officer to process the case for giving permission for Over Dimensional Consignment (ODC) on multi Axle trailers through Railway Level crossing?',
+  options: ['Sr. DOM', 'Sr. DEN', 'Sr. DSTE', 'Sr. DSO'],
+  correct: 0,
+  explanation: 'The Nodal Officer to process the case for giving permission for Over Dimensional Consignment (ODC) on multi Axle trailers through Railway Level crossing is Sr. DOM.',
+},
+{
+  question: `Over Dimensional Consignment movement approval and linking is done with _______`,
+  options: ['COA', 'ICMS', 'RMS', 'TMS'],
+  correct: 3,
+  explanation: `The correct answer is TMS.`,
+},
+{
+  question: `Who permits to operate ODC of "A" class in Inter Railway?`,
+  options: ['CRS', 'GM', 'DRM', 'PCOM of the same zone and PCOM of the railway concerned'],
+  correct: 0,
+  explanation: `The correct answer is PCOM of the same zone and PCOM of the railway concerned.`,
+},
+{
+  question: `The permission for movement of "C" class ODC is given by _______`,
+  options: ['CRS', 'GM', 'PCOM', 'Railway Board'],
+  correct: 0,
+  explanation: `The correct answer is CRS.`,
+},
+{
+  question: `Who will be the Nodal officer to process the case for giving permission for Over Dimensional Consignment (ODC) on multi Axle trailers through Railway level crossing?`,
+  options: ['Sr.DOM', 'Sr.DSTE', 'Sr.DEP', 'Sr.DGM'],
+  correct: 0,
+  explanation: `Sr.DOM.`,
+},
+{
+  question: `In case of ODC, what is the minimum gross clearance from from the over head contact wire that can be permitted over electrified section?`,
+  options: ['100 mm', '150 mm', '175 mm', '200 mm'],
+  correct: 0,
+  explanation: `100 mm.`,
+},
+{
+  question: `During movement of ODCs in 25 kV AC electrified sections, OHE must be switched off when the clearance from the contact wire is less than ______`,
+  options: ['200 mm', '250 mm', '270 mm', '300 mm'],
+  correct: 0,
+  explanation: `200 mm.`, 
+},
 
 ],
 }

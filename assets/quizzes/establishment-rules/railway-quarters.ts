@@ -107,6 +107,18 @@ export const railwayQuartersQuizzes = {
                 correct: 2,
                 explanation: "4 months, 4 months",
               },
+              {
+                question: "Railway quarters can be retained for a period of _______ on normal rent during LAP not exceeding 120 days",
+                options: [
+                    "3 months",
+                    "4 months",
+                    "5 months",
+                    "6 months"
+                ],
+                correct: 1,
+                explanation: "4 months",
+            },
+            
         ]
     }
 }

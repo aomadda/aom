@@ -140,6 +140,117 @@ export const specialCasualLeave = {
   explanation: "May be granted (Railway Board 28.11.2024, Paragraph 3)",
 },
 {
+  question: `(A) Special casual leave is admissible to both the permanent and temporary employees.
+  (B) Special casual leave not exceeding 30 days in a calendar year excluding Sundays/Holidays, may granted to employees who participate in cultural activities like Drama, Music, and take in part in inter-railway, inter-divisional competitions`,
+  options: [
+      "Only A",
+      "Only B",
+      "Both A and B",
+      "Neither A nor B",
+  ],
+  correct: 2,
+  explanation: "Both A and B",
+},
+{
+  question: `Central Government employees, including Railway employees, donating their organ to another human being is entitled for how many days of Special Casual Leave (SCL) maximum?`,
+  options: [
+      "35 days",
+      "40 days",
+      "42 days",
+      "45 days",
+  ],
+  correct: 2,
+  explanation: "42 days",
+},
+{
+  question: `In self-hospitalisation due to post vasectomy complications, the male employee is entitled to special casual leave for _______`,
+  options: [
+      "7 days",
+      "10 days",
+      "14 days",
+      "Full period of hospitalisation"
+  ],
+  correct: 3,
+  explanation: "Full period of hospitalisation",
+},
+{
+  question: `How many days of Special Casual Leave is granted to a male Government servant when their wife undergoes tubectomy operation for the second time (in case of failure of the first time)`,
+  options: [
+      "2 days",
+      "3 days",
+      "4 days",
+      "5 days"
+  ],
+  correct: 1,
+  explanation: "3 days",
+},
+{
+  question: `If a Special Leave Petition (SLP) is to be filed against the order of a High Court in the Supreme Court, it should be filed within ______ months from the date of the judgement.`,
+  options: [
+      "2 months",
+      "3 months",
+      "4 months",
+      "5 months",
+  ],
+  correct: 1,
+  explanation: "3 months",
+},
+{
+  question: `Number of Special Casual Leaves (SCL) granted to male Railway employee when his wife undergoes tubectomy operation is ________`,
+  options: [
+      "3 days",
+      "5 days",
+      "7 days",
+      "10 days",
+  ],
+  correct: 2,
+  explanation: "7 days",
+},
+{
+  question: `Number of Special Casual Leaves (SCL) granted to female Railway employee for insertion of IUD is ________`,
+  options: [
+      "1 day",
+      "2 days",
+      "3 days",
+      "4 days",
+  ],
+  correct: 0,
+  explanation: "1 day",
+},
+{
+  question: `Number of days of Special Casual Leave (SCL) admissible to woman Railway employee when her husband undergoes vasectomy operation is ________`,
+  options: [
+      "1 day",
+      "2 days",
+      "3 days",
+      "4 days",
+  ],
+  correct: 0,
+  explanation: "1 day",
+},
+{
+  question: `Number of days of Special Casual Leave (SCL) admissible to male Railway employee undergoes for  self-vasectomy operation is ________`,
+  options: [
+      "3 days",
+      "4 days",
+      "5 days",
+      "6 days",
+  ],
+  correct: 3,
+  explanation: "6 days",
+},
+{
+  question: `Number of days of Special Casual Leave (SCL) admissible to woman Railway employee for self Tubectomy operation is ________`,
+  options: [
+      "10 days",
+      "12 days",
+      "14 days",
+      "15 days",
+  ],
+  correct: 2,
+  explanation: "14 days",
+},
+{
   question: ``,
   options: [
       "",

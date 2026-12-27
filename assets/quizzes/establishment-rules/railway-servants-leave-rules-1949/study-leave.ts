@@ -106,5 +106,49 @@ export const studyLeave = {
         correct: 2,
         explanation: 'Pay, DA, HRA is the eligible for during Study leave availed in India, an employee.',
     },
+    {
+      question: `Who is empowered to grant study leave to a JAG officer for pursuing a course outside India?`,
+      options: [
+          "GM",
+          "PCPO",
+          "Railway Board",
+          "Ministry of Railways"
+      ],
+      correct: 2,
+      explanation: "Railway Board",
+  },
+  {
+    question: "Maximum study leave may be granted at a time for how much time?",
+    options: [
+        "1 year",
+        "2 years",
+        "3 years",
+        "4 years"
+    ],
+    correct: 0,
+    explanation: "1 year",
+},
+{
+  question: `Employees proceeding on study leave are entitled to House Rent Allowance (HRA) and Compensatory (City) Allowance for the first _______ days of the study leave without production of any certificate.`,
+  options: [
+      "90 days",
+      "120 days",
+      "150 days",
+      "180 days",
+  ],
+  correct: 3,
+  explanation: "180 days",
+},
+{
+  question: `In respect of Railway medical service officers study leave may be granted for ________ months for acquiring post graduate qualification?`,
+  options: [
+      "12 months",
+      "18 months",
+      "24 months",
+      "36 months",
+  ],
+  correct: 3,
+  explanation: "36 months",
+},
 ],
 }

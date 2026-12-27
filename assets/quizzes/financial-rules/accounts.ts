@@ -1129,6 +1129,293 @@ export const accounts = {
   correct: 1,
   explanation: 'Voted, Charged is the correct answer.',
 },
+{
+  question: `Which of the following is NOT a function of Accounts department`,
+  options: [
+      "Accounts keeping",
+      "Budget preparation",
+      "Financial advice",
+      "Internal check"
+  ],
+  correct: 1,
+  explanation: "Budget preparation",
+},
+{
+  question: `The object of a ___________ is to compare the cost of work actually constructed with those provided in the last sanctioned estimate.`,
+  options: [
+      "Stock taking estimate",
+      "Completion estimate",
+      "Completion report",
+      "Revised estimate"
+  ],
+  correct: 2,
+  explanation: "Completion report",
+},
+{
+  question: `In Railways all adjustments, other than cash transactions, are done through _______`,
+  options: [
+      "Journal vouchers",
+      "Miscellaneous cash receipts",
+      "CO7",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "Journal vouchers",
+},
+{
+  question: `The detailed distribution of budget allotment made by Railway Board for various sanctioned works is given in ________`,
+  options: [
+      "Blue book",
+      "White book",
+      "Pink book",
+      "Yellow book"
+  ],
+  correct: 2,
+  explanation: "Pink book",
+},
+{
+  question: `The report of CAG of India presented to the Parliament is taken up for consideration by _______`,
+  options: [
+      "Public Accounts Committee",
+      "Estimates Committee",
+      "Finance Committee",
+      "None of the above",
+  ],
+  correct: 0,
+  explanation: "Public Accounts Committee",
+},
+{
+  question: `What does Part - II of Audit Note deal with _______`,
+  options: [
+      "Minor and routine matters on the items noticed by Audit while checking records of Accounts office",
+      "More important and serious matters during checking of executive offices",
+      "Minor matters on noticed by Audit during verification of station inspection",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "Minor and routine matters on the items noticed by Audit while checking records of Accounts office",
+},
+{
+  question: `Irrespective of the purpose for which the land is taken up permanently, the acquisition cost of land is booked to _______`,
+  options: [
+      "Capital",
+      "Revenue",
+      "DF",
+      "DRF"
+  ],
+  correct: 0,
+  explanation: "Capital",
+},
+{
+  question: `It is the responsibility of Accounts Stock Verifier that all items are verified in the Depot as per the procedure and there are no items left ________`,
+  options: [
+      "Except scrap",
+      "Except petty items",
+      "Except damaged items",
+      "Unverified"
+  ],
+  correct: 3,
+  explanation: "Unverified",
+},
+{
+  question: `Which department on Indian Railways maintains the Service Records of Gazetted Officers?`,
+  options: [
+      "Accounts",
+      "Personnel",
+      "Stores",
+      "Vigilance"
+  ],
+  correct: 0,
+  explanation: "Accounts",
+},
+{
+  question: `Who can close the Part-II Audit Inspection Report?`,
+  options: [
+      "The Chief Account Officer",
+      "Associate Accountants of the Executive on receiving satisfactory reply from executive department",
+      "Directly by the executive department",
+      "General Manager"
+  ],
+  correct: 1,
+  explanation: "Associate Accountants of the Executive on receiving satisfactory reply from executive department",
+},
+{
+  question: `Audit objections raised on Accounts as a result of voucher check are called _______.`,
+  options: [
+      "Audit Note",
+      "Audit Inspection Report",
+      "Audit Observation",
+      "Audit Report"
+  ],
+  correct: 0,
+  explanation: "Audit Note",
+},
+{
+  question: `_________ of any Audit Inspection Report pertains to minor routine matters, not considered as important matter.`,
+  options: [
+      "Part I",
+      "Part II",
+      "Part III",
+      "Part IV"
+  ],
+  correct: 1,
+  explanation: "Part II",
+},
+{
+  question: `Which department on Indian Railways maintains the Service Reocrds of Gazetted Railway Officers?`,
+  options: [
+      "Accounts Department",
+      "Personnel Department",
+      "Vigilance Department",
+      "Railway Board"
+  ],
+  correct: 0,
+  explanation: "Accounts Department",
+},
+{
+  question: `Administrative audit is a check of ________`,
+  options: [
+      "Sanctions",
+      "Calculations",
+      "Classification of expenditure",
+      "All of the above",
+  ],
+  correct: 0,
+  explanation: "Sanctions",
+},
+{
+  question: `Delay in replying to Special letters issued by Audit Department may lead to their conversion into _______`,
+  options: [
+      "Audit para",
+      "Audit note",
+      "Draft para",
+      "Draft note",
+    
+  ],
+  correct: 2,
+  explanation: "Draft para",
+},
+{
+  question: `Traffic Book Part - A deals with _______`,
+  options: [
+      "Accounts office balance sheet",
+      "Appointment",
+      "Originating station earnings",
+      "None of the above"
+  ],
+  correct: 2,
+  explanation: "Originating station earnings",
+},
+{
+  question: `The following is not accounted under other coaching earnings.`,
+  options: [
+      "Parcel traffic",
+      "Passenger fare",
+      "TTE earnings",
+      "Luggage earnings"
+  ],
+  correct: 1,
+  explanation: "Passenger fare",
+},
+{
+  question: `Net earning is _______`,
+  options: [
+      "Difference between Gross earnings and working expenses excluding suspense",
+      "Difference between Gross earnings and working expenses",
+      "Difference between Gross earnings and working expenses excluding suspense including DRF",
+      "Difference between Gross earnings and working expenses excluding suspense including DRF and Pension fund"
+  ],
+  correct: 3,
+  explanation: "Difference between Gross earnings and working expenses excluding suspense including DRF and Pension fund",
+},
+{
+  question: `Traffic suspense consists of _______`,
+  options: [
+      "Station outstanding",
+      "Accounts office outstanding",
+      "Cash in transit and balance under Demands recoverable",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `Which among the following is coming under Sundry Revenue?`,
+  options: [
+      "Land lease, land monetization/property development",
+      "Advertisement fees & non-fare revenue activities",
+      "Interest and maintenance charges on account of assisted sidings, saloons, postal vehicles etc.",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `Replies to Audit inspection reports of executives offices should be sent by ________`,
+  options: [
+      "Executive officer to the Accounts Officer",
+      "Executive officer to the Audit Officer",
+      "Executive officer to the General Manager",
+      "General Manager to the Railway Board",
+  ],
+  correct: 0,
+  explanation: "Executive officer to the Accounts Officer",
+},
+{
+  question: `The inspection of station account is to be carried out by the`,
+  options: [
+      "Inspector of Stores accounts",
+      "Travelling inspector of accounts",
+      "Inspector of commercial accounts",
+      "None of the above",
+  ],
+  correct: 1,
+  explanation: "Travelling inspector of accounts",
+},
+{
+  question: `The statements which are presented to the Parliament (through PAC) comparing the amount of actual expenditure with the Budget Grants are called as ______`,
+  options: [
+      "Annual Account Current",
+      "Appropriation Accounts",
+      "Appropriation Bills",
+      "Capital & Revenue Accounts"
+  ],
+  correct: 1,
+  explanation: "Appropriation Accounts",
+},
+{
+  question: `Annexure "A" of the Appropriation Accounts is statement of _______`,
+  options: [
+      "Unsanctioned expenditures",
+      "Under charges detected by Audit & Railways",
+      "Important misclassifications of expenditure",
+      "Credits & Recoveries"
+  ],
+  correct: 0,
+  explanation: "Unsanctioned expenditures",
+},
+{
+  question: `Annexure "I" of the Appropriation Accounts is statement of _______`,
+  options: [
+      "Unsanctioned expenditures",
+      "Irregular Reapproraitions",
+      "Important misclassifications",
+      "Defects in Budgeting"
+  ],
+  correct: 1,
+  explanation: "Irregular Reapproraitions",
+},
+{
+  question: `Annexure "J" of the Appropriation Accounts is statement of _______`,
+  options: [
+      "Unsanctioned expenditures",
+      "Irregular Reapproraitions",
+      "Important misclassifications",
+      "Defects in Budgeting"
+  ],
+  correct: 2,
+  explanation: "Important misclassifications",
+},
     
     
       

@@ -115,6 +115,15 @@ const rules = [
     description: 'Modified Assured Career Progression - MACPS screening schedule and benefits'
   },
   {
+    href: '/quizzes/establishment-rules/participation-of-railway-employees-in-management',
+    title: 'Participation of Railway Employees in Management (PREM)',
+    year: 'PREM',
+    icon: '👥',
+    color: 'from-cyan-500 to-teal-600',
+    hoverColor: 'from-cyan-600 to-teal-700',
+    description: 'PREM meetings, DRM and Sr. DPO roles, and zonal periodicity for railway employee participation'
+  },
+  {
     href: '/quizzes/establishment-rules/permanent-negotiating-machinery',
     title: 'Permanent Negotiating Machinery',
     year: 'PNM',

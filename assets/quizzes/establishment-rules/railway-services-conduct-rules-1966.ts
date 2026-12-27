@@ -351,6 +351,227 @@ question:
         correct: 1,
         explanation: "Rule 3 B",
     },
+    {
+      question: "The Railway Service (Conduct) Rules 1966 is applicable to _______",
+      options: [
+          "Only Group C employees",
+          "Only Group D employees",
+          "Only Gazetted employees",
+          "All Gazetted employees and non-Gazetted employees",
+      ],
+      correct: 3,
+      explanation: "All Gazetted employees and non-Gazetted employees",
+  },
+  {
+    question: "Which of the following is NOT correct about Rule 17 - Insolvency and Habitual Indebtness of the Railway Services(Conduct) Rules 1966?",
+    options: [
+        "A Railway servant desires to seek th benefit of the Insolvency Act shall apply to Head of the Department fro permission to file a Schedule in a court of law",
+        "A Railway servant who seeks the assistance of the Insolvency Court without the previous permission of the competent authority is liable for removal from service",
+        "A Railway servant who is arrested for debt is liable for dismissal from service",
+        "If a moiety of the pay of a Railway servant is frequently attached for debt, has been continuously so attached for a period exceeding 2 years, he is not liable for dismissal from service"
+    ],
+    correct: 3,
+    explanation: "If a moiety of the pay of a Railway servant is frequently attached for debt, has been continuously so attached for a period exceeding 2 years, he is not liable for dismissal from service is the correct answer.",
+},
+{
+  question: `Under which rule Railway service conduct rules is moveable and immovable property mentioned?`,
+  options: [
+      "Rule 16",
+      "Rule 17",
+      "Rule 18",
+      "Rule 19"
+  ],
+  correct: 2,
+  explanation: "Rule 18",
+},
+{
+  question: `Rule 3A of the Railway Service (Conduct) Rules 1966 refers to ________`,
+  options: [
+      "Promptness and courtesy",
+      "Observance of Government rules",
+      "Prohibition of sexual harassment",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "Promptness and courtesy",
+},
+{
+  question: `According to sub-rule 3 of Rule 18 of the Railway Service (Conduct) Rules 1966, if a Railway servant buys moveable property, then it is not necessary to inform administration ______`,
+  options: [
+      "If the value of moveable property of the employee is less than his 2 months basic pay",
+      "If the value of moveable property of the employee is less than 2,000/-",
+      "If the value of moveable property of the employee is less than his 3 months basic pay",
+      "If the value of moveable property of the employee is less than 3,000/-"
+  ],
+  correct: 0,
+  explanation: "If the value of moveable property of the employee is less than his 2 months basic pay",
+},
+{
+  question: `Railway servants are prohibited to take and give dowry as per Rule number ________ of the Railway services (Conduct) Rules 1966.`,
+  options: [
+      "12",
+      "13A",
+      "13B",
+      "15"
+  ],
+  correct: 1,
+  explanation: "13A",
+},
+{
+  question: `Which of the following activity will not amount to viloation of the Railway Services (Conduct) Rules 1965, by a Gazetted Railway Officer?`,
+  options: [
+      "Not ensuring integrity and devotion to duty of all Railway Servant working under his control and authority",
+      "Being associated with any organization which takes part in politics",
+      "Working as office bearer of any association of non-gazetted Railway servants",
+      "Wearing of plain black badges at work"
+  ],
+  correct: 3,
+  explanation: "Wearing of plain black badges at work",
+},
+{
+  question: `A gazetted officer cannot remain the office bearer of the Railway Employee's Union. In which rule of the Railway Service (Conduct) Rules, 1966, it is mentioned?`,
+  options: [
+      "Rule 5",
+      "Rule 6",
+      "Rule 7",
+      "Rule 8",
+  ],
+  correct: 1,
+  explanation: "Rule 6",
+},
+{
+  question: `Rule number 22 of Railway Services (Conduct) Rules 1966 deals with ______`,
+  options: [
+      "Joining of assosiation or unions",
+      "Taking part in politics and elections",
+      "Sub-letting and vacation of Government accommodation",
+      "Consumption of intoxicating drinks and drugs",
+  ],
+  correct: 3,
+  explanation: "Consumption of intoxicating drinks and drugs",
+},
+{
+  question: `According to Rule _______ of the Railway services (Conduct) Rules 1966, no Railway servant shall sub-let, lease or otherwise allow occupation of Government accommodation alloted to him by any other person.`,
+  options: [
+      "14",
+      "14A",
+      "15",
+      "15A",
+  ],
+  correct: 3,
+  explanation: "15A",
+},
+{
+  question: `What does Rule 9 of the Railway services (Conduct) Rules, 1966 deal with?`,
+  options: [
+      "Criticism of Government Policies",
+      "Participation in political activities",
+      "Accepting gifts or favors from any person",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "Criticism of Government Policies",
+},
+{
+  question: `A gazetted officer cannot remain the office bearer of Railway employee's Union. In which rule of the Railway Services (Conduct) Rules 1966 is this mentioned?`,
+  options: [
+      "Rule 5",
+      "Rule 6",
+      "Rule 7",
+      "Rule 8",
+          ],
+  correct: 0,
+  explanation: "Rule 5",
+},
+{
+  question: `Which conduct rule requires every railway servant at all times to act i accordance with the Government's policies regarding preservation of environment?`,
+  options: [
+      "Rule 3A(i)",
+      "Rule 3A(ii)",
+      "Rule 3B(i)",
+      "Rule 3B(ii)",
+  ],
+  correct: 2,
+  explanation: "Rule 3B(i)",
+},
+{
+  question: `Which conduct rule requires a railway servant to maintain high ethical standards and honesty at all times?`,
+  options: [
+      "Rule 3(1)(i)",
+      "Rule 3(1)(ii)",
+      "Rule 3(1)(iii)",
+      "Rule 3(1)(iv)",
+  ],
+  correct: 3,
+  explanation: "Rule 3(1)(iv)",
+},
+{
+  question: `Under the Railway services (Conduct) Rules 1966, in relation to Gazetted officer posted in the Division, the term "Government" means _________`,
+  options: [
+      "DRM",
+      "Secretary, Railway Board",
+      "Railway Board",
+      "None of the above",
+  ],
+  correct: 2,
+  explanation: "Railway Board",
+},
+{
+  question: `Every Railway servant has to follow all Government policies such as age of marriage, protection of wildlife etc. as per rule ________ of the Railway services (conduct) rules 1966.`,
+  options: [
+      "Rule 3",
+      "Rule 4",
+      "Rule 5",
+      "Rule 6"
+  ],
+  correct: 3,
+  explanation: `Rule 3`,
+},
+{
+  question: `A Railway servant shall not employ a child below the age of 14 years - as per which conduct rule?`,
+  options: [
+      "Rule 13A",
+      "Rule 15A",
+      "Rule 18A",
+      "Rule 22A"
+  ],
+  correct: 3,
+  explanation: "Rule 22A",
+},
+{
+  question: `A Railway servant shall not employ a child below 14 years of age. This provison is contained in ________`,
+  options: [
+      "Rule 19A",
+      "Rule 20A",
+      "Rule 21A",
+      "Rule 22A",
+  ],
+  correct: 3,
+  explanation: `Rule 22A. Rule 22A of Railway Services (Conduct) Rules, 1966 states that a Railway servant shall not employ a child below 14 years of age.`,
+},
+{
+  question: `Rule 3C relating to sexual harassment of women at the workplace was introduced following the Supreme Court's landmark judgement in the case of ________`,
+  options: [
+      "S.M. Krishna vs. State of Karnataka",
+      "R.B. More vs. State of Maharashtra",
+      "M.C. Mehta vs. Union of India",
+      "Vishaka vs. State of Rajasthan",
+  ],
+  correct: 3,
+  explanation: `Vishaka vs. State of Rajasthan.`,
+},
+{
+  question: `Every Gazetted Officer has to submit immovable property return annually before ________ to the Railway administration.`,
+  options: [
+      "31st January",
+      "31st March",
+      "31st April",
+      "31st December"
+  ],
+  correct: 0,
+  explanation: "31st January",
+},
+
           
         ],
 }

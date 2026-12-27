@@ -3,8 +3,9 @@
 import Link from 'next/link'
 import { useParams } from 'next/navigation'
 
-import { generalSubsidiaryRulesQuizzes } from '@/assets/quizzes/general-subsidiary-rules'
+import { generalSubsidiaryRulesQuizzes } from '@/assets/quizzes/general-and-subsidiary-rules'
 import AomExamTest from '@/components/aom-tests/AomExamTest'
+import { toAomExamQuestions } from '@/lib/aom-exam'
 import { getGeneralSubsidiaryRulesQuizChapter } from '@/lib/general-subsidiary-rules-quiz-chapters'
 
 export default function GeneralSubsidiaryRulesChapterQuizPage() {
@@ -29,10 +30,11 @@ export default function GeneralSubsidiaryRulesChapterQuizPage() {
     )
   }
 
-  const questions =
+  const questions = toAomExamQuestions(
     generalSubsidiaryRulesQuizzes.quizzes[
       chapter.quizId as keyof typeof generalSubsidiaryRulesQuizzes.quizzes
-    ] ?? []
+    ] ?? [],
+  )
 
   return (
     <AomExamTest

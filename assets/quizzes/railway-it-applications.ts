@@ -269,6 +269,142 @@ export const railwayItApplications = {
         correct: 1,
         explanation: `RTIS.`,
     },
+    {
+        question: `What is the name of Scheme, which is a skill development programme, under the Ministry of Indian Railways and Ministry of Skill Development and Entrepreneurship, for the unemployed youths of India to impart technical training in various trades to enhance their employability and entrepreneurship, free of cost, imparted in Railway Training Institutes for eligible youths across the country?`,
+        options: [
+            "Rail Kaushal Vikas Yojana",
+            "Skill Acquisition and Knowledge Awareness for Livelihood Promotion (SANKALP)",
+            "National Apprenticeship Promotion Scheme (NAPS)",
+            "UDAN Scheme"
+        ],
+        correct: 0,
+        explanation: "Rail Kaushal Vikas Yojana",
+    },
+    {
+        question: `In the context of HRMS, what is ADARSH?`,
+        options: [
+            "App for Railway servants",
+            "Integrated form of application",
+            "Award scheme for divisions",
+            "None of the above"
+        ],
+        correct: 2,
+        explanation: "Award scheme for divisions",
+    },
+    {
+        question: `The module launched by the Prime Minister of India to impart induction training to all new joinees in the Government, which offers an opportunity to build capacities of Government servants in the initial stages and enable them to contribute to nation building is called as _______`,
+        options: [
+            "SANKALP",
+            "SWAYAM",
+            "Karmayogi Prarambh",
+            "None of the above"
+        ],
+        correct: 2,
+        explanation: "Karmayogi Prarambh",
+    },
+    {
+        question: `The online platform for managing works contracts of Indian Railways is ________.`,
+        options: [
+            "IRPSM",
+            "IRWCMS",
+            "IREPS",
+            "IRBMS"
+        ],
+        correct: 1,
+        explanation: "IRWCMS stands for Indian Railways Works Contract Management System. It is an online platform used for managing works contracts in Indian Railways.",
+    },
+    {
+        question: `Which of the activities is NOT covered by the IPAS module at present?`,
+        options: [
+            "Allowances",
+            "Final settlement",
+            "Salary",
+            "Discipline and Appeal Rules"
+        ],
+        correct: 3,
+        explanation: "Discipline and Appeal Rules",
+    },
+    {
+        question: `(A) NIVARAN Portal is a platform for redressal of grievances of both serving and retired employees.
+        (B) It has been developed in association with CRIS.`,
+        options: [
+            "Only A is correct",
+            "Only B is correct",
+            "Both A and B are correct",
+            "Both A and B are incorrect",
+        ],
+        correct: 2,
+        explanation: "Both A and B are correct",
+    },
+    {
+        question: `The network security mechanism used for IPAS Data Centre is _______`,
+        options: ["Itrusion Prevention System(IPS)", "Network Management System(NMS)", "Security Information and Event Management(SIEM)", "All of the above"],
+        correct: 3,
+        explanation: `All of the above`,
+      },
+      {
+        question: `(A) NIVARAN Portal is a platform for redressal of grievances of both serving and retired employees.
+        (B) It has been developed in association with CRIS.`,
+        options: [
+            "Only A is correct",
+            "Only B is correct",
+            "Both A and B are correct",
+            "Both A and B are incorrect",
+        ],
+        correct: 2,
+        explanation: "Both A and B are correct",
+    },
+    {
+        question: `The web based application for monitoring entire process of litigations of Government of India is ________`,
+        options: [
+            "ARPAN",
+            "NIVARAN",
+            "ANUBHAV",
+            "LIMBS",
+        ],
+        correct: 3,
+        explanation: "LIMBS",
+    },
+    {
+        question: `What is the portal for online monitoring of Railway budget announcements?`,
+        options: [
+            "e-Drishti",
+            "e-Suvidha",
+            "e-Sameeksha",
+            "e-Saksham",
+        ],
+        correct: 2,
+        explanation: "e-Sameeksha",
+    },
+    {
+        question: `Online _________ slip is attached for important and designated works routed through offline instead of IRPSM.`,
+        options: [
+            "Green",
+            "White",
+            "Yellow",
+            "Red",
+        ],
+        correct: 2,
+        explanation: "Yellow",
+    },
+    {
+        question: `Indian Railway Projects & Sanctioning Management (IRPSM) unique project ID consists of _______ digits.`,
+        options: [
+            "10",
+            "12",
+            "14",
+            "16",
+        ],
+        correct: 2,
+        explanation: `14.
+        1. Zonal Railway = 1 & 2 digits.
+        2. Division = 3 & 4 digits.
+        3. Plan Head = 5 & 6.
+        4. Year of sanctioned = 7 & 8 digits.
+        5. Authority sanctioned (DRM/GM etc) = 9.
+        6. Executive Agency (Sr.DOM/Sr.DEN etc) = 10 & 11 digits.
+        7. Serial Number = 12, 13 & 14 digits.`,
+    },
 
   
 ],

@@ -21,6 +21,45 @@ export const permanentNegotiatingMachineryQuizzes = {
                 correct: 0,
                 explanation: 'PNM is the forum in Indian Railways for resolving the disputes and differences arising between the administration and the employees.',
             },
+            {
+              question: `Who can be given credit for creating the Permanent Negotiating Machinery (PNM) on Indian Railways?`,
+              options: [
+                  "Shri Lal Bahadur Shastri",
+                  "Shri V V Giri",
+                  "Shri John Mathai",
+                  "Shri Jagjivan Ram"
+              ],
+              correct: 1,
+              explanation: "Shri V V Giri",
+          },
+          {
+            question: `Identify areas and devise action-oriented methods for maximising organizational effectiveness, the use of technology and towards building up the image of the Railways as a service organization - is one of the objectives of which of these bodies?`,
+            options: [
+                "Permanent Negotiating Machinery (PNM)",
+                "Joint Consultative Machinery (JCM)",
+                "Parritcipation of Railway Employees in Management (PREM)",
+                "Corporate Governance Committee (CGC)"
+            ],
+            correct: 2,
+            explanation: "Parritcipation of Railway Employees in Management (PREM)",
+        },
+        {
+          question: 'The meetings of Permanent Negotiating Machinery (PNM) with the recognized Unions should be held at least once in _______ months at the Divisional level.',
+          options: ['2', '3', '4', '5'],
+          correct: 0,
+          explanation: '2 is the meetings of Permanent Negotiating Machinery (PNM) with the recognized Unions should be held at least once in 2 months at the Divisional level.',
+      },
+      {
+        question: `At Divisional level Permanent Negotiang Machinery (PNM) with an Union is conducted once in ________ months.`,
+        options: [
+            "2 months",
+            "3 months",
+            "4 months",
+            "5 months",
+        ],
+        correct: 0,
+        explanation: `2 months`,
+    },
         ]
     }
 }

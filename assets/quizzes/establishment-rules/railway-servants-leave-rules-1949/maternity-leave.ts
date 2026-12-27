@@ -106,5 +106,71 @@ export const maternityLeave = {
         correct: 3,
         explanation: "60 days.",
       },
+      {
+        question: `Leave cannot be claimed as a matter of right, except for _______`,
+        options: [
+            "Maternity leave only",
+            "Paternity leave only",
+            "Childcare leave only",
+            "Both maternity and paternity leave",
+        ],
+        correct: 3,
+        explanation: "Both maternity and paternity leave",
+    },
+    {
+      question: `Mrs. Lakshmi, a Railway employee, acted as a surrogate mother and delivered a child. What leave is she eligible for under the Leave Rules?`,
+      options: [
+          "Maternity leave only",
+          "Childcare leave only",
+          "Both maternity and childcare leave",
+          "None of the above",
+      ],
+      correct: 0,
+      explanation: `Maternity leave only`,
+  },
+  {
+      question: `Mrs. Rekha, a Senior Section Engineer, becomes the commissioning mohter (legal mother) of a baby born through surrogacy. What leave is she eligible for under the Leave Rules?`,
+      options: [
+          "Maternity leave only",
+          "Childcare leave only",
+          "Both maternity and childcare leave",
+          "None of the above",
+      ],
+      correct: 2,
+      explanation: `Both maternity and childcare leave`,
+  },
+  {
+    question: `From which date did the provisions of RBE No. 52/2025 grant Maternity leave eligibility to both Surrogate and Commissioning mohters in Indian Railways?`,
+    options: [
+        "15.06.2024",
+        "18.06.2024",
+        "01.01.2025",
+        "01.07.2025"
+    ],
+    correct: 1,
+    explanation: `18.06.2024`,
+},
+{
+  question: `What is the maximum period of Commuted leave that can be granted in continuation of maternity leave without a medical certificate?`,
+  options: [
+      "30 days",
+      "60 days",
+      "90 days",
+      "120 days",
+  ],
+  correct: 1,
+  explanation: "60 days",
+},
+{
+  question: `No woman shall be entitled to maternity benefit unless she has actually worked in an establishment of the employer from whom she claims maternity benefit, for a period of not less than ________ days in the 12 months immediately preceding the date of her expected delivery.`,
+  options: [
+      "60 days",
+      "70 days",
+      "80 days",
+      "90 days",
+  ],
+  correct: 2,
+  explanation: "80 days",
+},
 ],
 }

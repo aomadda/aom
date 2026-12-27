@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useParams } from 'next/navigation'
 
-import { railwayCurrentAffairs2026 } from '@/assets/quizzes/railway-current-affairs/railway-current-affairs-2026'
+import { railwayCurrentAffairs2026 } from '@/assets/quizzes/railway-current-affairs-2026'
 import AomExamTest from '@/components/aom-tests/AomExamTest'
 import { getRailwayCurrentAffairs2026QuizMonth } from '@/lib/railway-current-affairs-2026-quiz-months'
 

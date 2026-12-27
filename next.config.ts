@@ -74,6 +74,26 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/quizzes/railway-statistics/:slug",
+        destination: "/quizzes/railway-statistics",
+        permanent: true,
+      },
+      {
+        source: "/quizzes/railway-gk/:slug",
+        destination: "/quizzes/railway-gk",
+        permanent: true,
+      },
+      {
+        source: "/quizzes/operating-manual",
+        destination: "/quizzes/indian-railways-operating-manual",
+        permanent: true,
+      },
+      {
+        source: "/quizzes/operating-manual/:slug",
+        destination: "/quizzes/indian-railways-operating-manual/:slug",
+        permanent: true,
+      },
+      {
         source: "/topics/general-rules",
         destination: "/acts/general-and-subsidiary-rules",
         permanent: true,

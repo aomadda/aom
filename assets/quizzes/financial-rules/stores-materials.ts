@@ -559,5 +559,160 @@ export const storesMaterials = {
         correct: 3,
         explanation: "5% of estimated value. (SD guarantees supplier performance and is refunded afer successful completion of contract)",
     },
+    {
+        question: `Stores which have not been issued to any user for past 24 months or more, are classified as ________ stores`,
+        options: [
+            "Emergency",
+            "Imprest",
+            "Special",
+            "Surplus"
+        ],
+        correct: 3,
+        explanation: "Surplus",
+    },
+    {
+        question: `________ is an eight digit code allotted to all the items appearing in Nomenclature Book of Stores, to enable unique identification of each item`,
+        options: [
+            "LP Number",
+            "PL Number",
+            "NL Number",
+            "SL Number",
+        ],
+        correct: 1,
+        explanation: "PL Number",
+    },
+    {
+        question: `The Register of Scale check maintained in the Establishment Section of Sr.DFM's office is examined to see that ______`,
+        options: [
+            "The details of posts (both permanent and temporary) such as category, grade, sanction for each department duly mentioning the Book of sanction",
+            "The payment admitted in respect of temporary posts without sanction only",
+            "The payment admitted in respect of permanent posts without sanction only",
+            "None of the above"
+        ],
+        correct: 0,
+        explanation: "The details of posts (both permanent and temporary) such as category, grade, sanction for each department duly mentioning the Book of sanction",
+    },
+    {
+        question: `Name the "Stores" for which there is a regular turnover caused by constant demand?`,
+        options: [
+            "Ordinary Stores",
+            "Special Stores",
+            "Surplus Stores",
+            "Emergency Stores"
+        ],
+        correct: 0,
+        explanation: "Ordinary Stores",
+    },
+    {
+        question: `To which head the material issued to workshop are generarally charged to?`,
+        options: [
+            "MAC",
+            "Purchase suspense",
+            "SINT",
+            "WMS"
+        ],
+        correct: 3,
+        explanation: "WMS",
+    },
+    {
+        question: `PL number used for codification of "Stock Item" is a _______ code.`,
+        options: [
+            "6 digit",
+            "7 digit",
+            "8 digit",
+            "9 digit",
+        ],
+        correct: 2,
+        explanation: "8 digit",
+    },
+    {
+        question: `Under whose direction the Stock Verifier verifies the stock in the stores depot?`,
+        options: [
+            "Inspector of Stores Accounts",
+            "Accounts officer",
+            "Stores Officer",
+            "Stock Holder"
+        ],
+        correct: 0,
+        explanation: "Inspector of Stores Accounts",
+    },
+    {
+        question: `Name the "Stores" for which there is a regular turnover caused by constant demand?`,
+        options: [
+            "Ordinary Stores",
+            "Special Stores",
+            "Surplus Stores",
+            "Emergency Stores",
+        ],
+        correct: 0,
+        explanation: "Ordinary Stores",
+    },
+    {
+        question: `Which department is primarily responsible for awarding contracts for fabrication and supply of clothing and uniforms?`,
+        options: [
+            "Commercial",
+            "Operating",
+            "Accounts",
+            "Stores",
+        ],
+        correct: 3,
+        explanation: "Stores",
+    },
+    {
+        question: `For A-B-C Analysis of stores in Indian Railways, all high consumption value items which represent _______ total annual usage value, are classified as A category?`,
+        options: [
+            "60%",
+            "70%",
+            "80%",
+            "90%",
+        ],
+        correct: 3,
+        explanation: "90%",
+    },
+    {
+        question: `In Stores contracts, the Proprietary Article Certificate `,
+        options: [
+            "RDSO approved firms only",
+            "Approved firms only",
+            "Single firm only",
+            "None of the above",
+        ],
+        correct: 2,
+        explanation: "Single firm only",
+    },
+    {
+        question: `The certificate required to be issued for procurement of Stores from a single firm only, is called _______`,
+        options: [
+            "Proprietary Article Certificate",
+            "Single Firm Certificate",
+            "Urgency Certificate",
+            "None of the above",
+        ],
+        correct: 0,
+        explanation: "Proprietary Article Certificate",
+    },
+    {
+        question: `For best inventory performance results, A-B-C analysis and V-E-D analysis should be combined. The first focus should be on _______`,
+        options: [
+            "Vital and A category items",
+            "Vital and C category items",
+            "Desirable and A category items",
+            "Desirable and C category items",
+        ],
+        correct: 0,
+        explanation: "Vital and A category items",
+    },
+    {
+        question: 'PL number used for codification of "Stock Items" is a ______ code.',
+        options: ['6 digit', '8 digit', '10 digit', '12 digit'],
+        correct: 1,
+        explanation: '8 digit is the PL number used for codification of "Stock Items".',
+    },
+    {
+        question: '"Dead Surplus Stores" are stores items which have not been issued for the past ______ monthsand not likely to be utilized in any Railway within the next ______ years.',
+        options: ['6 months, 1 year', '12 months, 1 year', '18 months, 2 years', '24 months, 2 years'],
+        correct: 3,
+        explanation: '24 months, 2 years is the period for which "Dead Surplus Stores" are stores items which have not been issued for the past 24 months and not likely to be utilized in any Railway within the next 2 years.',
+    },
 ],
 }

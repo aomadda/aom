@@ -282,5 +282,89 @@ export const rightToInformationAct2005 = {
   correct: 0,
   explanation: 'Section 8 of the Right To Information Act, 2005 deals with the exemption from disclosure of information.',
 },
+{
+  question: `Under Para 8(1) of the Right to Information Act, 2005, there shall be no obligation to give any information to citizens in the following cases:`,
+  options: [
+      "Information whose disclosure is likely to breach privilege of Parliament",
+      "Information including commercial confidence, trade secrets etc the disclosure of which would harm the competitive position of the third party",
+      "Information received in confidence from foreign governments",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `What is the penalty per day to be imposed against a Central Public Information Officer for giving misleading information?`,
+  options: [
+      "100/- per day",
+      "150/- per day",
+      "200/- per day",
+      "250/- per day",
+  ],
+  correct: 3,
+  explanation: "250/- per day",
+},
+{
+  question: `Fee for the First Appeal in Right To Information (RTI) is _______`,
+  options: [
+      "Rs. 5",
+      "Rs. 10",
+      "Rs. 15",
+      "Nil"
+  ],
+  correct: 3,
+  explanation: "Nil",
+},
+{
+  question: `Which section of the Right to Information Act 2005 deals with appeal?`,
+  options: [
+      "Section 16",
+      "Section 17",
+      "Section 18",
+      "Section 19",
+  ],
+  correct: 3,
+  explanation: "Section 19",
+},
+{
+  question: `Which section of RTI Act 2005 provides for transfer of an application to another authority on the ground that it pertains more closely to that authority?`,
+  options: [
+      "Section 6(1)",
+      "Section 6(2)",
+      "Section 6(3)",
+      "Section 6(4)",
+  ],
+  correct: 2,
+  explanation: "Section 6(3)",
+},
+{
+  question: 'Normal time frame for disposal of Right To Information (RTI) requests is ______ days.',
+  options: ['15', '30', '45', '60'],
+  correct: 1,
+  explanation: '30 is the normal time frame for disposal of Right To Information (RTI) requests.',
+},
+{
+  question: `What is the time limit available to the Central Public Information Officer or State Public Information Officer to furnish the information or reject the request under section 7(1) of the Right to Information Act, 2005, on receipt of a request under section 6?`,
+  options: [
+      "Within 30 days of the receipt of the request",
+      "Within 45 days of the receipt of the request",
+      "Within 60 days of the receipt of the request",
+      "Within 75 days of the receipt of the request",
+  ],
+  correct: 0,
+  explanation: "Within 30 days of the receipt of the request",
+},
+{
+  question: `Where an application is made to a public authority requesting for an information;
+  (A) Which is held by another public authority, the public authority to which such application is made, shall transfer the application within ______ days`,
+  options: [
+      "5 days",
+      "7 days",
+      "10 days",
+      "15 days"
+  ],
+  correct: 0,
+  explanation: "5 days",
+},
 ],
 }

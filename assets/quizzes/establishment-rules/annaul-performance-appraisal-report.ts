@@ -203,6 +203,138 @@ export const annualPerformanceAppraisalReport = {
   correct: 3,
   explanation: "28",
 },
+{
+  question: `If an employee was graded as "Very Good" in all the five years APAR which was considered by the Selection committee and for all the five attributes of the Section II of the said each year was graded as "GOOD" then he will be given ________ marks for record of service?`,
+  options: [
+      "16",
+      "17.5",
+      "18.5",
+      "19"
+  ],
+  correct: 1,
+  explanation: "17.5",
+},
+{
+  question: `The Benchmark for APAR for MACP would be ______ w.e.f 25.07.2016.`,
+  options: [
+      "Average",
+      "Good",
+      "Very Good",
+      "Outstanding"
+  ],
+  correct: 2,
+  explanation: "Very Good",
+},
+{
+  question: `For which level of employees Self appraisal in APAR is available?`,
+  options: [
+      "Level 4 and above",
+      "Level 5 and above",
+      "Level 6 and above",
+      "Level 7 and above"
+  ],
+  correct: 2,
+  explanation: "Level 6 and above",
+},
+{
+  question: `_________ is used for filling of APAR of staff working in drawing section.`,
+  options: [
+      "Annexure I",
+      "Annexure II",
+      "Annexure III",
+      "Annexure IV"
+  ],
+  correct: 0,
+  explanation: "Annexure I",
+},
+{
+  question: `_________ is used for filling of APAR of staff working in School teacher.`,
+  options: [
+      "Annexure I",
+      "Annexure II",
+      "Annexure III",
+      "Annexure IV"
+  ],
+  correct: 3,
+  explanation: "Annexure IV",
+},
+{
+  question: `Immediate supervisor working in minimum Grade Pay ________ can act as a reporting officer for filling of APAR of staff working level-2`,
+  options: [
+      "Level- 5",
+      "Level- 6",
+      "Level- 7",
+      "Level- 8",
+  ],
+  correct: 2,
+  explanation: "Level- 7",
+},
+{
+  question: `All representations against adverse remarks in APAR should be submitted within ______ from the date of receipt of APAR.`,
+  options: [
+      "15 days",
+      "20 days",
+      "25 days",
+      "30 days"
+  ],
+  correct: 0,
+  explanation: "15 days",
+},
+{
+  question: `Upto year 2018, the APAR should be written annually of every Railway servant except level _______ as per VII CPC.`,
+  options: [
+      "Level- 1",
+      "Level- 2",
+      "Level- 3",
+      "Level- 4"
+  ],
+  correct: 0,
+  explanation: "Level- 1",
+},
+{
+  question: `The running staff working as _______ are exempted to submit self appraisal while filling of APAR.`,
+  options: [
+      "Sr. ALP",
+      "LP (Shunter)",
+      "LP(Goods)",
+      "LP(Passenger)"
+  ],
+  correct: 2,
+  explanation: "LP(Goods)",
+},
+{
+  question: `Any representation shall be restricted to the specific factual observation contained in the APAR leading to assessment of the officer in terms of ______`,
+  options: [
+      "Self appraisal",
+      "Behaviour of Reporting authority",
+      "Attributes, Work output",
+      "None of the above",
+  ],
+  correct: 2,
+  explanation: "Attributes, Work output",
+},
+{
+  question: `If an employee has an adverse remark in his Annual Performance Appraisal Report (APAR), which of the following is mandatory?`,
+  options: [
+      "Confidential report will be filled again",
+      "Inform the concerned employee",
+      "Increment wont be given",
+      "All of the above"
+  ],
+  correct: 1,
+  explanation: "Inform the concerned employee",
+},
+{
+  question: `All representations against adverse remarks in APAR should be submitted within ______ from the date of receipt of APAR?`,
+  options: [
+      "15 days",
+      "30 days",
+      "45 days",
+      "60 days",
+  ],
+  correct: 0,
+  explanation: "15 days",
+},
   
   
 ],

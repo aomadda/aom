@@ -55,5 +55,16 @@ export const leaveHalfAveragePay = {
         correct: 3,
         explanation: 'Unlimited days of LHAP can be accumulated to a Railway Employee in his whole service.',
     },
+    {
+      question: `Under what condition can the "Half pay" period of WRIIL be commuted to "Full pay" for a standard Railway servant?`,
+      options: [
+          "By debiting the comployee's LHAP account",
+          "Only if the injury was intentionally inflicted by a third party",
+          "By forefeiting future LAP credits",
+          "Automatically after 12 months of service"
+      ],
+      correct: 0,
+      explanation: "By debiting the comployee's LHAP account",
+  },
 ],
 }

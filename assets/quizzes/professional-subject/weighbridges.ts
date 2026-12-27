@@ -53,6 +53,48 @@ export const weighbridges = {
         correct: 1,
         explanation: `The correct answer is 8,000/- per day.`,
     },
+    {
+        question: "In case it becomes unavoidably essential to install the weighbridge of private siding either wholly or partially on railway land, on account of operational and technical constraints, permission may be granted by __________.",
+        options: ["DRM", "GM", "PCCM", "PCOM"],
+        correct: 0,
+        explanation: "In case it becomes unavoidably essential to install the weighbridge of private siding either wholly or partially on railway land, on account of operational and technical constraints, permission may be granted by DRM.",
+    },
+    {
+        question: `Who is the competent authority to notify the associate weighbridge?`,
+        options: ['CTPM', 'CFTM', 'PCOM', 'PCCM'],
+        correct: 2,
+        explanation: `The correct answer is PCOM.`,
+    },
+    {
+        question: `If the Weigh Bridge goes out order, the loading shall be permitted by ________`,
+        options: ['DRM', 'GM', 'PCOM', 'Sr.DOM'],
+        correct: 0,
+        explanation: `DRM.`,
+    },
+    {
+        question: `Who is authorized to permit to installation of Private Weighbridge on Railway Land?`,
+        options: ['DRM', 'GM', 'Railway Board', 'PCOM'],
+        correct: 0,
+        explanation: `DRM.`,
+    },
+    {
+        question: `All consignments loaded in the standard bags of uniform size is exempted from mandatory weighment at the weighbridges with a proviso that at least _______ percent of rakes should be subjected to weighment at the weighbridges.`,
+        options: ['5', '6', '7', '8'],
+        correct: 0,
+        explanation: `5.`,
+    },
+    {
+        question: 'If a siding owner installs an EIMWB at his own cost, how much extra free time for weighment will be admissible?',
+        options: ['30 minutes', '60 minutes', '120 minutes', 'No extra free time'],
+        correct: 3,
+        explanation: 'If a siding owner installs an EIMWB at his own cost, no extra free time for weighment will be admissible.',
+    },
+    {
+        question: `Functioning of the Weighbrdige in the division should be reported ________`,
+        options: ['Daily', 'Weekly', 'Monthly', 'Quarterly'],
+        correct: 0,
+        explanation: `Daily.`,
+    },
   
 ],
 }

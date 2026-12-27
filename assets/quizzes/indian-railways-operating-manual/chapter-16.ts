@@ -1,0 +1,270 @@
+export const indianRailwaysOperatingManualChapter16Quizzes = {
+    quizzes: [
+          
+        {
+          question: "The __________________are based on four factors Quantity, Distance, Duration and service.",
+          options: [
+            "Statistics",
+            "Managerial reports",
+            "Engineering statistics",
+            "Railway statistics",
+          ],
+          correct: 3,
+          explanation: "Railway statistics",
+        },
+        {
+          question: "In railway statistics _________ expressed as tonnes and number of passenger carried and earnings derived.",
+          options: [
+            "Distance",
+            "Quantity",
+            "Duration",
+            "Service performed",
+          ],
+          correct: 1,
+          explanation: "Quantity",
+        },
+        {
+          question: "In railway statistics _________ is expressed in kilometres.",
+          options: [
+            "Distance",
+            "Quantity",
+            "Duration",
+            "Service performed",
+          ],
+          correct: 0,
+          explanation: "Distance",
+        },
+        {
+          question: "In railway statistics _________ is expressed in minutes, hours and days.",
+          options: [
+            "Distance",
+            "Quantity",
+            "Duration",
+            "Service performed",
+          ],
+          correct: 2,
+          explanation: "Duration",
+        },
+        {
+          question: "In railway statistics _________ is expressed in terms of trains, vehicles, wagons and engines.",
+          options: [
+            "Distance",
+            "Quantity",
+            "Duration",
+            "Service performed",
+          ],
+          correct: 3,
+          explanation: "Service performed",
+        },
+        {
+          question: "Relationship between primary units, expressed in composite terms is called ‗___________________.",
+          options: [
+            "Primary unit",
+            "Fundamental units",
+            "Derived unit",
+            "Composite unit",
+          ],
+          correct: 1,
+          explanation: "Fundamental unit",
+        },
+        {
+          question: "The relationship that exists between two sets of primary or fundamental units and the results thus arrived is termed ________",
+          options: [
+            "Primary unit",
+            "Fundamental units",
+            "Derived unit",
+            "Composite unit",
+          ],
+          correct: 2,
+          explanation: "Derived unit",
+        },
+        {
+          question: "Passenger kilometres, Train-kilometres, Wagon-kilometres, Engine hours, Wagon days etc. are examples of",
+          options: [
+            "Primary unit",
+            "Fundamental units",
+            "Derived unit",
+            "Composite unit",
+          ],
+          correct: 1,
+          explanation: "Fundamental units",
+        },
+        {
+          question: "Wagon kilometres per wagon day is examples of ‗______________‘.",
+          options: [
+            "Primary unit",
+            "Fundamental units",
+            "Derived unit",
+            "Composite unit",
+          ],
+          correct: 2,
+          explanation: "Derived unit",
+        },
+        {
+          question: "Average distance travelled by a passenger (lead of passenger traffic) is an example of ________.",
+          options: [
+            "Primary unit",
+            "Fundamental units",
+            "Derived unit",
+            "Composite unit",
+          ],
+          correct: 2,
+          explanation: "Derived unit",
+        },
+        {
+          question: "Earning per passenger kilometre is an example of ________.",
+          options: [
+            "Primary unit",
+            "Fundamental units",
+            "Derived unit",
+            "Composite unit",
+          ],
+          correct: 2,
+          explanation: "Derived unit",
+        },
+        {
+          question: "These ________ highlight special features of transportation output and are useful in evolving suitable management strategies.",
+          options: [
+            "Primary unit",
+            "Fundamental units",
+            "Derived unit",
+            "Composite unit",
+          ],
+          correct: 2,
+          explanation: "Derived unit",
+        },
+        {
+          question: "The __________ include statistics of wagons loaded, wagon mobility, wagon usage, train loads, train mobility, productive and unproductive services, wagon detention, marshalling yard, terminal goods station and punctuality.",
+          options: [
+            "Primary statistics",
+            "Traffic statistics",
+            "Engineering statistics",
+            "Mechanical statistics",
+          ],
+          correct: 1,
+          explanation: "Traffic statistics",
+        },
+        {
+          question: "The ratio of working expenses (excluding suspense but including appropriation to Depreciation Reserve Fund and Pension Fund) to Gross Earnings is known as ________.",
+          options: [
+            "Net tonne KM per train KM",
+            "Passenger earning per train KM",
+            "Traffic ratio",
+            "Operating Ratio",
+          ],
+          correct: 3,
+          explanation: "Operating Ratio",
+        },
+        {
+          question: "The formula (RT + NLTx 100) / Total no. of Passenger trains (RT = Trains arriving Right Time; NLT = Trains not loosing time) is for calculation of",
+          options: [
+            "Coaching performance",
+            "Punctuality",
+            "Passenger performance",
+            "Punctuality analysis",
+          ],
+          correct: 1,
+          explanation: "Punctuality",
+        },
+        {
+          question: "The formula Punctuality = (RT + NLTx 100) / Total no. of Passenger trains RT denotes",
+          options: [
+            "Trains arriving Right Time",
+            "Trains not losing time",
+            "Right train",
+            "Trains losing time",
+          ],
+          correct: 0,
+          explanation: "Trains arriving Right Time",
+        },
+        {
+          question: "The formula (RT + NLTx 100) / Total no. of Passenger trains NLT denotes",
+          options: [
+            "Trains arriving Right Time",
+            "Trains not losing time",
+            "Right train",
+            "Trains losing time",
+          ],
+          correct: 1,
+          explanation: "Trains not losing time",
+        },
+        {
+          question: "This figure indicating the extent to which coaching vehicles are kept ‗on the move‘.",
+          options: [
+            "Vehicle services per day",
+            "Vehicle run per day",
+            "Vehicle Kilometres per Vehicle Day",
+            "Vehicle speeds per vehicle",
+          ],
+          correct: 2,
+          explanation: "Vehicle Kilometres per Vehicle Day",
+        },
+        {
+          question: "The main factors affecting Vehicle Kilometres per Vehicles Day value are ________.",
+          options: [
+            "Average speed of trains",
+            "Average length of train run",
+            "Idle period provided in rake links",
+            "All the above",
+          ],
+          correct: 3,
+          explanation: "All the above",
+        },
+        {
+          question: "The figure to measure wagon mobility and indicates the average number of kilometres moved by a wagon, on the average, per day, both loaded and empty journeys being included is known as ________.",
+          options: [
+            "Wagon Kilometres per Wagon Day",
+            "Wagons dealt per wagon day",
+            "Wagon per wagon hours",
+            "Wagon kilometres per engine hour",
+          ],
+          correct: 0,
+          explanation: "Wagon Kilometres per Wagon Day",
+        },
+        {
+          question: "The unit of measure of the revenue earning work done by the wagons and reflects both mobility and loading ________.",
+          options: [
+            "Tonne KM per wagon hours",
+            "Net Tonne Kilometres per Wagon Day",
+            "Net tonne kilometres per train",
+            "Train KMs per wagon kms",
+          ],
+          correct: 1,
+          explanation: "Net Tonne Kilometres per Wagon Day",
+        },
+        {
+          question: "The statistics target set for each yard for detention suffered by stock in a yard depending, on the layout of the yard and on the number of trains per day that can be despatched in various directions is known as ________.",
+          options: [
+            "Average Detention per Wagon",
+            "Detention per wagon",
+            "Wagon day per wagon hour",
+            "Average detention per wagon day",
+          ],
+          correct: 0,
+          explanation: "Average Detention per Wagon",
+        },
+        {
+          question: "Engine Kilometres per Day per Engine in Use is compiled separately for ________________train services",
+          options: [
+            "Passenger & Goods",
+            "Passenger, Mixed and Goods",
+            "Mixed & Goods",
+            "Passenger & Mixed",
+          ],
+          correct: 1,
+          explanation: "Passenger, Mixed and Goods",
+        },
+        {
+          question: "In Engine Kilometres per Day per Engine on Line, the term 'on line' denotes locomotives that were put to ________.",
+          options: [
+            "Use",
+            "Not use",
+            "Effective use",
+            "Run in empty",
+          ],
+          correct: 0,
+          explanation: "Use",
+        },
+      
+    ],
+};

@@ -220,6 +220,18 @@ export const indianRailwayEstablishmentCodeQuizzes = {
     explanation: "3,20,000/- (Rule 550E of the IREC Volume-I)",
 },
 {
+    question: `The Railway services (Liberalised) Leave Rules 1949, are briefly discussed in _______`,
+    options: [
+        "Chapter 5 of IREC Volume-I",
+        "Chapter 5 of IREC Volume-II",
+        "Chapter 5 of IREM Volume-I",
+        "Chapter 5 of IREM Volume-II"
+    ],
+    correct: 0,
+    explanation: `Chapter 5 of IREC Volume-I`,
+},
+
+{
     question: ``,
     options: [
         "",

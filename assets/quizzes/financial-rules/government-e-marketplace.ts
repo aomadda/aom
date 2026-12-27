@@ -267,6 +267,28 @@ export const governmentEMarketplace = {
       correct: 3,
       explanation: 'All the above is the correct answer.',
   },
+  {
+    question: `GeM is a platform purchases by ______`,
+    options: [
+        "All Government Departments",
+        "All citizens of India",
+        "Ministry of Finance and Railways",
+        "Ministry of Commerce and Industry"
+    ],
+    correct: 0,
+    explanation: "All Government Departments",
+},
+{
+  question: `All Railway units are to ensure procurement of services available in GeM through GeM only including services like _______`,
+  options: [
+      "Catering services",
+      "Housekeeping services",
+      "Vehicle hiring services",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
       
       
 ],

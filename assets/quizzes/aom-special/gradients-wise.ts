@@ -78,6 +78,24 @@ export const gradientsWise = {
         correct: 3,
         explanation: `1 in 400.`,
     },
+    {
+        question: "Who is empowered to condone for gradient steeper than 1 in 400 and up to 1 in 100 for addition/alteration in existing yard?",
+        options: ["CRS", "GM", "PCE", "Railway Board"],
+        correct: 1,
+        explanation: "The authority empowered to condone for gradient steeper than 1 in 400 and up to 1 in 100 for addition/alteration in existing yard is GM.",
+    },
+    {
+        question: `Who is empowered to condone for gradient steeper than 1 in 100 for addition/alteration in existing yard?`,
+        options: ['CRS', 'GM', 'PCE', 'Railway Board'],
+        correct: 3,
+        explanation: `Answer is Railway Board.`,
+    },
+    {
+        question: `Who is empowered to condone for gradient steeper than 1 in 100 for addition/alternations in existing yard?`,
+        options: ['CRS', 'GM', 'PCE', 'Railway Board'],
+        correct: 3,
+        explanation: `The correct answer is Railway Board.`,
+    },
     
 {
     question: ``,

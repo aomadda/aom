@@ -1,0 +1,303 @@
+export const indianRailwaysOperatingManualChapter17Quizzes = {
+    quizzes: [
+          
+        {
+          question: "A Total transparent system with continuous Cargo visibility and an up-to date business environment to the Customers with instant access to information regarding their consignments in transit for just in time inventory‘ is ________.",
+          options: [
+            "Freight Operations System",
+            "Operation Information System",
+            "Goods Operation Information",
+            "Freight Operations Information System",
+          ],
+          correct: 3,
+          explanation: "Freight Operations Information System (FOIS)",
+        },
+        {
+          question: "A management On-line Real-Time system tool to optimize utilization of costly assets and resources by improving distribution of Rakes/Wagons & Locos, and also scheduling and Routing Traffic in an optimized cost effective manner is known as ________.",
+          options: [
+            "Freight Operations Information System",
+            "Operation Information System",
+            "Goods Operation Information",
+            "Freight Operations System",
+          ],
+          correct: 0,
+          explanation: "Freight Operations Information System (FOIS)",
+        },
+        {
+          question: "The modules available in FOIS are ________.",
+          options: [
+            "Only RMS",
+            "Only TMS",
+            "Only CMS",
+            "Only TMS & RMS",
+          ],
+          correct: 3,
+          explanation: "Only TMS & RMS",
+        },
+        {
+          question: "The operations and data capturing, will remain ____________for train, rake locomotive and stock management taking into account the spatial distribution of activities, which need to be captured.",
+          options: [
+            "Station centric",
+            "Control centric",
+            "Terminal centric",
+            "Zonal centric",
+          ],
+          correct: 1,
+          explanation: "Control centric",
+        },
+        {
+          question: "The operations and data capturing, will remain terminal centric for booking, loading, unloading, and delivery taking into account the spatial distribution of activities, which need to be captured.",
+          options: [
+            "Station centric",
+            "Control centric",
+            "Terminal centric",
+            "Zonal centric",
+          ],
+          correct: 2,
+          explanation: "Terminal centric",
+        },
+        {
+          question: "Application servers of FOIS are centrally placed at _______and these servers are connected to the Zonal Hd. Qrs., Divisional Control Offices, yards, interchange points, and good sheds etc., with a reliable and integrated network.",
+          options: [
+            "Railways Information System",
+            "IRCTC",
+            "Central Information System",
+            "Centre for Railway Information Systems",
+          ],
+          correct: 3,
+          explanation: "Centre for Railway Information Systems (CRIS)",
+        },
+        {
+          question: "The central Server of FOIS at ____________provides management Reports at board level and acts as repository of all the global data and also provides global services to maintain referential integrity of the databases including master files.",
+          options: [
+            "IRCTC",
+            "CRIS",
+            "RIS",
+            "RCIL",
+          ],
+          correct: 1,
+          explanation: "CRIS",
+        },
+        {
+          question: "Train Ordering, Train Departure, Train Arrival, Train Run-through and Train rerouting are the tasks for online reporting of train cycle in _________",
+          options: [
+            "TMS",
+            "RMS",
+            "CMS",
+            "ICMS",
+          ],
+          correct: 1,
+          explanation: "RMS (Rake Management System)",
+        },
+        {
+          question: "Load Related, Vehicle Guidance Related, Rake Related and Loco Related tasks are online reporting tasks of yard cycle in ________.",
+          options: [
+            "TMS",
+            "CMS",
+            "RMS",
+            "ICMS",
+          ],
+          correct: 2,
+          explanation: "RMS (Rake Management System)",
+        },
+        {
+          question: "In yard cycle of RMS ____________ includes online reporting of Inward Number Taking, Load Planning, Load Stabling, Load Diversion/Termination/Extension",
+          options: [
+            "Load Related Tasks",
+            "Vehicle Guidance Tasks",
+            "Rake Related Tasks",
+            "Loco Related Tasks",
+          ],
+          correct: 0,
+          explanation: "Load Related Tasks",
+        },
+        {
+          question: "In yard cycle of RMS ____________ includes online reporting of consist of the rakes",
+          options: [
+            "Load Related Tasks",
+            "Vehicle Guidance Tasks",
+            "Rake Related Tasks",
+            "Loco Related Tasks",
+          ],
+          correct: 1,
+          explanation: "Vehicle Guidance Tasks",
+        },
+        {
+          question: "In yard cycle of RMS ____________ includes online reporting of rake formation, movement order, rake placement/release",
+          options: [
+            "Load Related Tasks",
+            "Vehicle Guidance Tasks",
+            "Rake Related Tasks",
+            "Loco Related Tasks",
+          ],
+          correct: 2,
+          explanation: "Rake Related Tasks",
+        },
+        {
+          question: "In yard cycle of RMS ____________ includes online reporting of attachment/detachment of locos, loco reporting, light engine",
+          options: [
+            "Load Related Tasks",
+            "Vehicle Guidance Tasks",
+            "Rake Related Tasks",
+            "Loco Related Tasks",
+          ],
+          correct: 3,
+          explanation: "Loco Related Tasks",
+        },
+        {
+          question: "In RMS the new demand, modify demand, add/delete demand, fulfilling demand, forfeiture/withdrawal of demand is to be reported ________where the party/consignor registers his Demand for supply of Rake/Piecemeal wagon for loading of goods",
+          options: [
+            "At station",
+            "At goods shed",
+            "At division office",
+            "At terminal",
+          ],
+          correct: 3,
+          explanation: "At terminal",
+        },
+        {
+          question: "Forecast can be reported by selecting trains from the pipeline generated from Originating Station to destination and the position shown at the interchange point. The task used is ______________reporting task.",
+          options: [
+            "Interchange Position",
+            "Interchange Forecast",
+            "Review Forecast",
+            "Forecast Position",
+          ],
+          correct: 1,
+          explanation: "Interchange Forecast",
+        },
+        {
+          question: "In FOIS ____________ includes Rake Related , Load Related, Train Related, Loco Related, Roadside/Piecemeal Wagons Related Tasks are fields required for online reporting in the system.",
+          options: [
+            "Interchange Position",
+            "Interchange Forecast",
+            "Review Forecast",
+            "Forecast Position",
+          ],
+          correct: 1,
+          explanation: "Interchange Position",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ gives desktop summarized view of forecast & interchange of current date. It is updated by I/C forecast and arr. /dep reporting task.",
+          options: [
+            "Running Interchange",
+            "Current Interchange",
+            "Interchange Forecast Summary",
+            "Likely Shortfall",
+          ],
+          correct: 2,
+          explanation: "Interchange Forecast Summary",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ gives detailed view of forecast & interchange and also gives running position of trains forecasted. It is updated by I/C forecast and arr. /dep.reporting task.",
+          options: [
+            "Running Interchange",
+            "Current Interchange",
+            "Interchange Forecast Summary",
+            "Likely Shortfall",
+          ],
+          correct: 0,
+          explanation: "Running Interchange",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ gives summary information of interchange with break-up of empties and loaded stock, stock (4w) interchanged. It also provides summary of jumbo and box rakes interchange It is updated by I/C forecast and arr. /dep. reporting task",
+          options: [
+            "Running Interchange",
+            "Current Interchange",
+            "Interchange Forecast Summary",
+            "Likely Shortfall",
+          ],
+          correct: 1,
+          explanation: "Current Interchange",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ gives shortfall /excess of yesterday interchange along with reason of shortfall in despatch. It is updated by I/C forecast and arr. /dep. report task.",
+          options: [
+            "Running Interchange",
+            "Current Interchange",
+            "Interchange Forecast Summary",
+            "Train Interchange Shortfall",
+          ],
+          correct: 3,
+          explanation: "Train Interchange Shortfall",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ this is an unstructured query for all loads on run in the system. There are different filters available for viewing loads according to users requirements. It is updated by Load planning, Train ordering, arrival / departure reporting tasks.",
+          options: [
+            "Traffic Flow",
+            "Loads on Run",
+            "Outward Train Railway Wise",
+            "Terminal Position",
+          ],
+          correct: 1,
+          explanation: "Loads on Run",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ gives information regarding likely traffic flow interchange points upto 3 days in advance. It is updated by Load planning, Train ordering, arrival / departure reporting tasks.",
+          options: [
+            "Traffic Flow",
+            "Loads on Run",
+            "Outward Train Railway Wise",
+            "Terminal Position",
+          ],
+          correct: 0,
+          explanation: "Traffic Flow",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ gives division wise destination railway wise view of all outward trains on a zone. Filters for rake types, commodity are also available. It is updated by Load planning, arrival / departure reporting tasks.",
+          options: [
+            "Traffic Flow",
+            "Loads on Run",
+            "Outward Train Railway Wise",
+            "Terminal Position",
+          ],
+          correct: 2,
+          explanation: "Outward Train Railway Wise",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ displays total rakes at the terminals as well as the insight for those terminals. On selecting a cell relevant details rake wise are displayed. It is updated by arrival/departure reporting, I/w no. taking, Rake placement/rel tasks.",
+          options: [
+            "Traffic Flow",
+            "Loads on Run",
+            "Outward Train Railway Wise",
+            "Terminal Position",
+          ],
+          correct: 3,
+          explanation: "Terminal Position",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ gives break up of rakes over a division/zone Under following heads:U/R,U/L,O/W,I/W and Empty. It is updated by arrival / departure reporting, I/W no. taking, Rake placement /rel tasks",
+          options: [
+            "Rake Integrity",
+            "Rake Position",
+            "Rake Performance",
+            "Terminal Management Planning",
+          ],
+          correct: 1,
+          explanation: "Rake Position",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ gives details of all attachment/detachment/sick reporting on a individual rake on the selected zone. The examination & dissipation if done) is also shown. Further details can be seen after selecting a cell and pressing enter. It is updated by all rake reporting, consist reporting, and TXR examination",
+          options: [
+            "Rake Integrity",
+            "Rake Position",
+            "Rake Performance",
+            "Terminal Management Planning",
+          ],
+          correct: 0,
+          explanation: "Rake Integrity",
+        },
+        {
+          question: "Reports available in RMS module conference set in ______________ for a selected group rake type, division wise, outstanding rake demands, rakes on hand and pipeline of terminating loads are displayed. On selection of cell & pressing enter, details relevant to that cell are displayed.It is updated by Demand, rake placement/rel and arrival/departure task.",
+          options: [
+            "Rake Integrity",
+            "Rake Position",
+            "Rake Performance",
+            "Terminal Management Planning",
+          ],
+          correct: 3,
+          explanation: "Terminal Management Planning",
+        },
+      
+    ],
+};

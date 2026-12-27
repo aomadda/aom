@@ -35,6 +35,54 @@ export const brakePowerCertificate = {
   correct: 0,
   explanation: `The color of BPC of CC rake will be white.`,
 },
+{
+  question: 'The originating brake power fo rair braked goods trains running in the close circuit should be _______ ',
+  options: ['75%', '85%', '95%', '100%'],
+  correct: 3,
+  explanation: '100% is the originating brake power for air braked goods trains running in the close circuit.',
+},
+{
+  question: `What is the minimum brake power for Premium air brake BCN rakes at originating station?`,
+  options: ['85%', '90%', '95%', '100%'],
+  correct: 2,
+  explanation: `The correct answer is 95%.`,
+},
+{
+  question: `The originating brake power for air braked goods trains running in the close circuit shall be _______`,
+  options: ['85%', '90%', '95%', '100%'],
+  correct: 3,
+  explanation: `The correct answer is 100%.`,
+},
+{
+  question: `The brake power of CC (Closed Circuit) rake from nodal point (Home depot) is ________`,
+  options: ['85%', '90%', '95%', '100%'],
+  correct: 3,
+  explanation: `The correct answer is 100%.`,
+},
+{
+  question: `What is the minimum brake power percentage for closed circuit rake at enroute station?`,
+  options: ['80%', '85%', '90%', '95%'],
+  correct: 2,
+  explanation: `90%.`,
+},
+{
+  question: `What should be the percentage of brake power of the train other than the dead engine in Mail/Express train?`,
+  options: ['85%', '90%', '95%', '100%'],
+  correct: 3,
+  explanation: `100%.`,
+},
+{
+  question: `Brake power certificate issued for Premium end-to-end rakes will be valid for how many days?`,
+  options: ['10 + 3 days', '10 + 5 days', '12 + 3 days', '12 + 5 days'],
+  correct: 2,
+  explanation: `The correct answer is 12 + 3 days.`,
+},
+{
+  question: `The Grace Period for Premium BPC is ______`,
+  options: ['3 days', '5 days', '7 days', '10 days'],
+  correct: 1,
+  explanation: `5 days.`,
+},
   
   
 ],

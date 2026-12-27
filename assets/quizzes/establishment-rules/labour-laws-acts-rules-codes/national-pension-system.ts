@@ -497,6 +497,172 @@ export const nationalPensionSystem = {
   explanation: 'Tier 1 is mandatory under National Pension Scheme (NPS) for Railway Employees.',
 },
 {
+  question: `Which one of the following is NOT correct about NPS?`,
+  options: [
+      "NSDL is the Central Record Keeping Agency under NPS",
+      "Employer's contribution is 14% of Basic Pay and DA",
+      "Employee's contribution is 10% of Basic Pay and DA",
+      "After 60 years of age, minimum 50% of the fund shall be used to purchase annuity"
+  ],
+  correct: 3,
+  explanation: "After 60 years of age, minimum 50% of the fund shall be used to purchase annuity (Correct is 40%)",
+},
+{
+  question: `Which of the following is NOT correct about Commutation of Pension?`,
+  options: [
+      "A protion of pension not exceeding 40% may be commuted",
+      "Commuted value of pension = Pension * 40% * Age * 12",
+      "Dearness Relief shall be payable on the total pension",
+      "Commuted portion of the pension can be restored on completion of 12 years of service"
+  ],
+  correct: 3,
+  explanation: "Commuted portion of the pension can be restored on completion of 12 years of service (Correct is 15 years)",
+},
+{
+  question: `(A) Under the NPS no monthly subscription can be made during the period of suspension.
+  (B) However, during extraordinary leave, subscription to NPS can be made by the employee but not by the employer.`,
+  options: [
+      "Only A is correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 0,
+  explanation: "Only A is correct",
+},
+{
+  question: `What is the maximum rebate in Income Tax under section 80C for recovery of NPS contribution?`,
+  options: [
+      "1,50,000/-",
+      "1,00,000/-",
+      "2,00,000/-",
+      "2,25,000/-",
+  ],
+  correct: 2,
+  explanation: "2,00,000/-",
+},
+{
+  question: `Which of the following are reckoned as pay for payment of contribution towards National Pension Scheme (NPS)?`,
+  options: [
+      "Basic Pay",
+      "30% pay element for running staff",
+      "Non-practicing allowance for doctors",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `When a Railway servant covered under National Pension System (NPS) is under suspension, the amount of contribution towards NPS for the period of suspension is ________`,
+  options: [
+      "Nil",
+      "10% of Basic Pay",
+      "5% of Basic Pay and DA",
+      "10% of Basic Pay and DA",
+  ],
+  correct: 0,
+  explanation: "Nil",
+},
+{
+  question: `Maximum what amount may be withdrawn in the first partial withdrawal under NPS?`,
+  options: [
+      "25% of subscriber's contribution",
+      "25% of subscriber's contribution and employer's contribution",
+      "50% of subscriber's contribution",
+      "50% of subscriber's contribution and employer's contribution",
+  ],
+  correct: 0,
+  explanation: "25% of subscriber's contribution",
+},
+{
+  question: `At the time of retirement on superannuation unde NPS, minimum what percentage shall be invested for annuity in IRDA regulated life insurer?`,
+  options: [
+      "40% of the corpus at the time of retirement",
+      "60% of the corpus at the time of retirement",
+      "80% of the corpus at the time of retirement",
+      "100% of the corpus at the time of retirement",
+  ],
+  correct: 0,
+  explanation: "40% of the corpus at the time of retirement",
+},
+{
+  question: `Maximum how many times is partial withdrawal allowed under the NPS during the entire service period?`,
+  options: [
+      "2",
+      "3",
+      "4",
+      "5",
+  ],
+  correct: 1,
+  explanation: "3",
+},
+{
+  question: `A subscriber becomes eligible to make partial withdrawas under NPS/UPS after 36 months of contribution, and such withdrawals are allowed _______ times during the entire service.`,
+  options: [
+      "Once",
+      "Twice",
+      "Three times",
+      "Four times"
+  ],
+  correct: 2,
+  explanation: "Three times",
+},
+{
+  question: `Maximum what amount may be withdrawn in the first partial withdrawal under NPS?`,
+  options: [
+      "25% of subscriber's contribution",
+      "50% of subscriber's contribution",
+      "25% of both the subscriber's contribution and the employer's contribution",
+      "50% of both the subscriber's contribution and the employer's contribution"
+  ],
+  correct: 0,
+  explanation: "25% of subscriber's contribution",
+},
+{
+  question: `The Government contribution towards NPS was increased from 10% to 14% w.e.f _________`,
+  options: [
+      "April 2017",
+      "April 2018",
+      "April 2019",
+      "April 2020",
+  ],
+  correct: 2,
+  explanation: "April 2019",
+},
+{
+  question: "When was New Pension Scheme introduced?",
+  options: [
+      "2003",
+      "2004",
+      "2005",
+      "2006"
+  ],
+  correct: 1,
+  explanation: "2004",
+},
+{
+  question: `The present rate of fixed medical allowance for retired railway pensioners/family pensioners was enhanced from which year?`,
+  options: [
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+  ],
+  correct: 3,
+  explanation: "2017",
+},
+{
+  question: `Linkage of full pension with 33 years qualifying service is despensed with, now pension is paid 50% of last basic pay or average emoluments whichever is beneficial with effect from _______`,
+  options: [
+      "01.01.2005",
+      "01.01.2006",
+      "01.01.2007",
+      "01.01.2008",
+  ],
+  correct: 1,
+  explanation: "01.01.2006",
+},
+{
   question:``,
   options: ["", "", "", ""],
   correct: 3,

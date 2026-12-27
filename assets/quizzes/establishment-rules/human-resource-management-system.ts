@@ -41,5 +41,16 @@ export const humanResourceManagementSystem = {
     correct: 3,
     explanation: 'Claims of Travelling Allowance is the activity of Group C staff of Indian Railway that is presently not being handled through HRMS software.',
 },
+{
+  question: `Which of the following fields are available in the basic module of HRMS?`,
+  options: [
+      "Gender",
+      "Aadhar card details",
+      "PAN card details",
+      "All of the above",
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
 ],
 }

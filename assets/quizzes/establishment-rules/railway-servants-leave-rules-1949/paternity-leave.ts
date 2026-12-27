@@ -49,5 +49,33 @@ export const paternityLeave = {
         correct: 3,
         explanation: "A male Railway servant with less than two surviving children, on valid adoption of a child below the age of 2 years, may be granted PL for a period of 15 days within 6 months from the date of adoption.",
       },
+      {
+        question: `Paternity Leave may be availed by a male Railway servant within _______ from the date of delivery of the child`,
+        options: [
+            "3 months",
+            "4 months",
+            "5 months",
+            "6 months"
+        ],
+        correct: 3,
+        explanation: "6 months",
+    },
+    {
+      question: `Mr. Ravi, a Railway employee, is the commissioning father of child born through surrogacy. What leave is he eligible for under the Leave Rules?`,
+      options: [
+          "15 days of Paternity leave",
+          "30 days of Paternity leave",
+          "60 days of Paternity leave",
+          "15 days of Special casual leave"
+      ],
+      correct: 0,
+      explanation: `15 days of Paternity leave (Within 6 months of birth)`,
+  },
+  {
+    question: 'Within how much period after delivery, Paternity Leave can be granted to a Railway Employee?',
+    options: ['3 months', '6 months', '9 months', '12 months'],
+    correct: 1,
+    explanation: '6 months is the period after delivery, Paternity Leave can be granted to a Railway Employee.',
+},
 ],
 }

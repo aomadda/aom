@@ -882,7 +882,647 @@ export const railwayServantDisciplineAppealRules1968 = {
   correct: 2,
   explanation: 'Rule 14(iii)',
 },
-          
+{
+  question: "Sr.DOM and Disciplinary Authority noticed that a faulty charge sheet has been issued to a Railway servant working under his control. As Assistant Personnel Officer in-charge of DAR section, what correct course of action you would recommend in accordance with Railway Discipline and Appeal Rules, 1968?",
+  options: [
+      "To drop the disciplinary action altogether, without any further cource of action",
+      "To issue a modified fresh charge sheet without cancelling the earlier charge sheet and continue with the disciplinary proceedings, as the error can be corrected during the further course of proceedings",
+      "To cancel the earlier charge sheet and issue a fresh charge sheet, duly giving reasons for  cancelling the charge sheet and for issuing a fresh charge sheet",
+      "None of the above"
+  ],
+  correct: 2,
+  explanation: "To cancel the earlier charge sheet and issue a fresh charge sheet, duly giving reasons for  cancelling the charge sheet and for issuing a fresh charge sheet",
+},
+{
+  question: `Which of the following rule of Railway Servants (Discipline and Appeal) Rules 1968 provides for initiation of common proceedings?`,
+  options: [
+      "Rule 11 ",
+      "Rule 12",
+      "Rule 13",
+      "Rule 14"
+  ],
+  correct: 0,
+  explanation: "Rule 11",
+},
+{
+  question: `A Railway servant has been convicted by a court of law on the charge of murdering an outsider. Which of the following can be imposed against him?`,
+  options: [
+      "The services of the Railway servant can be terminated by the competent authority without issuing show cause notice",
+      "The services of the Railway servant can be terminated by the competent authority by following the due procedure communicated under Railway Discipline and Appeal Rules, 1968 for major penalty",
+      "The services of the Railway servant can be terminated by the competent authority after issuing show cause notice",
+      "None of the above"
+  ],
+  correct: 2,
+  explanation: "The services of the Railway servant can be terminated by the competent authority after issuing show cause notice",
+},
+{
+  question: `Where the Disciplinary Authority is satisfied, for reasons to be recorded in writing, that it is not reasonably practicable to hold an inquiry, a Railway servant can be removed/dismissed from the service. Under which of the following rules of the Railway Servants (Discipline and Appeal) Rules, 1968 such removal/dismissal can be done?`,
+  options: [
+      "Rule 14(i)",
+      "Rule 14(ii)",
+      "Rule 14(iii)",
+      "None of the above",
+      ""
+  ],
+  correct: 1,
+  explanation: "Rule 14(ii)",
+},
+{
+  question: `Which of the following is NOT correct about the Board of Inquiry?`,
+  options: [
+      "Board of Inquiry consists of two or more members and among them, the senior shall be the Presiding Officer",
+      "Among the members, none of whom shall be subordinate to other members",
+      "Every decision shall be decided by majority of votes",
+      "Every decision shall be decided by the Presiding Officer"
+  ],
+  correct: 3,
+  explanation: "Every decision shall be decided by the Presiding Officer",
+},
+{
+  question: `Which rule of Railway Servants (Discipline and Appeal) Rules 1968, deals with the provisions regarding Railway servants lent to State Governments?`,
+  options: [
+      "Rule 14",
+      "Rule 15",
+      "Rule 16",
+      "Rule 17",
+  ],
+  correct: 1,
+  explanation: "Rule 15",
+},
+{
+  question: `A Railway servant, has been placed under "Deemed suspension" following his arrest and imprisonment. Later on, he has been released on bail. In accordance with Rule 5(5)(a) of Railway Servants (Discipline and Appeal) Rules 1968, Which of the followin is correct?`,
+  options: [
+      "When the competent authority decides to continue the suspension, a separate order placing the employee under normal suspension shall be issued",
+      "The suspension order shall continue t remain in force until it is modified or revoked by the authority competent to do so",
+      "On releasing on bail, the deemed suspension of the Railway servant shall get revoked on its own",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: `The suspension order shall continue t remain in force until it is modified or revoked by the authority competent to do so.`,
+},
+{
+  question: "Where a period or absence for suspension of a Railway servant has been treated as 'dies-non' in a half year, the credit to be afforded to his average pay leave account at the commencement of next half year, shall be reduced by _______ of the period of 'dies-non', subject to maximum of 15 days",
+  options: [
+      "One-third",
+      "One-tenth",
+      "One-fifteen",
+      "One-eighteenth"
+  ],
+  correct: 1,
+  explanation: "One-tenth",
+},
+{
+  question: "What period in police custody puts an employee under deemed suspension?",
+  options: [
+      "Period exceeding 24 hours",
+      "Period exceeding 48 hours",
+      "Period exceeding 72 hours",
+      "Period exceeding 96 hours"
+  ],
+  correct: 1,
+  explanation: "Period exceeding 48 hours",
+},
+{
+  question: `If there is a complaint of sexual harassment against a Railway servant, the complaints committee established for inquiring into such complaints shall be deemed to be-`,
+  options: [
+      "The Appellate Authority",
+      "The Disciplinary Authority",
+      "The Presenting Officer",
+      "The Inquiring authority appointed by the disciplinary authority"
+  ],
+  correct: 3,
+  explanation: "The Inquiring authority appointed by the disciplinary authority",
+},
+{
+  question: `If the Board of Inquiry consists of two or more than two members, who shall be the Presiding officer?`,
+  options: [
+      "The member nominated by the Disciplinary Authority",
+      "The member whose rank is highest among the members",
+      "The Senior member",
+      "The member with the most years of service"
+  ],
+  correct: 2,
+  explanation: "The Senior member",
+},
+{
+  question: `If the Railway servant admits all the articles of charge in his written statement of defence, the disciplinary authority shall ______`,
+  options: [
+      "Immediately drop the proceedings",
+      "Remit the case for further inquiry",
+      "Impose the maximum penalty",
+      "Record its findings on each charge, after taking such further evidence as it may think fit, and act as laid down in Rule 10"
+  ],
+  correct: 3,
+  explanation: "Record its findings on each charge, after taking such further evidence as it may think fit, and act as laid down in Rule 10",
+},
+{
+  question: `The Railway servants (Discipline & Appeal) Rules 1968, were made in exercise of the powers conferred by the proviso to which article of the Indian Constitution?`,
+  options: [
+      "Article 306",
+      "Article 307",
+      "Article 308",
+      "Article 309",
+  ],
+  correct: 3,
+  explanation: "Article 309",
+},
+{
+  question: `As per which rule of "The Raiwlay Servants (Discipline and Appeal) Rules 1968", the Disciplinary authority may consider to impose a penalty without issuing a formal charge-sheet?`,
+  options: [
+      "Rule 11",
+      "Rule 12",
+      "Rule 13",
+      "Rule 14"
+  ],
+  correct: 3,
+  explanation: "Rule 14",
+},
+{
+  question: `A Railway servant may be placed under suspension where a case against him in respect of any criminal offence is under:`,
+  options: [
+      "Appeal or review",
+      "Investigation, inquiry, or trial",
+      "Only investigation",
+      "Only trial"
+  ],
+  correct: 1,
+  explanation: "Investigation, inquiry, or trial",
+},
+{
+  question: `When a penalty of dismissal removal or compuslory retirement is set aside in appeal and the case is remitted for further inquiry, the order os suspension shall be deemed to have continued in force on and from:`,
+  options: [
+      "The date of the appeal order",
+      "The date of the original order of dismissal, removal or compuslory retirement",
+      "The date of remittance",
+      "The date of the initiation of the further inquiry"
+  ],
+  correct: 1,
+  explanation: "The date of the original order of dismissal, removal or compuslory retirement",
+},
+{
+  question: `The competent authority for determining the suspension of a Railway servant officiating in a higher post shall be determined with reference to:`,
+  options: [
+      "The permanent post held by such Railway servant",
+      "The officiating post hld by such Railway servant at the time of taking action",
+      "The lowest post held by such Railway servant",
+      "The highest post held by such Railway servant during his career"
+  ],
+  correct: 1,
+  explanation: "The officiating post hld by such Railway servant at the time of taking action",
+},
+{
+  question: `Which order, listed under Rule 17, is explicitly stated as being appealable, even though other interlocutory orders are not`,
+  options: [
+      "Any order imposing censure",
+      "Any order suspension",
+      "Any order passed by an inquiring authority in the course of an inquiry under Rule 9",
+      "Any order imposing compulsory retirement"
+  ],
+  correct: 1,
+  explanation: "Any order suspension",
+},
+{
+  question: `Under which rule of Railway Servants (Discipline and Appeal) Rules 1968 an employee can be removed/dismissed from service without conducting inquiry?`,
+  options: [
+      "Rule 11",
+      "Rule 12",
+      "Rule 13",
+      "Rule 14",
+  ],
+  correct: 3,
+  explanation: "Rule 14",
+},
+{
+  question: `If the disciplinary authority of charged official also is involved in the same case then ________`,
+  options: [
+      "He shall act as DA with the approval of GM",
+      "Authority next higher in hierarchy should act as DA",
+      "He can act as DA",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: "Authority next higher in hierarchy should act as DA",
+},
+     
+{
+  question: `The Railway Servant (Discipline and Appeal) Rules 1968 is made in exercise of powers conferred by ______ of the Indian Constitution`,
+  options: [
+      "Article 308",
+      "Article 309",
+      "Article 310",
+      "Article 311"
+  ],
+  correct: 1,
+  explanation: "Article 309",
+},
+{
+  question: `In case of minor penalty sheet also, an inquiry is required to be held before imposing the punishment, if the penalty proposed-`,
+  options: [
+      "Is not accepted by the employee",
+      "Is likely to adversely affect the pension of the employee",
+      "Is for withholding increments of pay for a period of three years",
+      "Is for recovery of any amount from his pay"
+  ],
+  correct: 1,
+  explanation: "Is likely to adversely affect the pension of the employee",
+},
+{
+  question: `Who will take a decision whether the charges have been established before passing the final orders?`,
+  options: [
+      "Disciplinary authority",
+      "Inquiry Officer",
+      "Presenting Officer",
+      "None of the above",
+  ],
+  correct: 0,
+  explanation: "Disciplinary authority",
+},
+{
+  question: `Who can allow personal hearing in major penalty cases?`,
+  options: [
+      "Appellate Authority",
+      "Appointing Authority",
+      "Disciplinary Authority",
+      "None of the above",
+  ],
+  correct: 0,
+  explanation: "Appellate Authority",
+},
+{
+  question: `(A) Railway servant who is removed from service after disciplinary proceedings shall not be considered disqualified for future employment under the Government.
+  (B) Railway servant who is dismissed from service shall be considered disqualified for future employment under the Government.`,
+  options: [
+      "Only A is correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 2,
+  explanation: "Both A and B are correct",
+},
+{
+  question: `(A) A pensionable Railway servant shall retire on the date of superannuation even if he is under suspension.
+  (B) If disciplinary proceedings have to be initiated against a retired Railway servant, it cannot be done without the sanction of the President of India.`,
+  options: [
+      "Only A is correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 2,
+  explanation: "Both A and B are correct",
+},
+{
+  question: `(A) The suspension of a Railway servant may be reviewed within 90 days from the date of suspension.
+  (B) A suspended Railway servant will continue to be treated under suspension even when he reports sick.`,
+  options: [
+      "Only A is correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 2,
+  explanation: "Both A and B are correct",
+},
+{
+  question: `(A) A suspended employee can be called to appear in a selection for promotion.
+  (B) Suspension is not a penalty under the Railway servants (Discipline and Appeal) Rules 1968.`,
+  options: [
+      "Only A is correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 2,
+  explanation: "Both A and B are correct",
+},
+{
+  question: `As per D&A Rules 1968, which of the following persons is not permitted to be engaged as a defence counsel by a charged employee?`,
+  options: [
+      "Another serving Railway employee from the same office",
+      "A retired Railway employee",
+      "A legal petitioner",
+      "A trade union official"
+  ],
+  correct: 2,
+  explanation: "A legal petitioner",
+},
+{
+  question: `(A) There is no limit laid down in the Railway servants (Disicipline and Appeal) Rules about the number of sets of passes/PTOs that can be withheld as penalty.
+  (B) In case the delinquent employee has already availed all the passes/PTOs due in the concerned calendar year, then the passes/PTOs due in the next year may be withheld under these rules.`,
+  options: [
+      "Only A is correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 2,
+  explanation: "Both A and B are correct",
+},
+{
+  question: `What does Rule number 25 of the Railway servants (Discipline & Appeal) Rules, 1968 deal with?`,
+  options: [
+      "Appeal",
+      "Inquiry",
+      "Removal",
+      "Revision",
+  ],
+  correct: 3,
+  explanation: "Revision",
+},
+{
+  question: `(A) Premature Retirement is not a penalty under Railway servants (Discipline & Appeal) Rules 1968 and is ordered as an administrative measure.
+  (B) Compulsory Retirement is a major penalty under Railway servants (Discipline & Appeal) Rules 1968 that is less severe than the penalties of removal and dismissal.`,
+  options: [
+      "Only A is correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 2,
+  explanation: "Both A and B are correct",
+},
+{
+  question: `Post-retirement complementary passes can be withheld as a penalty under Railway servants (Discipline & Appeal) Rules, 1968, for offences committed during service.
+  (B) Post-retirement complementary passes can be disallowed as per provisions in the Railway servants (Pass) Rules 2005 for unauthorized retention of railway quarters.`,
+  options: [
+      "Only A is correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 1,
+  explanation: "Only B is correct",
+},
+{
+  question: `Who will take a decision whether the charges have been established before passing final orders?`,
+  options: [
+      "Disciplinary Authority",
+      "Inquiry officer",
+      "Presenting Officer",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "Disciplinary Authority",
+},
+{
+  question: `In case of minor penalty charge sheet also, an inquiry is required to be held before imposing the punishment, if the penalty proposed-`,
+  options: [
+      "Is not accepted by the employee",
+      "Is likely to adversely affect the pension of the employee",
+      "Is for withholding increments of pay for period of 3 years",
+      "Is for recovery of any amount from his pay"
+  ],
+  correct: 1,
+  explanation: "Is likely to adversely affect the pension of the employee",
+},
+{
+  question: `A Railway servant has submitted a petition to the President of India. Under which of the following circumstances, the petition can be withheld by the prescribed authority?`,
+  options: [
+      "The petition is a represenation against an order communicated to the petitioner more than 6 months before the submission of the petition, and no satisfactory explanation of the delay is given",
+      "The petition is a represenation against the non-exercise in favour of the petitioner of descetion vested in the prescribed authority",
+      "The petition is a represenation against a decision which is declared to be final by any law or statutory rule",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `Which Rule of Railway servants (Discipline and Appeal) Rules 1968, deals with the period of limitation for appeals?`,
+  options: [
+      "Rule 19",
+      "Rule 20",
+      "Rule 21",
+      "Rule 22"
+  ],
+  correct: 1,
+  explanation: "Rule 20",
+},
+{
+  question: `D&AR action against an retired employee has to be taken within ________ years from the date of retirement`,
+  options: [
+      "2 years",
+      "3 years",
+      "4 years",
+      "5 years",
+  ],
+  correct: 2,
+  explanation: "4 years",
+},
+{
+  question: `The disciplinary authority while imposing the penalty can ________`,
+  options: [
+      "Take into account previous misconducts",
+      "Take into account previous misconduct subject to their inclusion in the chargesheet",
+      "Cannot take into account previous misconducts",
+      "Discretion of the disciplinary authority",
+  ],
+  correct: 1,
+  explanation: "Take into account previous misconduct subject to their inclusion in the chargesheet",
+},
+{
+  question: `Representation submitted by a charged Railway servant making allegation of bias against Enquiry officer should be disposed of at _______`,
+  options: [
+      "Appealate Authority",
+      "Revision Authority",
+      "Disciplinary Authority",
+      "None of the above",
+  ],
+  correct: 1,
+  explanation: "Revision Authority",
+},
+
+{
+  question: `Which of the following action should generally not be taken without holding in inquiry?`,
+  options: [
+      "Appointing Presenting Officer",
+      "Appointing Inquiry Officer",
+      "Imposing any minor penalty",
+      "Imposing any major penalty",
+  ],
+  correct: 3,
+  explanation: "Imposing any major penalty",
+},
+{
+  question: `Which rule of the Railway Servants (Discipline & Appeal) Rules 1968, deals with the period of limitation of appeals?`,
+  options: [
+      "Rule 18",
+      "Rule 19",
+      "Rule 20",
+      "Rule 21",
+  ],
+  correct: 2,
+  explanation: `Rule 20.`,
+},
+{
+  question: 'Which authority is empowered to order for cut in pension of retired railway servant under DAR proceedings?',
+  options: ['Chairman of the Board', 'GM', 'PCPO', 'President of India'],
+  correct: 3,
+  explanation: 'President of India is the authority empowered to order for cut in pension of retired railway servant under DAR proceedings.',
+},
+{
+  question : 'In case, doubt arises as to the interpretation of any of the provisions of Railway servants (Discipline & Appeal) Rules, 1968, who is competent to decide the matter?',
+  options : [
+      'General Manager',
+      'Railway Board',
+      'Ministry of Railways',
+      'The President of India through Railway Board'
+  ],
+  correct: 3,
+  explanation: 'The President of India through Railway Board is the correct answer.',
+},
+{
+  question : 'Vigilance department has advised to take up a Commercial-cum-Ticket Clerk in Level-3 for imposition of major penalty under Railway Servants (Discipline & Appeal) Rules, 1968, for the irregularities committed by him. The Disciplinary authority, on conclusion of the disciplinary proceedings, had imposed a minor penalty against him. Vigilance department not satisfied with the penalty imposed, has proposed for enhancement of the penalty. Who among the following is competent to enhance the penalty, within 6 six months from the date of the order of imposition of minor penalty, when the Commercial-cum-Ticket Clerk has not submitted the appeal yet?',
+  options : [
+      'Sr.DCM',
+      'DRM',
+      'GM',
+      'Railway Board'
+  ],
+  correct: 0,
+  explanation: 'Sr.DCM is the correct answer.',
+},
+{
+  question: `Who is competent to impose the Penalty of Compulsory Retirement, Removal or dismissal from service?`,
+  options: [
+      "Appointing Authority",
+      "Disciplinary Authority",
+      "Controlling Officer",
+      "Railway Board"
+  ],
+  correct: 1,
+  explanation: `Disciplinary Authority`,
+},
+{
+  question: 'What is the time limit for appeal under Disciplinary and Appeal proceedings?',
+  options: ['15 days', '30 days', '45 days', '60 days'],
+  correct: 2,
+  explanation: '45 days is the time limit for appeal under Disciplinary and Appeal proceedings.',
+},
+{
+  question: `A temporary Railway servant has completed 4 years of continuous service. If their service is terminated for reasons other than disciplinary action or post expiry, what is their notice entitlement?`,
+  options: [
+      "1 month",
+      "2 months",
+      "3 months",
+      "4 months",
+  ],
+  correct: 0,
+  explanation: "1 month",
+},
+{
+  question: `After being delivered a copy of the articles of charge, the Railway servant shall be required to submit a written statement of his defence within ________`,
+  options: [
+      "7 days",
+      "10 days",
+      "15 days",
+      "25 days"
+  ],
+  correct: 1,
+  explanation: "10 days",
+},
+{
+  question: `An order of suspension made or deemed to have been made under Rule 5 shall not be valid after a period of 90 days unless it is extended after review in the manner provided in sub-rule (7) of Rule 5. What is the maximum period for which the extension of suspension shall be granted at a time?`,
+  options: [
+      "120 days",
+      "150 days",
+      "180 days",
+      "240 days"
+  ],
+  correct: 2,
+  explanation: "180 days",
+},
+{
+  question: `When a disciplinary case/investigation/criminal prosecution initiated against a Government servant is NOT concluded ever after expiry of a period ________ from the date of meeting of the first Departmental Promotion Committee (DPC), the Appointing authority may review the case and order adhoc promotion in favour of the employee, if the Railway servant is not under suspension, subject to other terms & conditions stipulated.`,
+  options: [
+      "2 years",
+      "3 years",
+      "4 years",
+      "5 years",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "2 years",
+},
+{
+  question: `The Reporting, Reviewing, and Accepting authorities are required to have atleast ______ days experience of supervising the work and conduct of a sub-ordinate officer to record their assessment in the APAR.`,
+  options: [
+      "45 days",
+      "60 days",
+      "90 days",
+      "120 days"
+  ],
+  correct: 2,
+  explanation: "90 days",
+},
+{
+  question: `When a disciplinary case/investigation/criminal prosecution initiated against a Government servant is NOT concluded even after expiry of a period ________ from the date of meeting of the first Departmental Promotion Committee (DPC), the Appointing authority may review the case and order adhoc promotion in favour of the employee, if the Railway servant is not uder suspension, subject to other terms and connditions stipulated.`,
+  options: [
+      "2 years",
+      "3 years",
+      "4 years",
+      "5 years",
+  ],
+  correct: 0,
+  explanation: "2 years",
+},
+{
+  question: `No disciplinary proceedings can be initiated against a retired Railway servant for an offence that had taken place more than ________ before the issue of the charge sheet.`,
+  options: [
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years",
+  ],
+  correct: 3,
+  explanation: "4 years",
+},
+{
+  question: `A Railway servant who has officiated in a higher grade/post for ________ months or more should not be reverted for unsatisfactory work without following the procedure prescribed in the Railway servants (Discipline & Appeal) Rules, 1968.`,
+  options: [
+      "6 months",
+      "12 months",
+      "18 months",
+      "24 months",
+  ],
+  correct: 2,
+  explanation: "18 months",
+},
+{
+  question: `After retirement of ________ years, initiation of Departmental proceedings needs the approval of the President of India.`,
+  options: [
+      "2",
+      "3",
+      "4",
+      "5",
+  ],
+  correct: 2,
+  explanation: `4`,
+},
+{
+  question: `What is the maximum period for which a minor penalty of witholding of increment can be imposed?`,
+  options: [
+      "2 years",
+      "3 years",
+      "4 years",
+      "5 years",
+  ],
+  correct: 1,
+  explanation: `3 years`,
+},
+{
+  question: `The maximum period for which a Railway servant can ordinarily be placed under suspension in the first instance is ________`,
+  options: [
+      "30 days",
+      "45 days",
+      "60 days",
+      "90 days",
+  ],
+  correct: 3,
+  explanation: `90 days.`,
+},
+
+
           
 
           

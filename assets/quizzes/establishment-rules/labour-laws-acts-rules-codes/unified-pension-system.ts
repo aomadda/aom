@@ -312,5 +312,29 @@ export const unifiedPensionSystem = {
     correct: 0,
     explanation: "10,000/-",
 },
+{
+  question: `Under Unified Pension Scheme (UPS), what is the minimum assured monthly payout guaranteed in case of superannuation occurring after 10 years or more qualifying service, subject to timely and regular credit of contributions and no withdrawals?`,
+  options: [
+      "10,000/-",
+      "15,000/-",
+      "20,000/-",
+      "25,000/-"
+  ],
+  correct: 0,
+  explanation: "10,000/-",
+},
+{
+  question: `Under the Unified Pension Scheme (UPS), what investment options are available for the individual corpus in any one of the following Life Cycle-based schemes?
+  (a) Conservative Life Cycle Fund with maximum exposure to equity capped at ________ or
+  (b) Moderate Life Cycle Fund with maximum exposure to equity capped at ________`,
+  options: [
+      "25%, 50%",
+      "25%, 75%",
+      "50%, 75%",
+      "50%, 100%"
+  ],
+  correct: 0,
+  explanation: "25%, 50%",
+},
 ],
 }

@@ -1,0 +1,181 @@
+export const chapter14Quizzes = {
+  quizzes: [
+    {
+      question: "The running of every train, from one block station to another, shall be regulated by means of any one of or a combination of the following:",
+      options: [
+        "Electrical block instruments of token or tokenless type",
+        "Track circuits or axle counters",
+        "Electrical communication instruments",
+        "Any one of the above",
+      ],
+      correct: 3,
+      explanation: "Any one of the above is the correct answer.  Reference -GR 14.01",
+    },
+    {
+      question: "The electrical block instruments and electrical communication instruments at any station shall be approved by the ____________________ and shall not be brought into use in the first instance.",
+      options: [
+        "Commissioner of Railway Safety",
+        "Commissioner of Railway",
+        "Principal Chief Signal & Telecom Engineer",
+        "Principal Chief Operations Manager",
+      ],
+      correct: 0,
+      explanation: "Commissioner of Railway Safety is the correct answer.  Reference -GR 14.02",
+    },
+    {
+      question: "No railway servant shall interfere with the block working equipment or their fittings for the purpose of effecting repairs or for any other purpose, except with the previous consent of the __________.",
+      options: [
+        "SCOR",
+        "Station Master",
+        "Signal Inspector",
+        "Traffic Inspector",
+      ],
+      correct: 1,
+      explanation: "Station Master is the correct answer.  Reference -GR 14.02",
+    },
+    {
+      question: "No person shall ____________ the electrical block instruments until he has passed a test in the operation of block instruments and unless he holds a _______________ granted by a railway servant appointed in this behalf by the Railway Administration.",
+      options: [
+        "Use, competency",
+        "Interfere, certificate",
+        "Operate, certificate for competency",
+        "Operate, written permission",
+      ],
+      correct: 1,
+      explanation: "Interfere, certificate is the correct answer.  Reference -GR 14.04",
+    },
+    {
+      question: "The certificate of competency for operation of block instruments shall only be valid for a period of __________ or such longer period as may be laid down by special instructions.",
+      options: [
+        "One year",
+        "Two years",
+        "Three years",
+        "Four years",
+      ],
+      correct: 2,
+      explanation: "Three years is the correct answer.  Reference -GR 14.04",
+    },
+    {
+      question: "If a bell code signal is sent and no reply is received on the block instrument, the signal shall be repeated at intervals of not less than _________ until reply is received.",
+      options: [
+        "10 seconds",
+        "15 seconds",
+        "20 seconds",
+        "30 seconds",
+      ],
+      correct: 2,
+      explanation: "20 seconds is the correct answer.  Reference -GR 14.06",
+    },
+    {
+      question: "All signals received or sent on the electrical block instruments and the timings of receipt and despatch shall be entered therein ______________________ by the person operating the block instrument.",
+      options: [
+        "After train passes",
+        "After time lapse of one minute",
+        "After train clears next station",
+        "Immediately after acknowledgement",
+      ],
+      correct: 3,
+      explanation: "Immediately after acknowledgement is the correct answer.  Reference -GR 14.07",
+    },
+    {
+      question: "The timings entered in the Train Signal Register shall be the actual timings, except that ____________.",
+      options: [
+        "Any fraction of a minute not counted",
+        "Any fraction of a minute shall be counted as one",
+        "Any fraction of a second shall be counted as one minute",
+        "Any fraction of a minute recorded in decimals",
+      ],
+      correct: 1,
+      explanation: "Any fraction of a minute shall be counted as one is the correct answer.  Reference -GR 14.07",
+    },
+    {
+      question: "The normal authority for the Loco Pilot of the train to enter the block section as authority to proceed is",
+      options: [
+        "Off aspect of the Starter",
+        "Paper Line Clear Ticket",
+        "T.369(3b)",
+        "Off aspect of the Last Stop Signal",
+      ],
+      correct: 3,
+      explanation: "Off aspect of the Last Stop Signal is the correct answer.  Reference -GR 14.08",
+    },
+    {
+      question: "When the block section has been cleared by the arrival of the train or by the removal of the cause of blocking, the block section shall be closed by the block station in advance by giving the __________.",
+      options: [
+        "Bell code",
+        "Information on control phone",
+        "Prescribed bell code signal",
+        "Time of arrival",
+      ],
+      correct: 2,
+      explanation: "Prescribed bell code signal is the correct answer.  Reference -GR 14.10",
+    },
+    {
+      question: "Before the bell code signal for closing of the block section is given, the Station Master shall satisfy himself as per the prescribed special instructions that",
+      options: [
+        "Train has arrived complete",
+        "Cause of blocking the section has been removed",
+        "Conditions under which Line Clear can be given are complied with",
+        "All the above",
+      ],
+      correct: 3,
+      explanation: "All the above is the correct answer.  Reference -GR 14.10",
+    },
+    {
+      question: "Where in a section, a BPAC is provided and complete track circuiting of station section is installed and functioning and _____________, it would be taken as assurance for complete arrival of the train.",
+      options: [
+        "Clear indication of BPAC",
+        "Clear indication that train has arrived within fouling mark",
+        "Either A or B",
+        "Both A & B",
+      ],
+      correct: 3,
+      explanation: "Both A & B is the correct answer.  Reference -GR 14.10",
+    },
+    {
+      question: "If two engines are coupled together or if one engine is in front and another in rear of the train, the authority to proceed shall be given to the __________.",
+      options: [
+        "Loco Pilot of leading engine",
+        "Loco Pilot of rear engine",
+        "Senior-most Loco Pilot",
+        "Junior-most Loco Pilot",
+      ],
+      correct: 0,
+      explanation: "Loco Pilot of leading engine is the correct answer.  Reference -GR 14.11",
+    },
+    {
+      question: "When owing to failure or non-provision of electrical block instruments, the authority to proceed is a ____________, it shall be in the prescribed format.",
+      options: [
+        "Oral instructions",
+        "Line Clear Ticket",
+        "Typed document",
+        "None of the above",
+      ],
+      correct: 1,
+      explanation: "Line Clear Ticket is the correct answer.  Reference -GR 14.25",
+    },
+    {
+      question: "To distinguish Paper Line Clear Tickets for Up and Down directions, _________________ shall be printed on the ticket.",
+      options: [
+        "Arrow mark",
+        "Letters \"UP\" and \"DN\"",
+        "Watermark arrow pointing \"UP\" and \"DOWN\"",
+        "Watermark \"UP\" and \"DN\"",
+      ],
+      correct: 2,
+      explanation: "Watermark arrow pointing \"UP\" and \"DOWN\" is the correct answer.  Reference -GR 14.25",
+    },
+    {
+      question: `GR 14.08 describes _______`,
+      options: ['Train Signal Register', 'Authority to Proceed', 'Loco Pilot to examine authority to proceed', 'None of the above'],
+      correct: 1,
+      explanation: `Answer is Authority to Proceed.`,
+      },
+      {
+      question: `The condition for closing the Block section is mentioned i which rule of the General Rules?`,
+      options: ['GR 14.08', 'GR 14.09', 'GR 14.10', 'GR 14.11'],
+      correct: 2,
+      explanation: `Answer is GR 14.10.`,
+      },
+  ],
+};

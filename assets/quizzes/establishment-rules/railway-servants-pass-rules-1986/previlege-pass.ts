@@ -48,5 +48,62 @@ export const previlegePass = {
         correct: 2,
         explanation: "Second Class A is the correct answer.",
       },
+      {
+        question: `The widowed daughter shall be included in the privilege pass account of the Railway employee as _______`,
+        options: [
+            "Relative",
+            "Depedent relative",
+            "Family member",
+            "None of the above"
+        ],
+        correct: 2,
+        explanation: "Family member",
+    },
+    {
+      question: `What is the validity of year ending Privilege Passes?`,
+      options: [
+          "3 months",
+          "4 months",
+          "5 months",
+          "6 months"
+      ],
+      correct: 1,
+      explanation: `4 months.
+      Advance Reservation Period has been reduced to 60 days w.e. 01.11.2024. Hence the validity of the year ending privilege passes has been reduced to 4 months.`,
+  },
+  {
+    question: `Group B officers are entitled for _______ number of Privilege Passes per year.`,
+    options: [
+        "4",
+        "5",
+        "6",
+        "7",
+    ],
+    correct: 2,
+    explanation: "6",
+},
+{
+  question: `(A) The maximum number of dependent relatives who can be included on a single PTO is one.
+  (B) The total number of family members and dependents allowed on a single privilege pass is five.`,
+  options: [
+      "Only A correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 1,
+  explanation: "Only B is correct",
+},
+{
+  question: `If dependent travelling on Privilege pass account, the total number of berths limited to _______`,
+  options: [
+      "3",
+      "4",
+      "5",
+      "6"
+  ],
+  correct: 2,
+  explanation: `5`,
+},
 ],
 }

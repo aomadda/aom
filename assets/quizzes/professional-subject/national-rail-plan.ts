@@ -112,6 +112,12 @@ export const nationalRailPlanQuizzes = {
                 correct: 1,
                 explanation: '11 is the number of Highly Utilized Network (HUN) Routes have been identified under the National Rail Plan.',
             },
+            {
+                question: `How many Highly Utilized Network (HUN) routes have been identified in the National Rail Plan?`,
+                options: ['10', '11', '12', '13'],
+                correct: 1,
+                explanation: `11.`,
+            },
             
         ]
     }

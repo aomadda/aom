@@ -317,6 +317,95 @@ question:
             correct: 3,
             explanation: 'All the above is the correct answer.',
         },
+        {
+          question: "Which among the following has the highest priority for compassionate appointment?",
+          options: [
+              "Dependent of staff becoming permanently disabled in the course of duty",
+              "Dependent of staff dying in a railway accident while on duty",
+              "Dependent of staff who are medially incapacitated partially",
+              "Dependent of staff who are medically decategoriized"
+          ],
+          correct: 0,
+          explanation: "Dependent of staff becoming permanently disabled in the course of duty has the highest priority for compassionate appointment.",
+      },
+      {
+        question: `(A) The Children of the second wife of a deceased Railway employee can also be considered for compassionate appointment even when the first wife is alive.
+        (B) Compassionate appointment cannot be denied to the dependent of a compassionate ground appointee who dies while undergoing training.`,
+        options: [
+            "A",
+            "B",
+            "A and B",
+            "None of the above"
+        ],
+        correct: 2,
+        explanation: "A and B",
+    },
+    {
+      question: `What are the circumstances in which compassionate appointments may be made?`,
+      options: [
+          "When Railway servants lose their lives in the course of duty",
+          "When Railway employees become crippled while in service",
+          "When an employee's whereabouts are not known for seven years and settlement dues are not paid on this account",
+          "All of the above"
+      ],
+      correct: 3,
+      explanation: "All of the above",
+  },
+  {
+    question: `(A) The children of the second wife of a deceased Railway employee can also be considered for compassionate appointment even when the first wife is alive.
+    (B) Compassionate appointment cannot be denied to the dependent of a compassionate ground appointed who dies while undergoing training.`,
+    options: [
+        "Only A correct",
+        "Only B correct",
+        "Both A and B correct",
+        "Neither A nor B correct",
+    ],
+    correct: 2,
+    explanation: "Both A and B correct",
+},
+{
+  question: "All requests for Compassionate Ground Appointment (CGA) submitted within the prescribed period of 5 years from the date of death/medical invalidation or 2 years of attained majority for ward registerred earlier as minor, whichever is later, shall be finalized/decided by _______",
+  options: [
+      "DRM/CWM/PHOD",
+      "GM",
+      "Railway Board",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: "GM",
+},
+{
+  question: `Who is the competent to grant upper age relaxation in making appointments on compassionate grounds to a candidate under consideration for offer a post in level-6 of 7th CPC Pay Matrix?`,
+  options: [
+      "DRM",
+      "GM",
+      "PCPO",
+      "Railway Board"
+  ],
+  correct: 1,
+  explanation: `GM`,
+},
+{
+  question: `Who is competent to fix the initial pay of candidate appointed on compassionate grounds at a stage higher than that normally admissible under the rules, if the same warrant?`,
+  options: [
+      "DRM",
+      "GM",
+      "PCPO",
+      "Railway Board"
+  ],
+  correct: 3,
+  explanation: `Railway Board`,
+},{
+  question: `In case of minor son/daughter, application for appointment on compassionate grounds should be submitted within _______ period from the date of attaining majority.`,
+  options: [
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years",
+  ],
+  correct: 1,
+  explanation: `2 years`,
+},
           
           
         ],

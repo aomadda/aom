@@ -82,20 +82,28 @@ const Quizzes = () => {
       description: 'Comprehensive rules covering general operations, subsidiary procedures, and standard protocols'
     },
     {
+      href: '/quizzes/indian-railways-operating-manual',
+      title: 'Indian Railways Operating Manual',
+      icon: '📘',
+      color: 'from-sky-500 to-blue-600',
+      hoverColor: 'from-sky-600 to-blue-700',
+      description: 'Learn operating procedures, train movement rules, station operations, and safety protocols'
+    },
+    {
+      href: '/quizzes/model-schedule-of-powers',
+      title: 'Model Schedule of Powers',
+      icon: '⚖️',
+      color: 'from-slate-500 to-indigo-600',
+      hoverColor: 'from-slate-600 to-indigo-700',
+      description: 'Practice Model SOP 2018 questions on Parts A to G, Annexures, finance concurrence, and establishment powers'
+    },
+    {
       href: '/quizzes/operating-department',
       title: 'Operating Department',
       icon: '🚂',
       color: 'from-teal-500 to-cyan-600',
       hoverColor: 'from-teal-600 to-cyan-700',
       description: 'Test your knowledge of train operations, scheduling, route management, and operational procedures'
-    },
-    {
-      href: '/quizzes/operating-manual',
-      title: 'Operating Manual',
-      icon: '📘',
-      color: 'from-sky-500 to-blue-600',
-      hoverColor: 'from-sky-600 to-blue-700',
-      description: 'Learn operating procedures, train movement rules, station operations, and safety protocols'
     },
     {
       href: '/quizzes/professional-subject',

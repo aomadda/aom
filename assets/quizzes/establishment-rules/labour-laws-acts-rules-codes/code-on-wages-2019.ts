@@ -187,6 +187,39 @@ export const codeOnWages2019 = {
       correct: 2,
       explanation: "Three years",
       },
+      {
+        question: `Which section of the Code on Wages 2019, prohibits discrimination in an establishment or any unit therof among the employees on the ground of gender in matters relating to wages by the same employer, in respect of the same work or work of similar nature done by any employee?`,
+        options: [
+            "Section 2",
+            "Section 3(1)",
+            "Section 4(2)",
+            "Section 5",
+        ],
+        correct: 1,
+        explanation: "Section 3(1)",
+    },
+    {
+      question: `The total deductions which may be made from the wages of an employee, including payments to co-operative societies, fines, absence from duty or damages, are governed by _______`,
+      options: [
+          "The Minimum Wages Act 1948",
+          "The Factories Act 1948",
+          "The Industrial Disputes Act 1947",
+          "The Payment of Wages Act 1936"
+      ],
+      correct: 3,
+      explanation: "The Payment of Wages Act 1936",
+  },
+  {
+    question: `In accordance with the Code on Wages 2019, the employer shall pay the wages to the employees, engaged on monthly basis, before the expiry of the ______ day of the succeeding month`,
+    options: [
+        "5th",
+        "7th",
+        "10th",
+        "15th",
+    ],
+    correct: 1,
+    explanation: "7th",
+},
       
     
   

@@ -1,5 +1,12 @@
 export const LABOUR_LAWS_QUIZZES = [
   {
+    slug: 'central-government-employees-group-insurance-scheme',
+    title: 'Central Government Employees Group Insurance Scheme (CGEGIS)',
+    icon: '💼',
+    color: 'from-blue-500 to-indigo-600',
+    description: 'Practice CGEGIS savings interest, insurance fund, and savings fund contribution questions',
+  },
+  {
     slug: 'code-on-social-security-2020',
     title: 'Code on Social Security 2020',
     icon: '🛡️',
@@ -26,6 +33,20 @@ export const LABOUR_LAWS_QUIZZES = [
     icon: '🏦',
     color: 'from-emerald-500 to-teal-600',
     description: 'Practice EPF and miscellaneous provisions questions',
+  },
+  {
+    slug: 'factories-act-1948',
+    title: 'Factories Act 1948',
+    icon: '🏭',
+    color: 'from-yellow-500 to-orange-600',
+    description: 'Practice Factories Act 1948 questions on factory definition, canteens, leave, and working hours',
+  },
+  {
+    slug: 'industrial-disputes-act-1947',
+    title: 'Industrial Disputes Act 1947',
+    icon: '⚖️',
+    color: 'from-blue-600 to-indigo-700',
+    description: 'Practice Industrial Disputes Act 1947 questions on conciliation and settlement of industrial disputes',
   },
   {
     slug: 'industrial-relations-code-2020',

@@ -7,13 +7,11 @@ import {
   GENERAL_AWARENESS_QUIZ_TOPICS,
 } from '@/lib/general-awareness-quiz-topics'
 import { GENERAL_SUBSIDIARY_RULES_QUIZ_CHAPTERS } from '@/lib/general-subsidiary-rules-quiz-chapters'
+import { INDIAN_RAILWAYS_OPERATING_MANUAL_QUIZ_CHAPTERS } from '@/lib/indian-railways-operating-manual-quiz-chapters'
 import { KAVACH_QUIZ_CHAPTERS } from '@/lib/kavach-quiz-chapters'
 import { NATIONAL_RAIL_PLAN_QUIZ_CHAPTERS } from '@/lib/national-rail-plan-quiz-chapters'
 import { OPERATING_DEPARTMENT_QUIZ_CHAPTERS } from '@/lib/operating-department-quiz-chapters'
-import { OPERATING_MANUAL_QUIZ_CHAPTERS } from '@/lib/operating-manual-quiz-chapters'
 import { RAILWAY_CURRENT_AFFAIRS_2026_QUIZ_MONTHS } from '@/lib/railway-current-affairs-2026-quiz-months'
-import { RAILWAY_GK_QUIZ_CHAPTERS } from '@/lib/railway-gk-quiz-chapters'
-import { RAILWAY_STATISTICS_QUIZ_CHAPTERS } from '@/lib/railway-statistics-quiz-chapters'
 import { LEAVE_RULES_1949_QUIZZES } from '@/lib/leave-rules-1949-quizzes'
 import { LABOUR_LAWS_QUIZZES } from '@/lib/labour-laws-quizzes'
 import { PASS_RULES_1986_QUIZZES } from '@/lib/pass-rules-1986-quizzes'
@@ -85,6 +83,7 @@ const ESTABLISHMENT_RULES: QuizLink[] = [
   ['indian-railway-establishment-code', 'Indian Railway Establishment Code'],
   ['indian-railway-establishment-manual', 'Indian Railway Establishment Manual'],
   ['modified-assured-career-progression', 'Modified Assured Career Progression'],
+  ['participation-of-railway-employees-in-management', 'Participation of Railway Employees in Management (PREM)'],
   ['permanent-negotiating-machinery', 'Permanent Negotiating Machinery'],
   ['railway-allowances', 'Railway Allowances'],
   ['railway-online-services', 'Railway Online Services'],
@@ -184,9 +183,16 @@ const QUIZ_SERIES: QuizLink[][] = [
   chapters('/quizzes/commercial-department', 'commercial-department', COMMERCIAL_DEPARTMENT_QUIZ_CHAPTERS),
   chapters('/quizzes/disaster-management', 'disaster-management', DISASTER_MANAGEMENT_QUIZ_CHAPTERS),
   chapters('/quizzes/general-subsidiary-rules', 'general-subsidiary-rules', GENERAL_SUBSIDIARY_RULES_QUIZ_CHAPTERS),
+  chapters('/quizzes/indian-railways-operating-manual', 'indian-railways-operating-manual', INDIAN_RAILWAYS_OPERATING_MANUAL_QUIZ_CHAPTERS),
   chapters('/quizzes/operating-department', 'operating-department', OPERATING_DEPARTMENT_QUIZ_CHAPTERS),
-  chapters('/quizzes/operating-manual', 'operating-manual', OPERATING_MANUAL_QUIZ_CHAPTERS),
-  chapters('/quizzes/railway-gk', 'railway-gk', RAILWAY_GK_QUIZ_CHAPTERS),
+  [
+    {
+      href: '/quizzes/railway-gk',
+      title: 'Railway GK',
+      categoryId: 'railway-gk',
+      quizId: 'railway-gk',
+    },
+  ],
   [
     {
       href: '/quizzes/railway-it-applications',
@@ -195,7 +201,22 @@ const QUIZ_SERIES: QuizLink[][] = [
       quizId: 'railway-it-applications',
     },
   ],
-  chapters('/quizzes/railway-statistics', 'railway-statistics', RAILWAY_STATISTICS_QUIZ_CHAPTERS),
+  [
+    {
+      href: '/quizzes/model-schedule-of-powers',
+      title: 'Model Schedule of Powers',
+      categoryId: 'model-schedule-of-powers',
+      quizId: 'model-schedule-of-powers',
+    },
+  ],
+  [
+    {
+      href: '/quizzes/railway-statistics',
+      title: 'Railway Statistics',
+      categoryId: 'railway-statistics',
+      quizId: 'railway-statistics',
+    },
+  ],
   chapters('/quizzes/rajabhasha', 'rajabhasha', RAJABHASHA_QUIZ_CHAPTERS),
   chapters(
     '/quizzes/railway-current-affairs-2026',

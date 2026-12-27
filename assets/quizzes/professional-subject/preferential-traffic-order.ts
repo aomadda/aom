@@ -152,5 +152,23 @@ export const preferentialTrafficOrder = {
   correct: 2,
   explanation: `The correct answer is Zonal Railways.`,
 },
+{
+  question: 'According to the Preferential Traffic Order, who is the Accepting authority for programmed traffic of POL under Priority C?',
+  options: ['Central Government', 'DRM', 'Railway Board', 'General Manager'],
+  correct: 2,
+  explanation: 'Railway Board',
+},
+{
+  question: 'Under Preferential Traffic Order, who is the accepting authority for POL traffic?',
+  options: ['Railway Board', 'Zonal Railway', 'PCOM', 'CFTM'],
+  correct: 0,
+  explanation: 'Railway Board is the accepting authority for POL traffic under Preferential Traffic Order.',
+},
+{
+  question: `According to the Preferential Traffic Order, who is the Accepting authority for programmed traffic of POL under priority C?`,
+  options: ['GM', 'DRM', 'Railway Board', 'Ministry of Petroleum'],
+  correct: 2,
+  explanation: `The correct answer is Railway Board.`,
+},
 ],
 }

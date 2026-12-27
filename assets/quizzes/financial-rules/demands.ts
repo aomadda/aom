@@ -42,6 +42,110 @@ export const demands = {
         correct: 0,
         explanation: 'Allotment of funds is the correct answer.',
     },
+    {
+        question: `The expenditure of the Railways is now covered in demand for grants number ______`,
+        options: [
+            "82",
+            "83",
+            "84",
+            "85"
+        ],
+        correct: 3,
+        explanation: "85",
+    },
+    {
+        question: `Demand Number 4 of Ordinary Working Expenses pertains to _______`,
+        options: [
+            "Repair and Maintenance of Motive power",
+            "Staff welfare and Amenities",
+            "Operating expenses",
+            "Repair and Maintenance of P.Way and Works"
+        ],
+        correct: 3,
+        explanation: "Repair and Maintenance of P.Way and Works",
+    },
+    {
+        question: `Demand number 4 of Ordinary Working Expenses pertains to _______`,
+        options: [
+            "Repair and Maintenance of Motive power",
+            "Staff welfare and amenities",
+            "Operating Expenses - Traffic",
+            "Repair and Maintenance of Permanent Way works"
+        ],
+        correct: 3,
+        explanation: "Repair and Maintenance of Permanent Way works",
+    },
+    {
+        question: `"Demand for Grants" on approval of _________ are termed as Grants.`,
+        options: [
+            "Railway Board",
+            "Parliament",
+            "Union Finance Ministry",
+            "President of India",
+        ],
+        correct: 1,
+        explanation: "Parliament",
+      },
+      {
+        question: `As per Article 113(2) of Constitution of India, Budget estimates are presented to Parliament in the form of_______`,
+        options: [
+            "Demands for Grants",
+            "Abstract Estimate",
+            "Appropriation Accounts",
+            "Finance Accounts",
+        ],
+        correct: 0,
+        explanation: `Demands for Grants.
+        1. Single Demand number for Ministry of Railways for the year 2026-27 ( the for the last 5 years, 85 is the single Demand).
+        2. Abstract Estimate – prepared for obtaining the Administrative approval for execution of Work.
+        3. Appropriation Accounts – Submitted at the end of Financial Year to the Parliament.
+        4. Finance Accounts – Prepared by Railways in comply with Government Accounts ( Capital & Revenue Accounts – in comply with Commercial Accounts).
+`,
+    },
+    {
+        question: `The Grants as voted by the Parliament are distributed by the Railway Board among the Zonal Railways are called as ______`,
+        options: [
+            "Budget Allotments",
+            "Budget Grants",
+            "Budget Orders",
+            "Budget Expenditures",
+        ],
+        correct: 0,
+        explanation: "Budget Allotments",
+    },
+    {
+        question: `In the context of Estimates Committee, which of the following statement is INCORRECT?`,
+        options: [
+            "Total members 30 (From Lok Sabha = 20 & Rajya Sabha = 10)",
+            "Term is 1 year",
+            "Object is scrutinizing the functioning of the Government ministries and departments including railways",
+            "Financial standing committee"
+        ],
+        correct: 0,
+        explanation: "Total members 30 (From Lok Sabha = 20 & Rajya Sabha = 10). Correct answer is all 30 members are from Lok Sabha only",
+    },
+    {
+        question: `Reduction of Demand fro Grant to a specific limit, is related to ______`,
+        options: [
+            "Disapproval Policy Cut",
+            "Economic Cut",
+            "Token Cut",
+            "None of the above"
+        ],
+        correct: 1,
+        explanation: "Economic Cut",
+    },
+    {
+        question: `Demand for Grant is reduced to Rupee One, is related to ______`,
+        options: [
+            "Disapproval Policy Cut",
+            "Economic Cut",
+            "Token Cut",
+            "None of the above"
+        ],
+        correct: 0,
+        explanation: "Disapproval Policy Cut",
+    },
   {
     question: ``,
     options: [

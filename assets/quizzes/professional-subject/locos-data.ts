@@ -50,6 +50,36 @@ export const locosData = {
   correct: 3,
   explanation: `WAG9HH.`,
 },
+{
+  question: `What is the maximum limit of flat tyre in coach & loco?`,
+  options: ['30 mm', '40 mm', '50 mm', '60 mm'],
+  correct: 2,
+  explanation: `50 mm.`,
+},
+{
+  question: `The schedule of IC maintenance of WAG-7 locomotives is ________`,
+  options: ['180 days + 3 days', '180 days + 5 days', '240 days + 3 days', '240 days + 5 days'],
+  correct: 2,
+  explanation: `240 days + 3 days.`,
+},
+{
+  question: `The schedule of TOH maintenance of WAP-5 Locomotives is ________`,
+  options: ['12 months', '18 months', '24 months', '30 months'],
+  correct: 2,
+  explanation: `24 months.`,
+},
+{
+  question: `The schedule of IB maintenance of WAP-5 Locomotives is ________`,
+  options: ['90 days', '120 days', '150 days', '180 days'],
+  correct: 3,
+  explanation: `180 days.`,
+},
+{
+  question: `The schedule of IA maintenance of WAP-7 Locomotives is ________`,
+  options: ['60 days', '90 days', '120 days', '150 days'],
+  correct: 1,
+  explanation: `90 days.`,
+},
   
   
 ],

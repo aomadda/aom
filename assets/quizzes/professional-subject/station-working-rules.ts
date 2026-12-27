@@ -43,6 +43,12 @@ export const stationWorkingRules = {
     correct: 1,
     explanation: `The correct answer is List of essential equipments provided at stations.`,
 },
+{
+    question: `Who among the followings is not involved with the approval of Draft Working Rules of SWR?`,
+    options: ['Sr.DOM/DOM', 'Sr.DSTE/DSTE', 'Sr.DEE/DEE', 'Sr.DME/DME'],
+    correct: 3,
+    explanation: `Sr.DME/DME.`,
+},
   
   
 ],

@@ -5,6 +5,7 @@ import { useParams } from 'next/navigation'
 
 import { accidentManualQuizzes } from '@/assets/quizzes/accident-manual'
 import AomExamTest from '@/components/aom-tests/AomExamTest'
+import { toAomExamQuestions } from '@/lib/aom-exam'
 import { getAccidentManualQuizChapter } from '@/lib/accident-manual-quiz-chapters'
 
 export default function AccidentManualChapterQuizPage() {
@@ -29,7 +30,7 @@ export default function AccidentManualChapterQuizPage() {
     )
   }
 
-  const questions = accidentManualQuizzes.quizzes[chapter.quizId] ?? []
+  const questions = toAomExamQuestions(accidentManualQuizzes.quizzes[chapter.quizId] ?? [])
 
   return (
     <AomExamTest

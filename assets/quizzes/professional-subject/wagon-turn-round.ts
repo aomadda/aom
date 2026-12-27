@@ -87,6 +87,12 @@ export const wagonTurnRound = {
   correct: 2,
   explanation: 'Time elapsed between successive loading of single wagon is the correct answer.',
 },
+{
+  question: `Zonal wagon balance is 12000. Daily loading is 2200 wagons and loaded receipt is 1600 wagons. If the ineffective wagons are 200, the WTR of the zone is  _______`,
+  options: ['3.1 days', '3.25 days', '3.5 days', '3.75 days'],
+  correct: 0,
+  explanation: `The correct answer is 3.1 days.`,
+},
   
   
 ],

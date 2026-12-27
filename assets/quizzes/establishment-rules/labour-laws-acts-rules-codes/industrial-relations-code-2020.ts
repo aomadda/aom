@@ -74,6 +74,28 @@ export const industrialRelationsCode2020 = {
         correct: 2,
         explanation: `The correct answer is 30.`,
     },
+    {
+      question: `According to section 48 of the Industrial Relations Code, 2020, a person shall not be appointed to the office of the member of a Tribunal or National Industrial Tribunal, if he is not an independent person; or he has attained the age of ______ years?`,
+      options: [
+          "60 years",
+          "65 years",
+          "70 years",
+          "75 years",
+      ],
+      correct: 1,
+      explanation: "65 years",
+  },
+  {
+    question: `As per section 62(2)(a) of the Industrial Relations Code 2020, an employer of an industrial establishment shall not "Lock-out" any of his workers without giving them notice of Lock-out, within ________ days before the date of intended Lock-out.`,
+    options: [
+        "30 days",
+        "45 days",
+        "60 days",
+        "75 days",
+    ],
+    correct: 2,
+    explanation: `60 days.`,
+},
   
 ],
 }

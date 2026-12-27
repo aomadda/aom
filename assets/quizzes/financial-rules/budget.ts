@@ -153,6 +153,171 @@ export const budget = {
   correct: 0,
   explanation: 'Two parts is the correct answer.',
 },
+{
+  question: `The Annual budget is to be submitted to Parliament in which form?`,
+  options: [
+      "Major heads",
+      "Sub major heads",
+      "Demands for grants",
+      "All of the above"
+  ],
+  correct: 2,
+  explanation: "Demands for grants",
+},
+{
+  question: `Which of the following is correct consequent on the merger of Railway budget with General budget?`,
+  options: [
+      "The Demand for Grant of Ministry of Railways has become an integral part of the General budget",
+      "The statement of Budget estimates of Ministry of Railways has become an integral part of the General budget",
+      "Both A and B",
+      "None of the above"
+  ],
+  correct: 2,
+  explanation: "Both A and B",
+},
+{
+  question: `What is the "Doctrine of lapse" in railway budgeting?`,
+  options: [
+      "The transfer of unspent funds to a private trust if not used within budget year",
+      "The authority of a GM to sanction works expires every 6 months",
+      "Any unspent balance at the end of the financial year shall not be available for use in the following financial year",
+      "Automatic cancellation of a project if expenditure exceeds the original allotment"
+  ],
+  correct: 2,
+  explanation: "Any unspent balance at the end of the financial year shall not be available for use in the following financial year",
+},
+{
+  question: `After merger of Railway Budget with General Budget, the rate of dividend paid by Railway Ministry to General Revenue has become _______`,
+  options: [
+      "Nil",
+      "2%",
+      "5%",
+      "10%",
+  ],
+  correct: 0,
+  explanation: "Nil",
+},
+{
+  question: `What significant change occurred regarding the presentation of the Railway Budget starting from the 2017-18 financial year?`,
+  options: [
+      "It was converted into a non-voted charged document",
+      "It was merged with the General Budget",
+      "It was separated from the General Budget for the first time",
+      "It was moved to the Railways Finance Commission"
+  ],
+  correct: 1,
+  explanation: "It was converted into a non-voted charged document",
+},
+{
+  question: `What are grants distributed to Zonal Railways by Railway Board called?`,
+  options: [
+      "Allotments",
+      "Budget orders",
+      "Distribution of grants",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "Allotments",
+},
+{
+  question: `"Bill Recoverable" is a claim which is _______`,
+  options: [
+      "Preferred by other parties on railways",
+      "Preferred by railways on other parties",
+      "Pending on railways",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: "Preferred by railways on other parties",
+},
+{
+  question: `Unspent Budget allotment is _______`,
+  options: [
+      "Carried forward next year",
+      "Revenue grant lapses, while capital grant is carried forward next year",
+      "Both revenue and capital grants are available for that financial year only",
+      "None of the above"
+  ],
+  correct: 2,
+  explanation: "Both revenue and capital grants are available for that financial year only",
+},
+{
+  question: `The activities financed out of State Budget Fund are`,
+  options: [
+      "Women's empowerment activities",
+      "Scholarship for higher technical/professional education for wards of railway servants",
+      "Indegeneous system of medicine including homeopathy",
+      "All of the above",
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `Under which article of the Constitution of India is the Railway Budget presented?`,
+  options: [
+      "Article 112",
+      "Article 113",
+      "Article 114",
+      "Article 115",
+  ],
+  correct: 0,
+  explanation: "Article 112(1)",
+},
+{
+  question: `Which of the following is NOT an internal source of funding for sanctioning various projects of Indian Railways?`,
+  options: [
+      "Capital Fund",
+      "Development Fund",
+      "Depreciation Reserve Fund",
+      "Extra Budgetary Resources (Institutional financing)",
+  ],
+  correct: 3,
+  explanation: "Extra Budgetary Resources (Institutional financing)",
+},
+{
+  question: `Railway budget was merged with the Union Budget in the year ________`,
+  options: [
+      "2015-2016",
+      "2016-2017",
+      "2017-2018",
+      "2018-2019",
+  ],
+  correct: 2,
+  explanation: `2017-2018.
+  1. Capital at charge since inception stands extinguished. Hence no dividend needs to be paid.
+  2. At the same time, no subsidies are available to Indian Railways from Union Government.
+  3. Interest on Capital is however worked out just like Dividends, but no amount needs to be paid.
+  4. August Review Estimates are dispensed. 
+  5. At present only two budgetary reviews.
+  6. RE/BE – Revised Estimates for the Current Year & Budget estimates for the Next year (due in September) 
+  7. FME – Final Modification Estimates (due in January /February).
+  8. In a NITI Aayog document titled “Dispensing with the Rail Budget” by Bibek Debroy & Kishore Desai – suggested merger.
+  9. There is no constitutional or legal requirement for separate Railway Budget (from 1924 to 2017-18). 
+  10. However the Union Budget is a Constitutional requirement.
+  11. Single Demand Number 85 for 2026-27 (all 16 erstwhile Demands are subsumed into Single Demand)
+  12. Erstwhile Demands 03 to 14 – renamed as SMH – Sub Major Heads 01 to 12 under Major Head 3002 – IR Working Expenses – Commercial Lines`,
+},
+{
+  question: `Cut Motions are how many types?`,
+  options: [
+      "2",
+      "3",
+      "4",
+      "5"
+  ],
+  correct: 1,
+  explanation: `3.
+  Cut motions are of 3 types:
+  1. Disapproval Policy Cut
+  2. Economic Cut
+  3. Token Cut`,
+},
+{
+  question: 'The dividend payable by Indian Railways after the merger of Railway Budget with General Budget is ______',
+  options: ['2% of capital at charge of IR', '1% of capital at charge of IR', 'A notional amount of 100 crores rupees every year', 'It is wiped off'],
+  correct: 3,
+  explanation: 'It is wiped off is the correct answer.',
+},
   
 ],
 }

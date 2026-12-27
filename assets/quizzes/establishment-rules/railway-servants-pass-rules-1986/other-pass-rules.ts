@@ -103,5 +103,71 @@ export const otherPassRules = {
         correct: 2,
         explanation: 'Bronze, Silver, Gold is the type of metal pass.',
     },
+    {
+      question: `How many types of passes are there in Indian Railways?`,
+      options: [
+          "3",
+          "4",
+          "5",
+          "6",
+      ],
+      correct: 0,
+      explanation: `3 (Metal pass, Card pass, and Cheque pass)`,
+  },
+  {
+    question: `Total number of Schedules in the Railway servants (Pass) Rules 1986 are _______`,
+    options: [
+        "5",
+        "6",
+        "7",
+        "8"
+    ],
+    correct: 2,
+    explanation: `7`,
+},
+{
+    question: `Total number of Annexures in the Railway servants (Pass) Rules 1986 are _______`,
+    options: [
+        "3",
+        "4",
+        "5",
+        "6",
+    ],
+    correct: 0,
+    explanation: `3`,
+},
+{
+  question: `Advance pass- One set of Pass/PTO/PRCP/WCP for the journey commencing in the next year i.e on or after 1st January can be issued _______ months in advance debiting in next year account.`,
+  options: [
+      "2",
+      "3",
+      "4",
+      "5",
+  ],
+  correct: 2,
+  explanation: `4`,
+},
+{
+  question: `A person shall not be considered as dependent relative in pass rules if the income from all sources exceeds _______ of pay per month of the Railway servant.`,
+  options: [
+      "10%",
+      "15%",
+      "20%",
+      "25%"
+  ],
+  correct: 1,
+  explanation: "15%",
+},
+{
+  question: `In the context of Pass Rules, Direct route in comparison with Quick route with _________ % difference is allowed.`,
+  options: [
+      "5",
+      "10",
+      "15",
+      "20",
+  ],
+  correct: 2,
+  explanation: `15`,
+},
 ],
 }

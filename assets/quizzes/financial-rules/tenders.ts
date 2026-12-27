@@ -671,6 +671,477 @@ export const tenders = {
     correct: 1,
     explanation: 'To keep tender offer open till such date as specified in tender is the purpose of taking "Bid Security" in tenders.',
 },
+{
+  question: `Two pocket system of open tendering is mandatory for works costing equal or more than _______`,
+  options: [
+      "10 crore",
+      "20 crore",
+      "30 crore",
+      "40 crore"
+  ],
+  correct: 0,
+  explanation: "10 crore",
+},
+{
+  question: `_________ can be awarded in special situations, such as accidents, breaches involving dislocation of traffic, works of specialist nature to be personally approved by GM with the concurrence of Finance.`,
+  options: [
+      "Limited tenders",
+      "Open tenders",
+      "Approved tenders",
+      "Single tenders"
+  ],
+  correct: 3,
+  explanation: "Single tenders",
+},
+{
+  question: `What is the criteria for technical eligibility of works tenders having a value of more than 50 lakhs?`,
+  options: [
+      "Successful completion of at least one similar nature of work consting not less than 60% of the advertised tender value during last 7 years",
+      "Successful completion of at least two similar nature of work consting not less than 40% of the advertised tender value during last 7 years",
+      "Successful completion of at least three similar nature of work consting not less than 30% of the advertised tender value during last 7 years",
+      "Any one of the above"
+  ],
+  correct: 3,
+  explanation: "Any one of the above",
+},
+{
+  question: `For open tenders upto 1 crore, the notice period can be reduced to _______ days with Finance concurrence`,
+  options: [
+      "7",
+      "14",
+      "21",
+      "28",
+  ],
+  correct: 1,
+  explanation: "14",
+},
+{
+  question: `What restriction is placed on the constitution of Tender committees regarding the accepting authority?`,
+  options: [
+      "The officer recommending acceptance cannot also be the accepting authority",
+      "The accepting authority must always be the GM",
+      "The accepting authority must be a member of the tender committee",
+      "The committee must only contain officers from the Stores Department"
+  ],
+  correct: 0,
+  explanation: "The officer recommending acceptance cannot also be the accepting authority",
+},
+{
+  question: `No eligibility criteria is required for works tenders having advertised value upto ________`,
+  options: [
+      "30 lakhs",
+      "40 lakhs",
+      "50 lakhs",
+      "60 lakhs",
+  ],
+  correct: 2,
+  explanation: "50 lakhs",
+},
+{
+  question: `In works contracts, the tenerers are required to submit ________ along with thier tender`,
+  options: [
+      "Performance Guarantee",
+      "Bid security (Earnest Money)",
+      "Security Deposit",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: "Bid security (Earnest Money)",
+},
+{
+  question: "Two packet tendering system is adopted in case of _______",
+  options: [
+      "Single tender",
+      "Open tender",
+      "Limited tender",
+      "All of the above"
+  ],
+  correct: 1,
+  explanation: "Open tender",
+},
+{
+  question: `What is provided in a tender to insulate both Railways and the tenderer from the effects of inflation?`,
+  options: [
+      "Rate variation clause",
+      "Price variation clause",
+      "Cost variation clause",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: "Price variation clause",
+},
+{
+  question: `Price Variation Clause (PVC) shall be applicable only in tender having advertised value _______`,
+  options: [
+      "Above 2 crores",
+      "Above 3 crores",
+      "Above 4 crores",
+      "Above 5 crores",
+      "",
+  ],
+  correct: 0,
+  explanation: "Above 2 crores",
+},
+{
+  question: `In a work tender, if an offer is received without EMD within stipulated time period, how it should be dealt?`,
+  options: [
+      "EMD can be asked for submission at a later date",
+      "EMD can be deducted from the bills",
+      "Offer to be summarily ejected",
+      "Tender committee can decide to accept or reject"
+  ],
+  correct: 2,
+  explanation: "Offer to be summarily ejected",
+},
+{
+  question: `Two packet single state system of tendering shall be followed for works tenders valued above ________`,
+  options: [
+      "10 crores rupees",
+      "15 crores rupees",
+      "20 crores rupees",
+      "25 crores rupees"
+  ],
+  correct: 0,
+  explanation: "10 crores rupees",
+},
+{
+  question: `The minimum notice period shall be reckoned from ________`,
+  options: [
+      "Date of publication of tender in e-tendering website",
+      "Date of publication of tender in newspaper",
+      "Date mentioned in the tender document",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "Date of publication of tender in e-tendering website",
+},
+{
+  question: `The accepting authority of a Tender committee recommendations should be ________`,
+  options: [
+      "One level above the Tender committee",
+      "Two levels above the Tender committee",
+      "Head of the Department",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "One level above the Tender committee",
+},
+{
+  question: `Under what condition is direct acceptance of a tender upto 50 lakh rupees not allowed?`,
+  options: [
+      "When the tender is invited through e-tendering system",
+      "When the tender notice period less than 21 days",
+      "When the contractor is on the approved list",
+      "When the officer is in the Selection Grade"
+  ],
+  correct: 1,
+  explanation: "When the tender notice period less than 21 days",
+},
+{
+  question: `No eligibility criteria is required for works tenders having advertised value upto _______.`,
+  options: [
+      "30 lakhs",
+      "50 lakhs",
+      "70 lakhs",
+      "100 lakhs"
+  ],
+  correct: 1,
+  explanation: "50 lakhs",
+},
+{
+  question: `Pre-vetting of Tender schedule is necessary for _______`,
+  options: [
+      "Works where Detailed Estimate is not prepared",
+      "Works of urgent nature",
+      "PB items",
+      "All of the above"
+  ],
+  correct: 0,
+  explanation: "Works where Detailed Estimate is not prepared",
+},
+{
+  question: `In a work tender, if an offer is received without EMD within stipulated time period, how it should be dealt?`,
+  options: [
+      "EMD can be asked for submission at a later date",
+      "EMD can be deducted from the bills",
+      "Offer to be summarily rejected",
+      "Tender committee can decide to accept or reject the offer"
+  ],
+  correct: 2,
+  explanation: "Offer to be summarily rejected",
+},
+{
+  question: `Tender Committee and Accepting Authority for single tenders should be ______`,
+  options: [
+      "Same level committee as per open tenders",
+      "One step above normal tenders",
+      "Two step above normal tenders",
+      "Level to be decided by GM"
+  ],
+  correct: 1,
+  explanation: "One step above normal tenders",
+},
+{
+  question: `Which of the following is correct about Tenders?`,
+  options: [
+      "For tenders valued more than 2 crore rupees invited through e-tendering, the tender notice period can be reduced upto 14 days in consultation with associate finance.",
+      "For tenders valued upto and including 2 crore rupees, invited through e-tendering, the tender notice period can be reduced upto 14 days in consultation with associate finance.",
+      "The minimum tender notice period shall be reckoned from the date the tender is published in the newspaper",
+      "The tender validity period shall be kept three times the tender notice period"
+  ],
+  correct: 3,
+  explanation: "The tender validity period shall be kept three times the tender notice period",
+},
+{
+  question: `In case of tenders of advertised value more than 50 crores.`,
+  options: [
+      "Pre-bid conference need not be conducted",
+      "Pre-bid conference may be conducted in case it is mentioned in the tender notice",
+      "Pr-bid conference shall be conducted",
+      "None of the above"
+  ],
+  correct: 2,
+  explanation: "Pr-bid conference shall be conducted",
+},
+{
+  question: `Price Variation Clause (PVC) shall be applicable only in tender having advertised value ________`,
+  options: [
+      "Above 2 crores rupees",
+      "Above 5 crores rupees",
+      "Above 10 crores rupees",
+      "Above 15 crores rupees",
+  ],
+  correct: 0,
+  explanation: "Above 2 crores rupees",
+},
+{
+  question: `The Zonal railways can go in for an EPC tender for works of _______`,
+  options: [
+      "20 crore rupees",
+      "50 crore rupees",
+      "100 crore rupees",
+      "Any value",
+  ],
+  correct: 3,
+  explanation: "Any value",
+},
+{
+  question: `Works Tenders un-accompanied by the requisite earnest money should be ________`,
+  options: [
+      "Considered by the tender committee",
+      "Given extension of time for submitting EMD by the executive officer",
+      "Summarily rejected by the tender committee",
+      "None of the above",
+  ],
+  correct: 2,
+  explanation: "Summarily rejected by the tender committee",
+},
+{
+  question: `Can tender notice period of 21 days be reduced in exceptional circumstances?`,
+  options: [
+      "Yes, by the executive authority directly",
+      "No",
+      "Yes, by executive authority in consultation with PFA",
+      "Yes, by associate finance directly",
+  ],
+  correct: 2,
+  explanation: "Yes, by executive authority in consultation with PFA",
+},
+{
+  question: `No eligibility criteria required for works tenders having advertised value upto _______ lakh rupees?`,
+  options: [
+      "20 lakh",
+      "30 lakh",
+      "40 lakh",
+      "50 lakh",
+  ],
+  correct: 3,
+  explanation: "50 lakh",
+},
+{
+  question: `Two packet tendering system is adopted in case of?`,
+  options: [
+      "Single tender",
+      "Open tender",
+      "Limited tender",
+      "Special limited tender",
+  ],
+  correct: 1,
+  explanation: "Open tender",
+},
+{
+  question: `Generally in Indian Railways, which authority is assigned the task of publishing tender notice in newspapers?`,
+  options: ['CTPM', 'CFTM', 'CPO', 'CPRO'],
+  correct: 3,
+  explanation: `The correct answer is CPRO.`,
+},
+{
+  question: `Powers to dispense with tenders and accept quotation for works valuing 10 laksh rupees rest with _______`,
+  options: [
+      "GM",
+      "DRM",
+      "JAG",
+      "PHOD"
+  ],
+  correct: 3,
+  explanation: "PHOD",
+},
+{
+  question : 'For inviting limited tenders, there should be an approved list of at least ________',
+  options : [
+      '10',
+      '15',
+      '20',
+      '25'
+  ],
+  correct: 0,
+  explanation: '10 is the correct answer.',
+},
+{
+  question: `For works e-tender of value more than 5 crore rupees, (or as modified from time to time), Tender committee shall have ________`,
+  options: [
+      "2 members",
+      "3 members",
+      "4 members",
+      "5 members"
+  ],
+  correct: 1,
+  explanation: "3 members",
+},
+{
+  question: `For works e-tenders valued betweeen 50 lakhs ruppes and 5 crores rupees, how many members should the Tender Committee have?`,
+  options: [
+      "1 member",
+      "2 members",
+      "3 members",
+      "4 members",
+      
+  ],
+  correct: 1,
+  explanation: "2 members",
+},
+{
+  question: `Special limited tenders can be invited for specialized works from minimum ______ agencies.`,
+  options: [
+      "3 and above",
+      "4 and above",
+      "5 and above",
+      "6 and above",
+  ],
+  correct: 1,
+  explanation: "4 and above",
+},
+{
+  question: `For inviting limited tenders, there should be an approved list of at least _______ agencies.`,
+  options: [
+      "10",
+      "15",
+      "20",
+      "25",
+  ],
+  correct: 0,
+  explanation: "10",
+},
+{
+  question: `To technically qualify the tendered should have completed or substantially completed atleast one work of the value ________ of the advertised value of the work`,
+  options: [
+      "30%",
+      "40%",
+      "50%",
+      "60%",
+  ],
+  correct: 3,
+  explanation: "60%",
+},
+{
+  question: `Limited tenders are issued with a Notice period of ______ days for procurement of material by stores department?`,
+  options: [
+      "7",
+      "15",
+      "45",
+      "None of the above"
+  ],
+  correct: 3,
+  explanation: "None of the above",
+},
+{
+  question: `As technical qualification, the tenderer must have successfully completed the prescribed categories of works during _______`,
+  options: [
+      "Last 3 years",
+      "Last 5 years",
+      "Last 7 years",
+      "Last 10 years",
+  ],
+  correct: 2,
+  explanation: "Last 7 years",
+},
+{
+  question: `If a tender notice period is set at 21 days, what is the required tender validity period?`,
+  options: [
+      "21 days",
+      "42 days",
+      "63 days",
+      "84 days"
+  ],
+  correct: 2,
+  explanation: `"63 days.".
+  While 90 days is a common standard in some contracts, the specific rule in section 605(4) is based on a multiplier of the notice period. The multiplier is 3, so 21 days x 3 = 63 days.`,
+},
+{
+  question: `As technical qualification, the tenderer must have successfully completed or substantially completed the prescribed categories of works during the last _______ years.`,
+  options: [
+      "3",
+      "5",
+      "7",
+      "10",
+  ],
+  correct: 2,
+  explanation: "7",
+},
+{
+  question: `Minimum notice period for inviting Limited/Special tenders is _______ days.`,
+  options: [
+      "14",
+      "21",
+      "28",
+      "30"
+  ],
+  correct: 0,
+  explanation: "14 days",
+},
+{
+  question: `Minimum notice period of 21 days for open tenders valuing 2 crore rupees can be changed with Finance concurrence to _______`,
+  options: [
+      "28 days",
+      "14 days",
+      "10 days",
+      "7 days"
+  ],
+  correct: 1,
+  explanation: "14 days",
+},
+{
+  question: `For advertised tenders, the notice period for large value works shall not be less than ________ days`,
+  options: [
+      "14 days",
+      "21 days",
+      "28 days",
+      "35 days"
+  ],
+  correct: 1,
+  explanation: "21 days",
+},
+{
+  question: `As technical qualification, the tenderer must have successfully completed or substantially completed the prescribed categories of works during _______`,
+  options: [
+      "last 3 years",
+      "last 5 years",
+      "last 7 years",
+      "last 10 years",
+  ],
+  correct: 2,
+  explanation: "last 7 years",
+},
   
 ],
 }

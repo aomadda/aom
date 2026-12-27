@@ -320,6 +320,61 @@ export const primaryUnits = {
         correct: 1,
         explanation: 'PU 32 is the programme under which the Payments to contractors for the works done under maintenance are charged to.',
     },
+    {
+      question: `Primary Unit of expenditure 32 is _______`,
+      options: [
+          "Transfer of debit/credit from other units",
+          "Cost of materials direct purchase",
+          "Contractual payments",
+          "Cost of materials from stock"
+      ],
+      correct: 2,
+      explanation: "Contractual payments",
+  },
+  {
+    question: `Payments to contractors for the works done under maintenance are charged to ________`,
+    options: [
+        "PU 30",
+        "PU 31",
+        "PU 32",
+        "PU 33"
+    ],
+    correct: 2,
+    explanation: "PU 32",
+},
+{
+  question: `Payments to contractors for the works done under maintenance are charged to ______`,
+  options: [
+      "PU 28",
+      "PU 32",
+      "PU 34",
+      "PU 36",
+  ],
+  correct: 1,
+  explanation: "PU 32",
+},
+{
+  question: `Reimbursement of medical expenses are now booked to which revenue Primary Unit?`,
+  options: [
+      "26",
+      "28",
+      "98",
+      "99"
+  ],
+  correct: 0,
+  explanation: "26",
+},
+{
+  question: `Primary Unit of allocation denotes _______`,
+  options: [
+      "Nature of expenditure",
+      "Object of expenditure",
+      "Authority who has incurred the expenditure",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: "Object of expenditure",
+},
       ]
       
 }

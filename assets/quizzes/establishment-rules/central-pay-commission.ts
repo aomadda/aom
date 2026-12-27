@@ -77,5 +77,73 @@ export const centralPayCommission = {
   correct: 3,
   explanation: '75,000/- is the correct answer.',
 },
+{
+  question: `(A) Currently, the rate of Travelling Allowance of Railway staff in 7th CPC pay levels 9-11 is 900/- per day.
+  (B) The lowest rate of TA admissible to junior most Railway staff is 500/- per day.`,
+  options: [
+      "Only A is correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 2,
+  explanation: "Both A and B are correct",
+},
+{
+  question: `(A) As per the Old pension scheme, the minimum monthly pension payable (under 7th CPC) is 9,000/-.
+  (B) The amount of pension shall not be less than 50% of the last month's pay at the time of retirement or the average of last 10 months pay at the time of retirement- whichever is higher.`,
+  options: [
+      "Only A is correct",
+      "Only B is correct",
+      "Both A and B are correct",
+      "Both A and B are incorrect",
+  ],
+  correct: 2,
+  explanation: "Both A and B are correct",
+},
+{
+  question: `When was 1st July mentioned as the Uniform date of annual increment of wages of Railway Employees?`,
+  options: [
+      "After 4th CPC",
+      "After 5th CPC",
+      "After 6th CPC",
+      "After 7th CPC",
+  ],
+  correct: 2,
+  explanation: "After 6th CPC",
+},
+{
+  question: `What is the maximum Family Pension granted by 7th CPC for a Railway Servant?`,
+  options: [
+      "60,000/-",
+      "65,000/-",
+      "70,000/-",
+      "75,000/-",
+  ],
+  correct: 3,
+  explanation: `75,000/-`,
+},
+{
+  question: `Who is the competent to grant upper age relaxation in making appointments on compassionate grounds to a candidate under consideration for offer a post in level-6 of 7th CPC Pay Matrix?`,
+  options: [
+      "DRM",
+      "GM",
+      "PCPO",
+      "Railway Board"
+  ],
+  correct: 1,
+  explanation: `GM`,
+},
+{
+  question: `As per the 7th CPC, how many pay levels are there i the Pay Matrix?`,
+  options: [
+      "16",
+      "17",
+      "18",
+      "19",
+  ],
+  correct: 2,
+  explanation: "18",
+},
 ],
 }

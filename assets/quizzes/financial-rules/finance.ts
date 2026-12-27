@@ -629,6 +629,293 @@ export const finance = {
   correct: 2,
   explanation: "VED analysis",
 },
+{
+  question: `Which of the following is granted by the competent authority after a thorough examination of its necessity, utility and financial prospects?`,
+  options: [
+      "Finance concurrence",
+      "Administrative approval",
+      "Justification letter",
+      "Briefing report"
+  ],
+  correct: 1,
+  explanation: "Administrative approval",
+},
+{
+  question: `What should an Abstract estimate contain?`,
+  options: [
+      "A brief report and justification for the work",
+      "Specification and scope of work",
+      "The requirement of funds",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `Re-appropriation is allowed in which of the following cases?`,
+  options: [
+      "Revenue to Capital vice versa",
+      "Among sources of finance",
+      "One sub-head to another sub-head within the Demand",
+      "Voted to charged or vice versa"
+  ],
+  correct: 2,
+  explanation: "One sub-head to another sub-head within the Demand",
+},
+{
+  question: `What is the upper ceiling limit per annum fixed by Railway Board for the GMs of Production Units to sanction the expenditure towards deputation of Railway employees for training courses, seminars, and symposia in recognized non-railway institutions?`,
+  options: [
+      "40 lakhs",
+      "50 lakhs",
+      "60 lakhs",
+      "70 lakhs",
+  ],
+  correct: 0,
+  explanation: "40 lakhs",
+},
+{
+  question: `The Depreciation Reserve Fund (DRF) is primarily financed through which source?`,
+  options: [
+      "Loans from the General Revenues",
+      "A direct charge on Railway working expenses",
+      "Proceeds from the sale of scrap and released materials",
+      "Appropriations from the Revenue surplus"
+  ],
+  correct: 1,
+  explanation: "A direct charge on Railway working expenses",
+},
+{
+  question: `Where is the Expenditure on renewals and replacements financed from on Indian Railways?`,
+  options: [
+      "DF",
+      "DRF",
+      "Capital",
+      "Revenue"
+  ],
+  correct: 1,
+  explanation: "DRF",
+},
+{
+  question: "The revenue working expenses of the Railways are classified under 13 sub-major heads with a separate Abstract for each sub-major head. The 'Abstract J' indicates the _______",
+  options: [
+      "General superintendence and services",
+      "Staff welfare and Amenities",
+      "PF, Pension and other retirement benefits",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: "Staff welfare and Amenities",
+},
+{
+  question: `Explanation: Expenses booked under final heads, excluding appropriation to Depreciation Reserve Fund, and Pension Fund (Payments on account of accident compensation and pensionary payments also be excluded). Which of the following Glossary matches correctly with the above statement?`,
+  options: [
+      "Gross Revenue",
+      "Gross receipts",
+      "Ordinary working expenses",
+      "None of the above"
+  ],
+  correct: 2,
+  explanation: "Ordinary working expenses",
+},
+{
+  question: `Which of the following is NOT correct about Charged Expenditure?`,
+  options: [
+      "The salary, allowances and pension payable to or in respect of the CAG",
+      "Any sums required to satisfy any judgement, decree or award of any court or awards by Arbitrators where made into rule of court",
+      "Any other expenditure declared by the Constitution or Parliament by law to be so charged",
+      "The estimates of expenditure charged upon the Consolidated Fund of India shall be submitted to the vote of Parliament"
+  ],
+  correct: 3,
+  explanation: "The estimates of expenditure charged upon the Consolidated Fund of India shall be submitted to the vote of Parliament",
+},
+{
+  question: `A system of accounting and/or reporting which, as a primary feature excludes fixed costs from cost of sales, all such costs being grouped as period costs with fixed costs of administration and sales. This has the effect of providing a balance called gross margin, after deducting variable costs from sales. This margin is unaffected by production rate, which influences gross profit under conventional (absorption) costing. The above mentioned definition refers to _______`,
+  options: [
+      "Direct costing",
+      "Return on Capital",
+      "Wagon Turn Round",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "Direct costing",
+},
+{
+  question: `Which of the following statement is NOT a Standard of Financial Proprietary?`,
+  options: [
+      "Expenditure should not prima facie be more than occation demands",
+      "No authority should exercise its power of sanctioning expenditure to pass an order which will be to its own advantage",
+      "Every Government servant should exercise the same vigilance in respective of expenditure incurred from public money as a person of ordinary prudence would exercise in respect of the expenditure of his own money",
+      "Personal money should not be spent on official purposes"
+  ],
+  correct: 3,
+  explanation: "Personal money should not be spent on official purposes",
+},
+{
+  question: `Which of the following statement is correct in relation to GFR?`,
+  options: [
+      "GFR stands for General Financial Rules",
+      "Vote on account is an interim permission to spend money when an appropriation bill is taking time pass through Parliament",
+      "Every authority who can impose a fine, shall ensure that is is realized and deposited with the government",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `The control over expenditure on Indian Railways is exercised through _______`,
+  options: [
+      "Preparation in advance of estimates of the expenditure",
+      "Allotment of funds through budget grants based on estimates",
+      "Continuous and concurrent review of the expenditure",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `As per Indian Railways Code for Engineering department, which of the following works is generally carried out with non-railway sources of funds?`,
+  options: [
+      "Deposit work",
+      "Down payment work",
+      "Zonal contracts",
+      "Railway contracts"
+  ],
+  correct: 0,
+  explanation: "Deposit work",
+},
+{
+  question: `The study of proposals for new marshalling yards, major yards, goods terminals, transit yards, with an objective of removing bottlenecks in movement of increased traffic is known as ______`,
+  options: [
+      "Machine and Plant works",
+      "Line capacity works",
+      "Development works",
+      "Maintenance works"
+  ],
+  correct: 1,
+  explanation: "Line capacity works",
+},
+{
+  question: `For incurring expenditure on which of the following work, financial justification need to be given?`,
+  options: [
+      "Works on consideration of safety",
+      "Works on new lines",
+      "Customer amenity works",
+      "Labour welfare works"
+  ],
+  correct: 1,
+  explanation: "Works on new lines",
+},
+{
+  question: `As an exception to Para 201 of Indian Railway Financial Code (IRFC), Volume I, in which of the following cases, no Financial Jstification need be given except that the expenditure incurred should be economcial as possible?`,
+  options: [
+      "When the expenditure incurred is on a statutory obligation",
+      "When the expenditure is unavoidable on considerations of safety",
+      "When the expenditure is incurred on Passenger amenity works",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `The Final modification statement of the current financial year shall indicate the ________`,
+  options: [
+      "Additional funds required",
+      "Surrender of allotted funds",
+      "Additional allotments required and surrender of allotted funds",
+      "None of the above",
+  ],
+  correct: 2,
+  explanation: "Additional allotments required and surrender of allotted funds",
+},
+{
+  question: `According to General Financial Rules, what does "Re-appropriation" mean?`,
+  options: [
+      "Transfer of funds from one sanctioned work to any other sanctioned work",
+      "Transfer of funds from one primary unit of appropriation to another such unit",
+      "Transfer of funds from one plan head to another such plan head",
+      "None of the above",
+  ],
+  correct: 1,
+  explanation: "Transfer of funds from one primary unit of appropriation to another such unit",
+},
+{
+  question: `General Financial Rules (GFR) are framed by _______`,
+  options: [
+      "Ministry of Finance",
+      "Ministry of Railways",
+      "Ministry of Commerce and Industry",
+      "NITI Aayog",
+  ],
+  correct: 0,
+  explanation: "Ministry of Finance",
+},
+{
+  question: `One of the most commonly used parameter to examine the financial viability of any proposed Railway project is _______`,
+  options: [
+      "Expected Profit",
+      "Expetected Return",
+      "Rate of Return",
+      "Rate of Profit",
+  ],
+  correct: 2,
+  explanation: "Rate of Return",
+},
+{
+  question: `Where is the Expenditure on renewals and replacements financed from on Indian Railways?`,
+  options: [
+      "Capital",
+      "Development Fund",
+      "Depreciation Reserve Fund",
+      "Revenue",
+  ],
+  correct: 2,
+  explanation: "Depreciation Reserve Fund",
+},
+{
+  question: `What is not a source of funding for IR to finance its capital expenditure
+projects?`,
+  options: [
+      "Extra Budgetary Resources",
+      "Gross Budgetary Support",
+      "Internal resources of Indian Railways",
+      "Raising bonds and debentures from the stock market",
+  ],
+  correct: 3,
+  explanation: "Raising bonds and debentures from the stock market",
+},
+{
+  question: `Each Investment Proposal under Preliminary Works Programme (PWP) is prepared and sent to Railway Board ________`,
+  options: [
+      "With detailed plan showing the scheduling of the project",
+      "Based on the firm data on quantity and rates at current price levels",
+      "With the concurrence of PFA",
+      "All of the above",
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `The financia upgradation extended to Doctors is called _______`,
+  options: [
+      "ACP",
+      "MACP",
+      "CAS",
+      "DACP"
+  ],
+  correct: 3,
+  explanation: `DACP`,
+},
+{
+  question: "Minimum notice period for inviting open tenders upto 2 crores with the occurrence of Associate Finance can be reduced to _______",
+  options: [
+      "10 days",
+      "14 days",
+      "21 days",
+      "30 days"
+  ],
+  correct: 1,
+  explanation: "14 days",
+},
   
 ],
 }

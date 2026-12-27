@@ -4,11 +4,9 @@ const CHAPTER_CATEGORIES = new Set([
   'commercial-department',
   'disaster-management',
   'general-subsidiary-rules',
+  'indian-railways-operating-manual',
   'operating-department',
-  'operating-manual',
   'railway-current-affairs-2026',
-  'railway-gk',
-  'railway-statistics',
   'rajabhasha',
 ])
 
@@ -36,6 +34,18 @@ export function quizIdentityFromHref(href: string): QuizIdentity | null {
 
   if (parts[1] === 'railway-it-applications' && parts.length === 2) {
     return { categoryId: 'railway-it-applications', quizId: 'railway-it-applications' }
+  }
+
+  if (parts[1] === 'model-schedule-of-powers' && parts.length === 2) {
+    return { categoryId: 'model-schedule-of-powers', quizId: 'model-schedule-of-powers' }
+  }
+
+  if (parts[1] === 'railway-statistics' && parts.length === 2) {
+    return { categoryId: 'railway-statistics', quizId: 'railway-statistics' }
+  }
+
+  if (parts[1] === 'railway-gk' && parts.length === 2) {
+    return { categoryId: 'railway-gk', quizId: 'railway-gk' }
   }
 
   if (parts[1] === 'aom-special' && parts.length === 3) {

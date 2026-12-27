@@ -14,12 +14,7 @@ export const yearsWise = {
     correct: 3,
     explanation: "1968 is the correct answer. Reference: Preface to General Rules",
   },
-  {
-    question: 'What is the periodicity (in years) of the first POH of BCN/BCNA wagons?',
-    options: ['3', '4', '5', '6'],
-    correct: 3,
-    explanation: '6 years is the periodicity of the first POH of BCN/BCNA wagons.',
-},
+ 
 {
   question: '"Mission 3000 MT" recommends various measures to cater to loading of 3000 MT by which year?',
   options: ['2027', '2028', '2029', '2030'],
@@ -85,6 +80,138 @@ export const yearsWise = {
   options: ['2018', '2019', '2020', '2021'],
   correct: 1,
   explanation: '2019 is the year when Project Monitoring Group (PMG) was merged with Department for Promotion of Industry and Internal Trade (DPIIT).',
+},
+{
+  question: `The Government contribution towards NPS was increased from 10% to 14% w.e.f _________`,
+  options: [
+      "April 2017",
+      "April 2018",
+      "April 2019",
+      "April 2020",
+  ],
+  correct: 2,
+  explanation: "April 2019",
+},
+{
+  question: "When was New Pension Scheme introduced?",
+  options: [
+      "2003",
+      "2004",
+      "2005",
+      "2006"
+  ],
+  correct: 1,
+  explanation: "2004",
+},
+{
+  question: `When was the UMID card scheme introduced on Indian Railways?`,
+  options: [
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+  ],
+  correct: 0,
+  explanation: "2009",
+},
+{
+  question: `When did the Employee Provident Fund and miscellaneous Provisions Act, come into force?`,
+  options: [
+      "4th March 1952",
+      "1st July 1952",
+      "1st January 1953",
+      "1st July 1953",
+  ],
+  correct: 0,
+  explanation: "4th March 1952",
+},
+{
+  question: `In which year the Railway service commissions were renamed as Railway Recruitment Board?`,
+  options: [
+      "1985",
+      "1986",
+      "1987",
+      "1988",
+  ],
+  correct: 0,
+  explanation: "1985",
+},
+{
+  question: `In which year RRBs came under the control of RRCB?`,
+  options: [
+      "1995",
+      "1996",
+      "1997",
+      "1998",
+  ],
+  correct: 3,
+  explanation: "1998",
+},
+{
+  question: `When did Rights of Persons with Disabilities Act come into force?`,
+  options: [
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+  ],
+  correct: 2,
+  explanation: "2016",
+},
+{
+  question: `Umbrella Works (Any new work can be proposed as umbrella works only) - concept introduced in which year?`,
+  options: [
+      "2016-2017",
+      "2017-2018",
+      "2018-2019",
+      "2019-2020",
+  ],
+  correct: 2,
+  explanation: "2018-2019",
+},
+{
+  question: `After independence, the first RCC was constituted in ______, since then, each Lok Sabha has been having a RCC`,
+  options: [
+      "1947",
+      "1948",
+      "1949",
+      "1950"
+  ],
+  correct: 2,
+  explanation: "1949",
+},
+{
+  question: `The present rate of fixed medical allowance for retired railway pensioners/family pensioners was enhanced from which year?`,
+  options: [
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+  ],
+  correct: 3,
+  explanation: "2017",
+},
+{
+  question: `Linkage of full pension with 33 years qualifying service is despensed with, now pension is paid 50% of last basic pay or average emoluments whichever is beneficial with effect from _______`,
+  options: [
+      "01.01.2005",
+      "01.01.2006",
+      "01.01.2007",
+      "01.01.2008",
+  ],
+  correct: 1,
+  explanation: "01.01.2006",
+},
+{
+  question: `Family pension introduced with effect from _______`,
+  options: [
+      "01.01.1964",
+      "01.01.1965",
+      "01.01.1966",
+      "01.01.1967",
+  ],
+  correct: 0,
+  explanation: `01.01.1964`,
 },
   
   {

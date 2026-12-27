@@ -116,5 +116,132 @@ export const leaveAveragePay = {
         correct: 0,
         explanation: 'The unavailed period of joining time admissible to a Railway servant shall be credited to his/her LAP account.',
     },
+    {
+      question: `A Railway employee is due to retire on 31.10.2025. The number of advance LAP to be credited to his account on 01.07.2025 will be _______.`,
+      options: [
+          "7",
+          "10",
+          "12",
+          "15"
+      ],
+      correct: 1,
+      explanation: "10",
+  },
+  {
+    question: `A Railway employee was having 300 LAP in his account on 31.12.2024. He got 12 days LAP sanctioned from 20.01.2025 onwards. After availing this leave, what will be his LAP balance?`,
+    options: [
+        "300",
+        "301",
+        "302",
+        "303",
+    ],
+    correct: 3,
+    explanation: "303",
+},
+{
+  question: `The unavailed period of Joining Time admissible to a Railway servant shall be credited to his/her leave account as _____`,
+  options: [
+      "LAP",
+      "LHAP",
+      "CL",
+      "SCL"
+  ],
+  correct: 0,
+  explanation: "LAP",
+},
+{
+  question: `In Injured On Duty (IOD) cases, what is the entitlement of leave salary of an employee?`,
+  options: [
+      "For the first 30 days as that on LAP and for remaining period as that on LHAP",
+      "For the first 60 days as that on LAP and for remaining period as that on LHAP",
+      "For the first 90 days as that on LAP and for remaining period as that on LHAP",
+      "For the first 120 days as that on LAP and for remaining period as that on LHAP",
+  ],
+  correct: 3,
+  explanation: "For the first 120 days as that on LAP and for remaining period as that on LHAP",
+},
+{
+  question: `A Railway employee was having 300 LAP in his account on 31.12.2024. He got 12 days LAP sanctioned from 20.01.2025 onwards. After availing this leave, what will be his LAP balance?`,
+  options: [
+      "288 LAP",
+      "294 LAP",
+      "303 LAP",
+      "306 LAP",
+  ],
+  correct: 2,
+  explanation: "303 LAP",
+},
+{
+  question: `A Railway employee is due to retire on 31.10.2025. The number of advance LAP to be credited to his account on 01.07.2025 is _______`,
+  options: [
+      "10",
+      "12",
+      "15",
+      "20"
+  ],
+  correct: 0,
+  explanation: "10",
+},
+{
+  question: 'The amount of Leave on Average Pay (LAP) that can be availed in one spell is _______',
+  options: ['120 days', '180 days', '240 days', '360 days'],
+  correct: 1,
+  explanation: '180 days is the amount of Leave on Average Pay (LAP) that can be availed in one spell.',
+},
+{
+  question: "Railway quarters can be retained for a period of _______ on normal rent during LAP not exceeding 120 days",
+  options: [
+      "3 months",
+      "4 months",
+      "5 months",
+      "6 months"
+  ],
+  correct: 1,
+  explanation: "4 months",
+},
+{
+  question: "Maximum Encashment of Leave in entire tenure, how many days leave can be cashed in full service period?",
+  options: [
+      "45 days",
+      "60 days",
+      "75 days",
+      "90 days"
+  ],
+  correct: 1,
+  explanation: "60 days",
+},
+{
+  question: `For encashment of LAP during service by a Railway servant, a balance of minimum _______ of LAP should be available to his credit after deducting the period of encashment of LAP`,
+  options: [
+      "15 days",
+      "30 days",
+      "45 days",
+      "60 days"
+  ],
+  correct: 1,
+  explanation: "30 days",
+},
+{
+  question: `In case of Railway school teachers LAP is credited in advance in two installments of _______ days each on 1st January and 1st July of every year.`,
+  options: [
+      "5 days",
+      "10 days",
+      "15 days",
+      "20 days",
+  ],
+  correct: 0,
+  explanation: "5 days",
+},
+{
+  question: `Maximum encashment of Leave on Average Pay at as single instance is permitted upto ________ days`,
+  options: [
+      "5 days",
+      "10 days",
+      "15 days",
+      "20 days"
+  ],
+  correct: 1,
+  explanation: "10 days",
+},
 ],
 }

@@ -586,5 +586,47 @@ export const gatiShaktiCargoTerminal = {
   correct: 2,
   explanation: `Foodgrains.`,
 },
+{
+  question: `Who is the co-ordinating officer after commissioning of GCT?`,
+  options: ['CFTM', 'DRM', 'Sr.DOM', 'Sr.DCM'],
+  correct: 3,
+  explanation: `Sr.DCM.`,
+},
+{
+  question: `Existing siding may also migrate to GCT policy by the ______`,
+  options: ['Request to CTPM', 'Request to CCM/FM', 'Request to DRM', 'Request to Railway Board'],
+  correct: 2,
+  explanation: `Request to DRM.`,
+},
+{
+  question: `For setting up and/or operation of a Gati Shakti Cargo Terminal (GCT), the nodal officer is ________`,
+  options: ['DRM', 'GM', 'Railway Board', 'PCOM'],
+  correct: 0,
+  explanation: `DRM.`,
+},
+{
+  question: `Under the Gati Shakti Policy, who is the Railway administration?`,
+  options: ['DRM', 'GM', 'PCCM', 'PCOM'],
+  correct: 0,
+  explanation: `DRM.`,
+},
+{
+  question: `GCT fesibility report to DRM may be submitted within ______`,
+  options: ['7 days', '10 days', '15 days', '20 days'],
+  correct: 2,
+  explanation: `15 days.`,
+},
+{
+  question: `The period of agreement for new GCT on non-railway land is ______`,
+  options: ['30 years', '35 years', '45 years', '50 years'],
+  correct: 3,
+  explanation: `50 years.`,
+},
+{
+  question: `If a GCTO disputes charges levied by the Divisional Railway and the DRM rules in favor of the GCTO, within how many days must the exces amount be refunded?`,
+  options: ['15 days', '20 days', '30 days', '45 days'],
+  correct: 0,
+  explanation: `15 days.`,
+},
 ],
 }

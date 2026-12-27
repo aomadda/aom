@@ -330,5 +330,289 @@ export const abbreviations = {
     correct: 0,
     explanation: 'Integrated Payroll & Accounting System is the correct answer.',
 },
+{
+    question: `What is the full form of IRMS?`,
+    options: [
+        "Indian Railways Mechanical Service",
+        "Indian Railways Managerial Service",
+        "Indian Railways Medical Service",
+        "Indian Railways Management Service"
+    ],
+    correct: 3,
+    explanation: "Indian Railways Management Service",
+},
+{
+    question: `What is the full form of LOA as used i the works contract?`,
+    options: [
+        "Letter of Acceptance",
+        "List of Annexures",
+        "Letter of Agreement",
+        "Letter of Approval",
+    ],
+    correct: 0,
+    explanation: "Letter of Acceptance",
+},
+{
+    question: `What is the full form of HMIS on Indian Railways?`,
+    options: [
+        "Health Management Information System",
+        "Hospital Management Information System",
+        "Healthcare Management Information System",
+        "Human Management Information System",
+    ],
+    correct: 1,
+    explanation: "Hospital Management Information System",
+},
+{
+    question: `What is the full form of PRAN ________`,
+    options: [
+        "Permanent Record of Accounts and Number",
+        "Permanent Retirement Account Number",
+        "Permanent Railway Account Number",
+        "Provident Railway Account Number"
+    ],
+    correct: 1,
+    explanation: "Permanent Retirement Account Number",
+},
+{
+    question: `What is the full form of IRIFM?`,
+    options: [
+        "Indian Railway Institution Financial Managers",
+        "Indian Railway Institute of Financial Management",
+        "Indian Railway Institute Fund Management",
+        "None of the above"
+    ],
+    correct: 1,
+    explanation: "Indian Railway Institute of Financial Management",
+},
+{
+    question: `What does QCBS stand for?`,
+    options: [
+        "Quality Control Bureau of Services",
+        "Quality Contract Bid Selection",
+        "Quality and Cost Based Selection",
+        "Quantity Control Bureau of Services"
+    ],
+    correct: 2,
+    explanation: "Quality and Cost Based Selection",
+},
+{
+    question: `What is the full form of IRFC?`,
+    options: [
+        "Indian Railway Finance Corporation",
+        "Indian Railway Funding Corporation",
+        "Indian Railway Finance Company",
+        "Indian Railway Financial Committee"
+    ],
+    correct: 0,
+    explanation: "Indian Railway Finance Corporation",
+},
+{
+    question: `The full form of BOLT is ________`,
+    options: [
+        "Borrow Open Lease Transfer",
+        "Build Operate Lease Transfer",
+        "Buy Own Lease Transfer",
+        "Build Own Lend Terminate"
+    ],
+    correct: 1,
+    explanation: "Build Operate Lease Transfer",
+},
+{
+    question: `What is the full form of PREM?`,
+    options: [
+        "Performance Related Earnings Management",
+        "Participation of Regular Employees in Management",
+        "Participation of Railway Employees in Management",
+        "Participation of Railway Executives in Management"
+    ],
+    correct: 2,
+    explanation: "Participation of Railway Employees in Management",
+}, {
+    question: `What is the full form of PPO?`,
+    options: [
+        "Pay Payment Order",
+        "Public Private Organization",
+        "Pension Payment Order",
+        "Pension Pay Order",
+    ],
+    correct: 2,
+    explanation: "Pension Payment Order",
+},
+{
+    question: `What is the full form of OIRMS?`,
+    options: [
+        "Online Indenting and Recruiting Management System",
+        "Online Information on Railway Manpower System",
+        "Online Information and Recruitment Management System",
+        "Online Integrated Railway Manpower System"
+    ],
+    correct: 0,
+    explanation: "Online Indenting and Recruiting Management System",
+},
+{
+    question: `What is the full form of IRMS?`,
+    options: [
+        "Indian Railway Management System",
+        "Integrated Railway Manpower System",
+        "Integrated Railway Management Scheme",
+        "Integrated Railway Management Service"
+    ],
+    correct: 3,
+    explanation: "Integrated Railway Management Service",
+},{
+    question: `What is the full form of SFC in Indian Railways?`,
+    options: [
+        "Specific Fuel Consumption",
+        "Special Freight Charges",
+        "Super Fast Communication",
+        "System of Freight Coordination"
+    ],
+    correct: 0,
+    explanation: "Specific Fuel Consumption",
+},
+{
+    question: `What is the full form of AIMS in Railways?`,
+    options: [
+        "All India Management Services",
+        "Accounting Information Management System",
+        "Accounting Information Monitoring System",
+        "All India Management System"
+    ],
+    correct: 1,
+    explanation: "Accounting Information Management System",
+},
+{
+    question: `What is the full form of TAMS?`,
+    options: [
+        "Traffic Accounts Modules and System",
+        "Transport Activity Management System",
+        "Traffic Accounts Management System",
+        "Traffic Application Management System"
+    ],
+    correct: 2,
+    explanation: "Traffic Accounts Management System",
+},
+{
+    question: `What is the full form of SPARROW?`,
+    options: [
+        "Smart Performance Appraisal Return Recording Online Window",
+        "Smart Performance Appraisal Record and Recording Online Window",
+        "Smart Performance Appraisal Report Recording Online Window",
+        "Smart Performance Appraisal Report Recording Online Window"
+    ],
+    correct: 2,
+    explanation: "Smart Performance Appraisal Report Recording Online Window",
+},
+{
+    question: `What is the full form of ARPAN?`,
+    options: [
+        "Advanced Railway Pension Access Network",
+        "Advanced Railway Public Announcement Network",
+        "Advanced Railway Public Access Network",
+        "Automated Railway Protection Analog Network"
+    ],
+    correct: 0,
+    explanation: "Advanced Railway Pension Access Network",
+},
+{
+    question: `What is the full form of APAR?`,
+    options: [
+        "Annual Performance Appraisal Report",
+        "Annual Performance Appraisal Review",
+        "Annual Performance Appraisal Rating",
+        "Annual Personal Appraisal Report"
+    ],
+    correct: 0,
+    explanation: "Annual Performance Appraisal Report",
+},
+{
+    question: `What is the full form of OIRMS?`,
+    options: [
+        "Online Integrated Recruitment Management System",
+        "Online Indenting and Recruitment Management System",
+        "Online Information Retrieval Management System",
+        "Online Indents and Railway Manpower System"
+    ],
+    correct: 1,
+    explanation: "Online Indenting and Recruitment Management System",
+},
+{
+    question: `In the context of contracts, what is EPC?`,
+    options: [
+        "Engineering Procurement Construction",
+        "Engineering Project Construction",
+        "Engineering Production Consultancy",
+        "Essential Property Contract",
+    ],
+    correct: 0,
+    explanation: "Engineering Procurement Construction",
+},
+{
+    question: `What is the full form of OIRMS`,
+    options: [
+        "Online Indenting and Recruitment Management System",
+        "Online information on Railway Manpower System",
+        "Online Information and Recruitment Management System",
+        "Online Indents and Railway Manpower System"
+    ],
+    correct: 0,
+    explanation: "Online Indenting and Recruitment Management System",
+},
+{
+    question: `What is the full form of TAMS?`,
+    options: [
+        "Traffic Accouns Modules and Systems",
+        "Transport Activity Management System",
+        "Traffic Accounts Management System",
+        "Traffic Apportionment Management System",
+    ],
+    correct: 2,
+    explanation: "Traffic Accounts Management System",
+},
+{
+    question: `What is the full form of SFC in Indian Railways?`,
+    options: [
+        "Specific Fuel Consumption",
+        "Special Freight Certificate",
+        "Special Freight Commission",
+        "System of Freight Coordination",
+    ],
+    correct: 0,
+    explanation: "Specific Fuel Consumption",
+},
+{
+    question: `NRUCC is stands for ______`,
+    options: [
+        "National Railway Utilities Consultative Council",
+        "National Railway Users Consultative Committee",
+        "National Railways Users Consultative Council",
+        "National Railway Users Consultative Center",
+    ],
+    correct: 2,
+    explanation: "National Railways Users Consultative Council",
+},
+{
+    question: `RCC stands for ______`,
+    options: [
+        "Railway Convention Committee",
+        "Railway Commission Committee",
+        "Railway Consultative Committee",
+        "Railway Consultative Council"
+    ],
+    correct: 0,
+    explanation: "Railway Convention Committee",
+},
+{
+    question: `What is the full form of SPARROW?`,
+    options: [
+        "System for Performance Appraisal, Review and Recording Work",
+        "Smart Performance Appraisal Report Recording Online Window",
+        "Smart Performance Appraisal Recording and Review Online Window",
+        "System for Performance Appraisal, Reporting, Review and Online Window"
+    ],
+    correct: 1,
+    explanation: `Smart Performance Appraisal Report Recording Online Window`,
+},
     ],
 };

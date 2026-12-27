@@ -317,5 +317,128 @@ export const oldPensionSystem = {
   correct: 1,
   explanation: '1/12 per month or 10% of subscriber\'s basic pay is the correct answer.',
 },
+{
+  question: `If a Railway servant is compulsorily retired from service as a penalty may be granted which of the following pension?`,
+  options: [
+      "Copensation pension",
+      "Compulsory retirement pension",
+      "Invalid pension",
+      "None of the above"
+  ],
+  correct: 1,
+  explanation: "Compulsory retirement pension",
+},
+{
+  question: `When a Railway servant, who has retired before attaining the age of compulsory retirement, receives which of the following pension?`,
+  options: [
+      "Copensation pension",
+      "Invalid pension",
+      "Retiring pension",
+      "None of the above"
+  ],
+  correct: 2,
+  explanation: "Retiring pension",
+},
+{
+  question : 'What is the quantum of additional pension/family pension available to the old pensioners/family pensioners, when they cross the age of 85 years to less than 90 years?',
+  options : [
+      '20% of revised basic pension/family pension',
+      '30% of revised basic pension/family pension',
+      '40% of revised basic pension/family pension',
+      '50% of revised basic pension/family pension',
+  ],
+  correct: 1,
+  explanation: '30% of revised basic pension/family pension is the correct answer.',
+},
+{
+  question: `Under the Unified Pension Scheme (UPS), what investment options are available for the individual corpus in any one of the following Life Cycle-based schemes?
+  (a) Conservative Life Cycle Fund with maximum exposure to equity capped at ________ or
+  (b) Moderate Life Cycle Fund with maximum exposure to equity capped at ________`,
+  options: [
+      "25%, 50%",
+      "25%, 75%",
+      "50%, 75%",
+      "50%, 100%"
+  ],
+  correct: 0,
+  explanation: "25%, 50%",
+},
+{
+  question : 'If the age of the Pensioner crosses from 100 years or more, he/she is entitled to how much additional pension?',
+  options : [
+      '85%',
+      '90%',
+      '95%',
+      '100%',
+  ],
+  correct: 3,
+  explanation: '100% is the correct answer.',
+},
+{
+  question: 'Quantum of additional pension payable to the old pensioners of the age more than 100 years is ______ of the normal pension amount.',
+  options: ['50%', '75%', '100%', '125%'],
+  correct: 2,
+  explanation: '100% is the Quantum of additional pension payable to the old pensioners of the age more than 100 years.',
+},
+{
+  question: `What is the quantum of additional Pension/Family pension available to the old pensioners/Family pensioners, when they cross the age of 95 years to less than 100 years?`,
+  options: [
+      "30% of reserved basic pension/family pension",
+      "40% of reserved basic pension/family pension",
+      "50% of reserved basic pension/family pension",
+      "60% of reserved basic pension/family pension"
+  ],
+  correct: 2,
+  explanation: "50% of reserved basic pension/family pension",
+},
+{
+  question: `On expiry of an employee receiving a pension, the family fo the deceased employee shall be entitled to a family pension at a rate of ________ of basic pay`,
+  options: [
+      "20%",
+      "30%",
+      "40%",
+      "50%",
+  ],
+  correct: 1,
+  explanation: "30%",
+},
+{
+  question: `Family pension is _______ % of the last basic pay subject to minimum of 9,000/-`,
+  options: [
+      "30",
+      "40",
+      "50",
+      "60"
+  ],
+  correct: 0,
+  explanation: `30`,
+},
+{
+  question: `What is the percentage of additional pension that is granted to a retired Railway employee who attains the age of 90 years?`,
+  options: [
+      "20% of Basic Pension",
+      "30% of Basic Pension",
+      "40% of Basic Pension",
+      "50% of Basic Pension"
+  ],
+  correct: 2,
+  explanation: `40% of Basic Pension.
+  1. 80 years to 85 years = 20%
+  2. 86 years to 90 years = 30%
+  3. 91 years to 95 years = 40%
+  4. 96 years to 100 years = 50%
+  5. Above 100 years = 100%`,
+},
+{
+  question: `Under the old pension scheme, the commuted portion of the pension will be restored to full pension after ______`,
+  options: [
+      "15 years from the date of retirement",
+      "Completion of 75 years of age",
+      "15 years from the date of commutation",
+      "Completion of 70 years of age"
+  ],
+  correct: 2,
+  explanation: "15 years from the date of commutation",
+},
 ],
 }

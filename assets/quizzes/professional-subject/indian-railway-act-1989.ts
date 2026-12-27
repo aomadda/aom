@@ -293,6 +293,29 @@ export const indianRailwayAct1989 = {
   correct: 0,
   explanation: `175.`,
 },
+{
+  question: `Payment of Over Time Allowance (OTA) is statutory as per which section of the Railways Act 1989?`,
+  options: [
+      "Section 130",
+      "Section 131",
+      "Section 132",
+      "Section 133"
+  ],
+  correct: 2,
+  explanation: "Section 132",
+},
+{
+  question: `Any Railway servant who is in state of intoxication while on duty shall be dealt at per section ________ of the Railway Act, 1989`,
+  options: [
+      "Section 170",
+      "Section 171",
+      "Section 172",
+      "Section 173",
+      
+  ],
+  correct: 2,
+  explanation: "172",
+},
   
 ],
 }

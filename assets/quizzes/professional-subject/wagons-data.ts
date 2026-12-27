@@ -293,7 +293,66 @@ export const wagonsData = {
   correct: 0,
   explanation: `20 wagons.`,
 },
-  
+{
+  question: `The maximum length of wheel flat permitted in BCN wagons is _______`,
+  options: ['50 mm', '60 mm', '65 mm', '70 mm'],
+  correct: 1,
+  explanation: `The correct answer is 60 mm.`,
+},
+{
+  question: `The maximum length of wheel flat permitted in BFNV wagons is ________`,
+  options: ['40 mm', '50 mm', '60 mm', '70 mm'],
+  correct: 1,
+  explanation: `The correct answer is 50 mm.`,
+},
+{
+  question: `If the buffer height of a loaded wagon/SLR/Parcel van is less than ________, it is over loaded.`,
+  options: ['1000 mm', '1020 mm', '1030 mm', '1040 mm'],
+  correct: 2,
+  explanation: `1030 mm.`,
+},
+{
+  question: `Permissible maximum limit of flat surface on tread in BG wagon is ______`,
+  options: ['40 mm', '50 mm', '60 mm', '70 mm'],
+  correct: 2,
+  explanation: `60 mm.`,
+},
+{
+  question: `The number of pockets in BFNS wagon is ________`,
+  options: ['4', '5', '6', '7'],
+  correct: 1,
+  explanation: `5.`,
+},
+{
+  question: 'What is the periodicity (in years) of the first POH of BCN/BCNA wagons?',
+  options: ['3', '4', '5', '6'],
+  correct: 3,
+  explanation: '6 years is the periodicity of the first POH of BCN/BCNA wagons.',
+},
+{
+  question: `In which year the wagon with number BOSTHSM1 SEC 21141266094 was manufactured?`,
+  options: ['2011', '2012', '2014', '2016'],
+  correct: 1,
+  explanation: `2012.`,
+},
+{
+  question: `What is the periodicity of POH of BTPN wagons (in years)?`,
+  options: ['4 years', '5 years', '6 years', '7 year'],
+  correct: 2,
+  explanation: `The correct answer is 6 years.`,
+},
+{
+  question: `What is the periodicity of the first POH of BCN/BCNA wagons?`,
+  options: ['6 year', '8 years', '10 years', '12 years'],
+  correct: 0,
+  explanation: `The correct answer is 6 years.`,
+},
+{
+  question: 'What is the periodicity (in years) of the first POH of BCN/BCNA wagons?',
+  options: ['3', '4', '5', '6'],
+  correct: 3,
+  explanation: '6 years is the periodicity of the first POH of BCN/BCNA wagons.',
+},
   
 ],
 }

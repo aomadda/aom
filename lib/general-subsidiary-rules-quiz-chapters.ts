@@ -15,6 +15,8 @@ const ICONS = [
   '🔖',
   '🛠️',
   '📖',
+  '⚡',
+  '🔌',
 ] as const
 
 const COLORS = [
@@ -34,9 +36,11 @@ const COLORS = [
   'from-cyan-600 to-blue-500',
   'from-sky-500 to-cyan-600',
   'from-indigo-600 to-sky-500',
+  'from-blue-500 to-indigo-600',
+  'from-cyan-500 to-blue-600',
 ] as const
 
-export const GENERAL_SUBSIDIARY_RULES_QUIZ_CHAPTERS = Array.from({ length: 16 }, (_, index) => {
+export const GENERAL_SUBSIDIARY_RULES_QUIZ_CHAPTERS = Array.from({ length: 18 }, (_, index) => {
   const number = index + 1
   return {
     slug: `chapter-${number}`,

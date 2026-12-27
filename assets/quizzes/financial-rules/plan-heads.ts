@@ -156,5 +156,192 @@ export const planHeads = {
   correct: 0,
   explanation: 'Coaching earnings is the correct answer.',
 },
+{
+  question: `Which Plan Head code corresponds to "Track Renewals" in the capital expenditure classification?`,
+  options: [
+      "PH 11",
+      "PH 21",
+      "PH 31",
+      "PH 41",
+  ],
+  correct: 2,
+  explanation: "PH 31",
+},
+{
+  question: `The work related to construction of a Railway Health unit is part of which of the following Plan Head?`,
+  options: [
+      "Staff welfare",
+      "Traffic facilities",
+      "Passenger amenities",
+      "None of the above"
+  ],
+  correct: 0,
+  explanation: "Staff welfare",
+},
+{
+  question: `What is Plan Head 1700 for on Indian Railways?`,
+  options: [
+      "Signal & Telecommunication works",
+      "Track Renewal works",
+      "Computerization works",
+      "Other electrification works"
+  ],
+  correct: 2,
+  explanation: "Computerization works",
+},
+{
+  question: `M&P Programme is drawn by each railway under _______`,
+  options: [
+      "PH 21",
+      "PH 31",
+      "PH 41",
+      "PH 51",
+  ],
+  correct: 2,
+  explanation: "PH 41",
+},
+{
+  question: `DRM's power of sanction of itemized work under lump sum of Plan Head 51 is _______`,
+  options: [
+      "1.5 crore",
+      "2 crore",
+      "2.5 crore",
+      "3 crore",
+  ],
+  correct: 2,
+  explanation: "2.5 crore",
+},
+{
+  question: `Expenditure of Permanent Way maintenance is booked under Minor Head ______`,
+  options: [
+      "B 100",
+      "B 200",
+      "B 300",
+      "B 400",
+  ],
+  correct: 1,
+  explanation: "B 200",
+},
+{
+  question: `The works related to construction of a Railay Health unit is part of which Plan Head?`,
+  options: [
+      "Staff welfare",
+      "Traffic facilities",
+      "Passenger amenities",
+      "Customer amenities"
+  ],
+  correct: 0,
+  explanation: "Staff welfare",
+},
+{
+  question: `The works covered under PH 29 are ________`,
+  options: [
+      "Doubling",
+      "Road safety works",
+      "Electrification",
+      "Traffic facilities"
+  ],
+  correct: 1,
+  explanation: "Road safety works",
+},
+{
+  question: `In Major and Minor Heads of Railway revenue, the word "X" refers to ________`,
+  options: [
+      "Coaching earning",
+      "Goods earning",
+      "Sundry and other earning",
+      "All of the above"
+  ],
+  correct: 0,
+  explanation: "Coaching earning",
+},
+{
+  question: `Which Plan Head code corresponds to "Track Renewals" in the Capital Expenditure classification?`,
+  options: [
+      "11",
+      "21",
+      "31",
+      "41",
+  ],
+  correct: 2,
+  explanation: "31",
+},
+{
+  question: `Under which Plan Head all traffic facilities other than those covered under Plan Head 5300 come?`,
+  options: [
+      "1600",
+      "2900",
+      "3100",
+      "5100"
+  ],
+  correct: 0,
+  explanation: "1600",
+},
+{
+  question: `Expenditure of Permanent Way is booked under Minor Head _______`,
+  options: [
+      "B 100",
+      "B 200",
+      "B 300",
+      "B 400",
+  ],
+  correct: 1,
+  explanation: "B 200",
+},
+{
+  question: `As per Indian Railway Finance Code, Plan Head 3200 denotes _______`,
+  options: [
+      "Bridge Works",
+      "Passenger or customer amenities",
+      "Signalling Works",
+      "Other specified works"
+  ],
+  correct: 0,
+  explanation: "Bridge Works",
+},
+{
+  question: 'Who is the plan head coordinator for PH 53 works?',
+  options: ['PCCM', 'PCOM', 'PCE', 'PCME'],
+  correct: 0,
+  explanation: 'Who is the plan head coordinator for PH 53 works is PCCM.',
+},
+{
+  question: `Who is the Plan Head coordinator of the PH-17?`,
+  options: ['PCOM', 'PCCM', 'PCSO', 'PCSTE'],
+  correct: 1,
+  explanation: `The correct answer is PCCM.`,
+},
+{
+  question: `Who is the Plan Head coordinator for works under PH-53 at Zonal level?`,
+  options: ['PCCM', 'GM', 'PCPO', 'PCOM'],
+  correct: 0,
+  explanation: `PCCM.`,
+},
+{
+  question: 'Re-appropriation of funds from one itemised work to another itemised work of a plan head is within power of __________',
+  options: ['DRM', 'GM', 'PHOD', 'Railway Board'],
+  correct: 1,
+  explanation: 'GM is the power of re-appropriation of funds from one itemised work to another itemised work of a plan head.',
+},
+{
+  question: 'The Development Funds are divided into how many heads?',
+  options: ['2', '3', '4', '5'],
+  correct: 2,
+  explanation: '4 is the number of heads into which the Development Funds are divided.',
+},
+{
+  question: `Plan Heads are divided into how many groups?`,
+  options: [
+      "2",
+      "3",
+      "4",
+      "5",
+  ],
+  correct: 1,
+  explanation: `3.
+  1. Group A (Plan Heads = 11, 14, 15, 31 & 35)
+  2. Group B (Plan Heads = 16, 17, 18, 29, 30, 32, 33, 36, 42, 51, 53, 64 & 65)
+  3. Other than Group A & B (Plan Heads = 21, 22, 41, 61, 71, 72, 73, 81 & 82)`,
+},
 ],
 }

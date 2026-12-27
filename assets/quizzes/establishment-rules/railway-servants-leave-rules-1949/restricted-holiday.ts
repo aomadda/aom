@@ -14,5 +14,16 @@ export const restrictedHoliday = {
         correct: 0,
         explanation: "2 days is the correct answer.",
       },
+      {
+        question: `The entitlement to Holidays for Office staff is ______`,
+        options: [
+            "12 closed holidays",
+            "14 Paid holidays",
+            "15 Paid holidays and 2 restricted holidays",
+            "16 Paid holidays and 2 restricted holiday"
+        ],
+        correct: 3,
+        explanation: "16 Paid holidays and 2 restricted holiday",
+    },
 ],
 }

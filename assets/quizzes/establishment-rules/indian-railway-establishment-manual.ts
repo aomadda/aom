@@ -375,6 +375,44 @@ export const indianRailwayEstablishmentManualQuizzes = {
   explanation: "Both (A) and (B)",
 },
 {
+  question: `As per the latest amendment in the Indian Railway Establishment Manual, what is the percentage of LDCE Quota from amongst Station Masters (Pay level-6), Train Managers (Pay level-5 and 6) and Section Controllers (Pay level-6) for the post of Chief Controller in Level-7?`,
+  options: [
+      "30%",
+      "40%",
+      "50%",
+      "60%",
+  ],
+  correct: 2,
+  explanation: `50%.
+  1. 60% Direct Recruitment from open market through RRBs.
+  2. 40% by Promotional Quota (General Selection).
+  3. 50% by LDCE Quota from amongst Station Masters (Pay level-6), Train Managers (Pay level-5 and 6) and Section Controllers (Pay level-6) for the post of Chief Controller in Level-7.
+  4. Chief Controller (Pay level-8):- Same as beign followed presently i.e Seniority cum suitability from among those Section Controllers who have completed a minimum of 2 years service in Level-7.
+  5. Chief Controller (Pay level-9):- No changes, same as being planned presently, a non-functional up gradation of those Section Controllers, Pay level-8 who have completed 4 years service in Level-8.`,
+},
+{
+  question: `In accordance with IREM Volume-II provisions, the quorum required for a meeting of the Central Executive Committee of the Trade Unions shall be _______ of the number constituting the committee`,
+  options: [
+      "15%",
+      "20%",
+      "25%",
+      "30%",
+  ],
+  correct: 3,
+  explanation: "30%",
+},
+{
+  question: `As per the latest amendment in the Indian Railway Establishment Manual, what is the percentage of Direct Recruitment from open market through RRB for the post section controller in level-6`,
+  options: [
+      "30%",
+      "40%",
+      "50%",
+      "60%",
+  ],
+  correct: 3,
+  explanation: "60%",
+},
+{
   question: ``,
   options: [
       "",

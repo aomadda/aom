@@ -1,0 +1,202 @@
+export const indianRailwaysOperatingManualChapter3Quizzes = {
+    quizzes: [
+        {
+          question: "Non-passenger carrying stock shall preferably be marshalled ____________.",
+          options: [
+            "next to the engine",
+            "in the rear of the train",
+            "next to the engine or in the rear of the train",
+            "none of the above",
+          ],
+          correct: 2,
+          explanation: "next to the engine or in the rear of the train",
+        },
+        {
+          question: "In case, anti-telescopic/steel-bodied SLR is marshalled with passenger portion next to the engine or rear SLR with the passenger portion towards the end of the train, the _______________________.",
+          options: [
+            "SLR should be locked",
+            "passenger portion of SLR should be locked",
+            "luggage portion of SLR should be locked",
+            "passenger portion of SLR should be opened",
+          ],
+          correct: 1,
+          explanation: "passenger portion of SLR should be locked",
+        },
+        {
+          question: "In case of shortage of SLRs, and a coaching vehicle is attached next to train engine, its __________________ to ensure that passengers cannot occupy it.",
+          options: [
+            "doors should be opened",
+            "doors should be secured",
+            "doors opened for only railway staff",
+            "doors should be locked",
+          ],
+          correct: 3,
+          explanation: "doors should be locked",
+        },
+        {
+          question: "The Railway Board has permitted marshalling of _____________ in front and rear of the SLR on short trains, provided they have working brakes and subject to end coaches at either side being anti-telescopic.",
+          options: [
+            "three coaches",
+            "two coaches",
+            "one coach",
+            "no coaches",
+          ],
+          correct: 0,
+          explanation: "three coaches",
+        },
+        {
+          question: "The Railway Board has permitted marshalling of three coaches in front and rear of the SLR on short trains. A __________ may be attached as the fourth trailer coach on such trains.",
+          options: [
+            "VPU",
+            "Wagon",
+            "Inspection Carriage",
+            "Brake van",
+          ],
+          correct: 2,
+          explanation: "Inspection Carriage",
+        },
+        {
+          question: "VPs, LRs, WLRRMs, Inspection Carriages and other coaching vehicles, which do not carry passengers, may be marshalled as ____________.",
+          options: [
+            "in rear of SLR",
+            "operationally convenient",
+            "next to train engine",
+            "inside SLR",
+          ],
+          correct: 1,
+          explanation: "operationally convenient",
+        },
+        {
+          question: "In the case of POH/sick coaches returned to shops for major repairs and attached to passenger trains, such coaches should be _____________, so as to prevent entry of any passenger.",
+          options: [
+            "properly locked",
+            "windows secured",
+            "kept open for traffic",
+            "properly locked and windows secured",
+          ],
+          correct: 3,
+          explanation: "properly locked and windows secured",
+        },
+        {
+          question: "In the case of POH/sick coaches, which are returned to shops and are attached to passenger trains, if for any reason, it is not possible to lock up these coaches, such coaches should be _________required number of anti-telescopic/steel bodied coaches",
+          options: [
+            "marshalled inside",
+            "marshalled outside",
+            "inside SLR",
+            "next to train engine",
+          ],
+          correct: 0,
+          explanation: "marshalled inside",
+        },
+        {
+          question: "For block rake composition and marshalling order, 'Normal composition and marshalling order and rake link of passenger trains' are issued by ___________ of respective Railways.",
+          options: [
+            "CPTM",
+            "PCCM",
+            "PCOM",
+            "PCME",
+          ],
+          correct: 2,
+          explanation: "PCOM",
+        },
+        {
+          question: "Classifying a passenger carrying train as a mixed train needs authorization by _____________.",
+          options: [
+            "CPTM",
+            "PCCM",
+            "PCOM",
+            "PCME",
+          ],
+          correct: 2,
+          explanation: "PCOM",
+        },
+        {
+          question: "Whenever a dead locomotive is attached to a train, as a final check, the coupled locos should be run for about _________ and the driver shall check at __________ during the journey.",
+          options: [
+            "300 metres, stops",
+            "500 metres, subsequent stops",
+            "200 metres, enroute halts",
+            "100 metres, stopped",
+          ],
+          correct: 1,
+          explanation: "500 metres, subsequent stops",
+        },
+        {
+          question: "A dead locomotive can be attached to Mail/Express trains including Superfast trains but excluding ___________.",
+          options: [
+            "Rajdhani and Shatabdi",
+            "VIP specials",
+            "Premium",
+            "Duranto",
+          ],
+          correct: 0,
+          explanation: "Rajdhani and Shatabdi",
+        },
+        {
+          question: "Dead locomotive with defects in undergear equipment can be attached only by ________.",
+          options: [
+            "Passenger trains",
+            "Loco",
+            "Freight trains",
+            "Parcel trains",
+          ],
+          correct: 2,
+          explanation: "Freight trains",
+        },
+        {
+          question: "Attaching/hauling of dead locomotives by Mail/Express/Superfast/Passenger trains:",
+          options: [
+            "Only one dead locomotive",
+            "Brake power of the train should be 100% excluding dead locomotive",
+            "Either 'A' or 'B'",
+            "Both 'A' & 'B'",
+          ],
+          correct: 3,
+          explanation: "Both 'A' & 'B'",
+        },
+        {
+          question: "Movement of maximum ________ locos with load is permissible subject to all restrictions, provided brakes in dead locomotives are operational.",
+          options: [
+            "1 working + 1 dead",
+            "2 working + 1 dead",
+            "2 working + 2 dead",
+            "1 working + 2 dead",
+          ],
+          correct: 1,
+          explanation: "2 working + 1 dead",
+        },
+        {
+          question: "Escorting of dead locomotives attached to freight and passenger carrying trains is not necessary if the brakes are fully operational and the dead locomotive is attached ____________.",
+          options: [
+            "next to the train engine",
+            "next to Brake Van",
+            "in rear of Brake Van",
+            "inside Brake Van",
+          ],
+          correct: 0,
+          explanation: "next to the train engine",
+        },
+        {
+          question: "Escorting of dead locomotives is compulsory if attached _______________.",
+          options: [
+            "in rear of Brake Van",
+            "has defect in undergear equipment",
+            "Either 'A' or 'B'",
+            "Both 'A' & 'B'",
+          ],
+          correct: 2,
+          explanation: "Either 'A' or 'B'",
+        },
+        {
+          question: "Maximum _________ inspection carriages occupied by officers can be attached. If it exceeds this, rules regarding running of goods trains without Brake Van will apply.",
+          options: [
+            "one",
+            "two",
+            "three",
+            "four",
+          ],
+          correct: 2,
+          explanation: "three",
+        },
+      ],
+};

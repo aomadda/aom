@@ -599,13 +599,394 @@ Point 14: ST`,
       correct: 3,
       explanation: 'All the above is the correct answer.',
   },
-          {
-            question:
-            ``,
-          options: ["", "", "", ""],
-          correct: 0,
-          explanation: ``,
-          },
+  {
+    question: `What is the allowance given to Running staff who could not avail rest as prescribed in the HOER on Indian Railways?`,
+    options: [
+        "Waiting for Duty allowance",
+        "Night Duty allowance",
+        "Minimum guaranteed kilometre allowance",
+        "Breach of rest allowance"
+    ],
+    correct: 3,
+    explanation: "Breach of rest allowance",
+},
+{
+  question: `As per Railway servants (Hours of Work and Period or Rest) Rules, 2005, a Railway servant aggrieved by the declaration of classification made under Rule-3 may, submit appeal to whom, within a period of 90 days from the date of declaration?`,
+  options: [
+      "Regional Labour Commissioner",
+      "The General Manager of the Railway",
+      "The Chief Personnel Officer of the Railway",
+      "Senior Divisional Personnel Officer"
+  ],
+  correct: 0,
+  explanation: "Regional Labour Commissioner",
+},
+{
+  question: `Penalty for contravention of any provisions of Regulation of Hours of Work and Period of Rest is ______`,
+  options: [
+      "Upto 500/-",
+      "Upto 1000/-",
+      "Upto 1500/-",
+      "Upto 2000/-"
+  ],
+  correct: 0,
+  explanation: "Upto 500/-",
+},
+{
+  question: `Which is correct in relation to "The Railway Servants (Hours of Work and Period of Rest) Rules 2005"?`,
+  options: [
+      "All employments of Railway servants except those excluded from purview of the Hours of Employment Regulations, are assumed to be continuous",
+      "Employment is considered 'Intensive' when the work is of strenuous nature causing mental or physical strain",
+      "In essentially intermittent classification of employment, the periods of inaction of less than 5 mintues shall be ignored",
+      "All of the above"
+  ],
+  correct: 3,
+  explanation: "All of the above",
+},
+{
+  question: `For "Essentially Intermittent" classification, which one of the following is NOT correct?`,
+  options: [
+      "The period of inaction of less than 10 minutes shall be ignored",
+      "Period of inaction he is not generally called upon to display physical activities or attention",
+      "The sum of period of inaction is more than or equal to 50%",
+      "In 12 hour shift, one period of inaction of 1 hour or 2 periods of inaction of 30 minutes"
+  ],
+  correct: 0,
+  explanation: "The period of inaction of less than 10 minutes shall be ignored (Correct is 5 minutes)",
+},
+{
+  question: `Grant of Periodical Rest is a statutory provision as per ______`,
+  options: [
+      "Section 132 of the Railway Act, 1989",
+      "Section 133 of the Railway Act, 1989",
+      "Section 134 of the Railway Act, 1989",
+      "Section 135 of the Railway Act, 1989"
+  ],
+  correct: 1,
+  explanation: "Section 133 of the Railway Act, 1989",
+},
+{
+  question: `When was the latest revision of the Railway Servant (Hours of Work and Period of Rest) Rules was done?`,
+  options: [
+      "2005",
+      "2006",
+      "2007",
+      "2008"
+  ],
+  correct: 2,
+  explanation: "2007",
+},
+{
+  question: `(A) No Railway employee classified as Intensive, Continuous or Essentially Intermittent shall be called for duty before availing rest of not less than 24, 12 & 10 consecutive hours respectively.
+  (B) "Long-on" means a period of duty exceeding 8, 10 and 12 hours in case of Intensive, Continuous and Essentially Intermittent workers respectively.`,
+  options: [
+      "Only A",
+      "Only B",
+      "Both A and B",
+      "Neither A nor B",
+  ],
+  correct: 1,
+  explanation: "Only B",
+},
+{
+  question: `In order to classify a job as Essentially Intermittent, the daily duty hours are assumed as _______`,
+  options: [
+      "12 hours with one period of inaction of not less than 1 hour or two such periods of not less than 30 minutes each",
+      "9 hours with one period of inaction of not less than 1 hour or two such periods of not less than 30 minutes each",
+      "12 hours with two periods of inaction of not less than 1 hour or two such periods of not less than 30 minutes each",
+      "8 hours with one period of inaction of not less than 1 hour or two such periods of not less than 30 minutes each",
+  ],
+  correct: 0,
+  explanation: "12 hours with one period of inaction of not less than 1 hour or two such periods of not less than 30 minutes each",
+},
+{
+  question: `(A) Section Controllers are mostly classified as "Intensive" according to their working hours.
+  (B) Guards are generally classified follow a "continuous" duty roster.`,
+  options: [
+      "Only A",
+      "Only B",
+      "Both A and B",
+      "Neither A nor B",
+  ],
+  correct: 2,
+  explanation: "Both A and B",
+},
+{
+  question: `(A) A Railway servant whose employment is classified as "Continuous" shall not be employed for more than 54 hours a week.
+  (B) And shall be granted periodically weekly rest of not less than 30 hours (as per statutory limits)`,
+  options: [
+      "Only A",
+      "Only B",
+      "Both A and B",
+      "Neither A nor B",
+  ],
+  correct: 2,
+  explanation: "Both A and B",
+},
+{
+  question: `What is the allowance given to Running staff who could not avail rest as prescribed in the HOER on Indian Railways?`,
+  options: [
+      "Waiting for Duty Allowance",
+      "Night Duty Allowance",
+      "Breach of Rest Allowance",
+      "Minimum Guaranteed Kilometrage Allowance"
+  ],
+  correct: 2,
+  explanation: "Breach of Rest Allowance",
+},
+{
+  question: `The employment of a Railway servant is declared as ________ if it is of a strenuous nature involving continued concentration or hard manual labour with little or no period of relaxation.`,
+  options: [
+      "Continuous",
+      "Essentially Intermittent",
+      "Excluded",
+      "Intensive"
+  ],
+  correct: 3,
+  explanation: "Intensive",
+},
+{
+  question: `As per Hours of Employment Regulations (HOER), SSE (P.Way) are classified as _______`,
+  options: [
+      "Continuous",
+      "Essentially Intermittent",
+      "Excluded",
+      "Intensive"
+  ],
+  correct: 2,
+  explanation: "Excluded",
+},
+{
+  question: `As per HOER (Hours of Employment Regulations) rules, the period of rest between the end of one rostered duty and the beginning of next rostered duty is defined as ________`,
+  options: [
+      "Long on",
+      "Long off",
+      "Short on",
+      "Short off",
+  ],
+  correct: 3,
+  explanation: "Short off",
+},
+{
+  question: `Which of the following are NOT governed by the Railway servants (Hours of work and period of rest) Rules 2005?`,
+  options: [
+      "Loco pilot",
+      "Matrons",
+      "Pointsman",
+      "Trackmen",
+  ],
+  correct: 1,
+  explanation: "Matrons",
+},
+{
+  question: `Who among these is authorized to decide the final HOER classification of Engineering Gatemen at level crossing gates?`,
+  options: [
+      "DRM",
+      "GM",
+      "PCPO",
+      "Sr.DPO"
+  ],
+  correct: 2,
+  explanation: "PCPO",
+},
+{
+  question: `Who is empowered to grant permission to change the classification of Railway employees under HOER?`,
+  options: [
+      "GM",
+      "DRM",
+      "PCPO",
+      "Railway Board"
+  ],
+  correct: 2,
+  explanation: "PCPO",
+},
+{
+  question : 'For Breakdown specials and Medical Relief Trains, the computation of kilometrage shall be at the rate of _______ per hour from "Signing on to Signing off" time',
+  options : [
+      '20 kms',
+      '25 kms',
+      '30 kms',
+      '35 kms',
+  ],
+  correct: 1,
+  explanation: '25 kms',
+},
+{
+  question: `The Trip allowance to the running staff working the Coal Pilots shall be paid at what rate for eight hours of work?`,
+  options: [
+      "120 km",
+      "140 km",
+      "160 km",
+      "180 km",
+  ],
+  correct: 2,
+  explanation: "160 km",
+},
+{
+  question: `Each Railway shall identify sections and circumstances which do not have the potential for enabling the running staff to earn adequate kilometrage within the stipulated duty hours and the Running staff shall be paid Minimum Guaranteed Kilometrage Allowance (MGKA), at the rate of _________ for the full stipulated duty hours`,
+  options: [
+      "100 km",
+      "110 km",
+      "120 km",
+      "130 km"
+      
+  ],
+  correct: 2,
+  explanation: "120 km",
+},
+{
+  question: `When running staff are detained at outstations for more than 16 hours from the time they sign off duty, they shall be credited with ______ as "Outstation Detention Allowance", for every 24 hours or part thereof after the expiry of 16 hours from the time they sign off duty?`,
+  options: [
+      "70 kms",
+      "80 kms",
+      "90 kms",
+      "100 kms",
+  ],
+  correct: 0,
+  explanation: "70 kms",
+},
+{
+  question: `Under how many classes has the HOER been classified into in Indian Railway?`,
+  options: [
+      "3",
+      "4",
+      "5",
+      "6",
+  ],
+  correct: 1,
+  explanation: "4",
+},
+{
+  question: `Allowance in lieu of Kilometrage (ALK):
+  When Running staff are engaged in or employed on non-running duties at their headquarters, what pay element of the Running allowance, is paid on that day?`,
+  options: [
+      "25% of the basic pay applicable",
+      "30% of the basic pay applicable",
+      "35% of the basic pay applicable",
+      "40% of the basic pay applicable"
+  ],
+  correct: 1,
+  explanation: "30% of the basic pay applicable",
+},
+{
+  question: 'Subject to exigencies of service, headquarter rest for all running staff will be _______ hours, regardless of duration of incoming trip',
+  options: ['8', '12', '16', '24'],
+  correct: 2,
+  explanation: '16 hours is the headquarter rest for all running staff, regardless of duration of incoming trip.',
+},
+{
+  question: `Point to be kept in view while preparing loco pilot link average duty hours in a fortnight should not exceed _______`,
+  options: ['100 hours', '104 hours', '108 hours', '116 hours'],
+  correct: 1,
+  explanation: `The correct answer is 104 hours.`,
+},
+{
+  question: `The running staff should not nomrally be kept away from Head Quarters for more than _______ hours at a stretch?`,
+  options: ['48', '60', '72', '96'],
+  correct: 2,
+  explanation: `The correct answer is 72.`,
+},
+{
+  question: `Subject to exigencies of service, headquarters rest for all running staff will be _______ hours, regardless of duration of incoming trip`,
+  options: ['8', '10', '12', '16'],
+  correct: 3,
+  explanation: `The correct answer is 16 hours.`,
+},
+{
+  question: `Every Loco Pilot and ALP shall "Sign on" ______ minutes in advance for examining and taking over the Multiple Unit Electric Engine in the shed.`,
+  options: ['30', '35', '40', '45'],
+  correct: 3,
+  explanation: `45.`,
+},
+{
+  question: `As per Railway Servants (Hours of Work and Period of Rest) Rules 2005, a Railway servant or Railway administration aggrieved by the decision of Regional Labour Commissioner may, submit appeal to the Secretary to the Government of India in the Ministry of Labour, within how many days from the date on which the decision was communicated to him?`,
+  options: [
+      "15 days",
+      "30 days",
+      "45 days",
+      "60 days",
+  ],
+  correct: 2,
+  explanation: "45 days",
+},
+{
+  question: `Under the Railway Servants (Hours of Work and Period of Rest) Rules 2005, what is the standard hours of duty prescribed for "Intensive' category employees per week?`,
+  options: [
+      "42 hours",
+      "44 hours",
+      "46 hours",
+      "48 hours",
+  ],
+  correct: 0,
+  explanation: "46 hours",
+},
+{
+  question: `As per the Railway servants (Hours of Work and Period of Rest) Rules 2005, the minimum weekly rest for Intensive category shall be ______`,
+  options: [
+      "24 hours",
+      "30 hours",
+      "36 hours",
+      "42 hours",
+  ],
+  correct: 1,
+  explanation: "30 hours",
+},
+{
+  question: `The standard duty hours for ministrial staff working in administrative offices is ________`,
+  options: [
+      "40 hours",
+      "44 hours",
+      "48 hours",
+      "52 hours"
+  ],
+  correct: 0,
+  explanation: "40 hours",
+},
+{
+  question: `Every Railway administration shall send each financial year a return in Form B appended to the Railway servants HOER rules 2005, so as to reach Regional Labour Commissioner not later than the ________ following the end of the financial year to which it relates.`,
+  options: [
+      "15th day of May",
+      "31st day of May",
+      "1st day of June",
+      "15th day of June",
+  ],
+  correct: 0,
+  explanation: "15th day of May",
+},
+{
+  question: `Any railway servant aggrieved by the declaration of classification made under rule 3 of Hours of Work and Period of Rest 2005, may within ________ days from the date of such declaration, prefer an appeal to the Regional Labour Commissioner.`,
+  options: [
+      "30 days",
+      "45 days",
+      "60 days",
+      "90 days"
+  ],
+  correct: 3,
+  explanation: "90 days",
+},
+{
+  question: `Daily working hours of work-shop staff should not be more than ________ hours.`,
+  options: [
+      "8 hours",
+      "9 hours",
+      "10 hours",
+      "1 hours",
+  ],
+  correct: 1,
+  explanation: `9 hours`,
+},
+{
+  question: `When running staff are put to officiate in a "Running post" for more than ________ days, their pay in the higher post shall be fixed under the normal rules.`,
+  options: [
+      "20 days",
+      "25 days",
+      "30 days",
+      "45 days",
+  ],
+  correct: 2,
+  explanation: `30 days.`,
+},
+         
           
           
         ],

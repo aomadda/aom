@@ -99,6 +99,26 @@ export const RAILWAY_CURRENT_AFFAIRS_2026_QUIZ_MONTHS = [
     description:
       'Practice October 2026 railway current affairs — PLB, NTPC vacancies, Rail Jan Samvaad, and Amrit Bharat stations',
   },
+  {
+    slug: 'november-2026',
+    quizId: 'november-2026',
+    title: 'Railway Current Affairs — November 2026',
+    shortTitle: 'November 2026',
+    icon: '🍁',
+    color: 'from-orange-500 to-rose-600',
+    description:
+      'Practice November 2026 railway current affairs — RPF/RPSF female commando training at NSG and related updates',
+  },
+  {
+    slug: 'december-2026',
+    quizId: 'december-2026',
+    title: 'Railway Current Affairs — December 2026',
+    shortTitle: 'December 2026',
+    icon: '❄️',
+    color: 'from-sky-500 to-cyan-600',
+    description:
+      'Practice December 2026 railway current affairs — RPF/RPSF female commando training at NSG and related updates',
+  },
 ] as const
 
 export type RailwayCurrentAffairs2026QuizMonth =
