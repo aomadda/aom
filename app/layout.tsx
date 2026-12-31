@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GlobalSearch from "@/components/GlobalSearch";
+import CustomScrollbar from "@/components/CustomScrollbar";
 import QuizUserSync from "@/components/QuizUserSync";
 import { getSession } from "@/lib/auth/session";
 
@@ -79,6 +80,7 @@ export default async function RootLayout({
   return (
     <html lang="en" data-scroll-behavior="smooth">
       <body
+        id="aom-page"
         className={`${poppins.variable} flex min-h-screen flex-col bg-white antialiased`}
         suppressHydrationWarning={true}
       >
@@ -87,6 +89,7 @@ export default async function RootLayout({
         <main className="flex flex-1 flex-col">{children}</main>
         <Footer />
         <GlobalSearch />
+        <CustomScrollbar />
       </body>
     </html>
   );
