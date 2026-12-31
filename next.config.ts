@@ -109,11 +109,6 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/topics/master-circulars",
-        destination: "/topics/establishment-rules/master-circulars",
-        permanent: true,
-      },
-      {
         source: "/topics/government-e-market",
         destination: "/topics/financial-rules/government-e-market",
         permanent: true,

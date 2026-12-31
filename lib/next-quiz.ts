@@ -15,6 +15,7 @@ import { RAILWAY_CURRENT_AFFAIRS_2026_QUIZ_MONTHS } from '@/lib/railway-current-
 import { LEAVE_RULES_1949_QUIZZES } from '@/lib/leave-rules-1949-quizzes'
 import { LABOUR_LAWS_QUIZZES } from '@/lib/labour-laws-quizzes'
 import { PASS_RULES_1986_QUIZZES } from '@/lib/pass-rules-1986-quizzes'
+import { RAILWAY_ALLOWANCES_QUIZZES } from '@/lib/railway-allowances-quizzes'
 import { RAJABHASHA_QUIZ_CHAPTERS } from '@/lib/rajabhasha-quiz-chapters'
 
 export type NextQuiz = {
@@ -77,6 +78,7 @@ const ESTABLISHMENT_RULES: QuizLink[] = [
   ['railway-servants-rest-rules-2005', 'Railway Servants (Rest) Rules 2005'],
   ['railway-services-conduct-rules-1966', 'Railway Servants (Conduct) Rules 1966'],
   ['compassionate-grounds-appointment', 'Compassionate Grounds Appointment (CGA)'],
+  ['deputation', 'Deputation'],
   ['annual-performance-appraisal-report', 'Annual Performance Appraisal Report (APAR)'],
   ['central-pay-commission', 'Central Pay Commission (CPC)'],
   ['centralised-public-grievance-redress-monitoring-system', 'Centralised Public Grievance Redress Monitoring System'],
@@ -85,7 +87,6 @@ const ESTABLISHMENT_RULES: QuizLink[] = [
   ['modified-assured-career-progression', 'Modified Assured Career Progression'],
   ['participation-of-railway-employees-in-management', 'Participation of Railway Employees in Management (PREM)'],
   ['permanent-negotiating-machinery', 'Permanent Negotiating Machinery'],
-  ['railway-allowances', 'Railway Allowances'],
   ['railway-online-services', 'Railway Online Services'],
   ['railway-quarters', 'Railway Quarters'],
   ['railway-recruitment-posting-promotion', 'Railway Recruitment Posting Promotion'],
@@ -249,6 +250,12 @@ const QUIZ_SERIES: QuizLink[][] = [
     href: `/quizzes/establishment-rules/railway-servants-pass-rules-1986/${quiz.slug}`,
     title: quiz.title,
     categoryId: 'railway-servants-pass-rules-1986',
+    quizId: quiz.slug,
+  })),
+  RAILWAY_ALLOWANCES_QUIZZES.map((quiz) => ({
+    href: `/quizzes/establishment-rules/railway-allowances/${quiz.slug}`,
+    title: quiz.title,
+    categoryId: 'railway-allowances',
     quizId: quiz.slug,
   })),
   [

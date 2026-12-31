@@ -2272,6 +2272,21 @@ options: ['1965', '1966', '1967', '1968'],
 correct: 1,
 explanation: `1966.`,
 },
+{
+  question: `In Indian Railways, how many Organised Railway services are available?`,
+  options: ['7', '8', '9', '10'],
+  correct: 2,
+  explanation: `The 9 Organised Services
+1. IRSE – Indian Railway Service of Engineers
+2. IRSME – Indian Railway Service of Mechanical Engineers
+3. IRSEE – Indian Railway Service of Electrical Engineers
+4. IRSSE – Indian Railway Service of Signal Engineers
+5. IRSS – Indian Railway Stores Service
+6. IRTS – Indian Railway Traffic Service
+7. IRAS – Indian Railway Accounts Service
+8. IRPS – Indian Railway Personnel Service
+9. IRMS – Indian Railway Medical Service (now Indian Railway Health Service)`,
+  },
       
     ],
 }

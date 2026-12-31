@@ -238,6 +238,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "acts Acts & Rules",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/additional-post-allowance",
+    title: "Additional Post Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances APA additional post allowance Additional Post Allowance",
+  },
+  {
     href: "/topics/operating-material/adequate-distance",
     title: "Adequate Distance",
     category: "Study Topics",
@@ -281,6 +288,13 @@ export const searchTopics: SearchTopic[] = [
 
     parent: "General Awareness › World Information",
     keywords: "general awareness world information africa countries African Countries",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/all-india-leave-travel-concession",
+    title: "All India Leave Travel Concession",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances AILTC all india leave travel concession All India Leave Travel Concession",
   },
   {
     href: "/general-awareness/states-information/andaman-nicobar",
@@ -2204,11 +2218,25 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material brake van Brake Van G.R. 4.19.6 S.R. 4.19.4.1 BV equipment OTL SLR",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/break-down-allowance",
+    title: "Break Down Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances BDA break down allowance breakdown Break Down Allowance",
+  },
+  {
     href: "/quizzes/financial-rules/budget",
     title: "Budget",
     category: "Quizzes",
     parent: "Quizzes › Financial Rules",
     keywords: "quizzes financial rules budget Budget railway budget demands for grants",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/bunching-allowance",
+    title: "Bunching Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances bunching allowance pay fixation Bunching Allowance",
   },
   {
     href: "/topics/operating-material/calling-on-signal",
@@ -2414,6 +2442,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness states information chhattisgarh Chhattisgarh",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/children-education-allowance",
+    title: "Children Education Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances CEA children education allowance Children Education Allowance",
+  },
+  {
     href: "/general-awareness/awards/cinema-awards",
     title: "Cinema Awards",
     category: "General Awareness",
@@ -2598,6 +2633,13 @@ export const searchTopics: SearchTopic[] = [
       "quizzes establishment rules railway servants pass rules 1986 complimentary card pass Complimentary Card Pass",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/composite-transfer-grant",
+    title: "Composite Transfer Grant",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances CTG composite transfer grant Composite Transfer Grant",
+  },
+  {
     href: "/topics/operating-material/conditions-for-closing-of-block-section",
     title: "Conditions for Closing of Block Section",
     category: "Study Topics",
@@ -2612,6 +2654,13 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material conditions for taking off home signal Conditions for Taking Off Home Signal G.R. S.R. 3.40 adequate distance MAS sand hump SWR",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/constant-attendant-allowance",
+    title: "Constant Attendant Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances CAA constant attendant allowance Constant Attendant Allowance",
   },
   {
     href: "/topics/railway-planning-schemes/container-rail-terminals",
@@ -2739,11 +2788,25 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness states information dadra nagar haveli Dadra Nagar Haveli",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/daily-allowance",
+    title: "Daily Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances daily allowance tour TA Daily Allowance",
+  },
+  {
     href: "/general-awareness/states-information/daman-diu",
     title: "Daman Diu",
     category: "General Awareness",
     parent: "General Awareness › States Information",
     keywords: "general awareness states information daman diu Daman Diu",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/dearness-allowance",
+    title: "Dearness Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances DA dearness allowance Dearness Allowance",
   },
   {
     href: "/general-awareness/important-days/december",
@@ -2840,6 +2903,14 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material departure signal got stuck up in OFF position at an advance station SR 3.70.3 caution order indirect reception",
+  },
+  {
+    href: "/quizzes/establishment-rules/deputation",
+    title: "Deputation",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules",
+    keywords:
+      "quizzes establishment rules deputation Deputation pay option duty allowance tenure cooling off",
   },
   {
     href: "/topics/establishment-rules/deputation",
@@ -3259,6 +3330,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness important days february February",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/festival-advance",
+    title: "Festival Advance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances festival advance Festival Advance",
+  },
+  {
     href: "/topics/financial-rules/field-book",
     title: "Field Book / Level Books",
     category: "Study Topics",
@@ -3318,6 +3396,20 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Accident Manual",
     keywords:
       "topics accident manual First Aid Appendix II DRABC asphyxia CPR POMKA Scale-I Scale-II burns fractures",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/fixed-conveyance-allowance",
+    title: "Fixed Conveyance Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances FCA fixed conveyance allowance Fixed Conveyance Allowance",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/fixed-medical-allowance",
+    title: "Fixed Medical Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances FMA fixed medical allowance Fixed Medical Allowance",
   },
   {
     href: "/topics/operating-material/fixed-signal",
@@ -6314,6 +6406,27 @@ export const searchTopics: SearchTopic[] = [
     keywords: "quizzes establishment rules railway servants leave rules 1949 hospital leave Hospital Leave",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/hostel-subisidy-allowance",
+    title: "Hostel Subsidy Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances hostel subsidy allowance CEA Hostel Subsidy Allowance",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/house-building-allowance",
+    title: "House Building Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances HBA house building allowance advance House Building Allowance",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/house-rent-allowance",
+    title: "House Rent Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances HRA house rent allowance House Rent Allowance",
+  },
+  {
     href: "/quizzes/establishment-rules/human-resource-management-system",
     title: "Human Resource Management System (HRMS)",
     category: "Quizzes",
@@ -7007,6 +7120,13 @@ export const searchTopics: SearchTopic[] = [
       "topics financial rules losses frauds and embezzlements Losses Frauds and Embezzlements fraudulent misappropriation write-off",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/luggage-allowance",
+    title: "Luggage Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances luggage allowance transfer Luggage Allowance",
+  },
+  {
     href: "/topics/operating-material/lurch",
     title: "Lurch",
     category: "Study Topics",
@@ -7096,11 +7216,26 @@ export const searchTopics: SearchTopic[] = [
       "topics operating material marshalling Marshalling APPENDIX VIII explosives petroleum dead engines SLR saloons",
   },
   {
+    href: "/topics/master-circulars/master-circular-1",
+    title: "Master Circular - 1",
+    category: "Study Topics",
+    parent: "Topics › Master Circulars",
+    keywords:
+      "topics master circulars master circular 1 Master Circular - 1 Scouts activities on Indian Railways scouts guides special casual leave passes TA DA recruitment",
+  },
+  {
     href: "/topics/establishment-rules/master-circulars",
     title: "Master Circulars",
     category: "Study Topics",
     parent: "Topics › Establishment Rules",
     keywords: "topics establishment rules master circulars Master Circulars",
+  },
+  {
+    href: "/topics/master-circulars",
+    title: "Master Circulars",
+    category: "Study Topics",
+    parent: "Topics",
+    keywords: "topics master circulars Master Circulars Master Circular - 1 scouts activities",
   },
   {
     href: "/topics/operating-material/material-train",
@@ -7243,6 +7378,13 @@ export const searchTopics: SearchTopic[] = [
       "quizzes establishment rules national and restricted holiday National and Restricted Holiday NH RH compensatory off",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/national-holiday-allowance",
+    title: "National Holiday Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances NHA national holiday allowance National Holiday Allowance",
+  },
+  {
     href: "/topics/railway-planning-schemes/national-logistics-policy",
     title: "National Logistics Policy (NLP)",
     category: "Study Topics",
@@ -7306,12 +7448,26 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics information technology apps ntes NTES National Train Enquiry System (NTES)",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/night-duty-allowance",
+    title: "Night Duty Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances NDA night duty allowance Night Duty Allowance",
+  },
+  {
     href: "/topics/operating-material/non-interlocked-working",
     title: "Non-Interlocked Working",
     category: "Study Topics",
     parent: "Topics › Operating Material",
     keywords:
       "topics operating material non-interlocked working Non-Interlocked Working NI Working RRI panel cable meggering Sr.DOM",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/non-practicing-allowance",
+    title: "Non Practicing Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances NPA non practicing allowance Non Practicing Allowance",
   },
   {
     href: "/topics/indian-railways-operating-manual/registers-and-records-preservation-period",
@@ -7655,6 +7811,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics establishment rules over time Over Time overtime",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/over-time-allowance",
+    title: "Over Time Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances OTA over time allowance overtime Over Time Allowance",
+  },
+  {
     href: "/topics/indian-railways-operating-manual/over-head-equipment",
     title: "OVERHEAD EQUIPMENT",
     category: "Study Topics",
@@ -7751,6 +7914,13 @@ export const searchTopics: SearchTopic[] = [
     category: "Quizzes",
     parent: "Quizzes › Establishment Rules › Railway Servants (Leave) Rules 1949",
     keywords: "quizzes establishment rules railway servants leave rules 1949 paternity leave Paternity Leave",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/patient-care-allowance",
+    title: "Patient Care Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances PCA patient care allowance Patient Care Allowance",
   },
   {
     href: "/topics/operating-material/patrolling-of-lines",
@@ -8257,7 +8427,7 @@ export const searchTopics: SearchTopic[] = [
     title: "Railway Allowances",
     category: "Quizzes",
     parent: "Quizzes › Establishment Rules",
-    keywords: "quizzes establishment rules railway allowances HRA NDA CEA",
+    keywords: "quizzes establishment rules railway allowances HRA NDA CEA TA DA OTA NHA AILTC Break Down Allowance",
   },
   {
     href: "/quizzes/establishment-rules/railway-board-establishment",
@@ -12083,6 +12253,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "general awareness world information south american countries South American Countries",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/special-allowance",
+    title: "Special Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances special allowance Special Allowance",
+  },
+  {
     href: "/quizzes/establishment-rules/railway-servants-leave-rules-1949/special-casual-leave",
     title: "Special Casual Leave",
     category: "Quizzes",
@@ -12095,6 +12272,13 @@ export const searchTopics: SearchTopic[] = [
     category: "Quizzes",
     parent: "Quizzes › Establishment Rules › Railway Servants (Leave) Rules 1949",
     keywords: "quizzes establishment rules railway servants leave rules 1949 special disability leave Special Disability Leave",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/special-lc-gate-allowance",
+    title: "Special LC Gate Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances special LC gate allowance level crossing Special LC Gate Allowance",
   },
   {
     href: "/quizzes/establishment-rules/railway-servants-pass-rules-1986/special-pass",
@@ -12346,6 +12530,13 @@ export const searchTopics: SearchTopic[] = [
     keywords: "topics operating material subsidiary signals Subsidiary Signals Calling On Shunt Co-acting Repeating",
   },
   {
+    href: "/quizzes/establishment-rules/railway-allowances/subsistence-allowance",
+    title: "Subsistence Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances subsistence allowance suspension Subsistence Allowance",
+  },
+  {
     href: "/general-awareness/summits",
     title: "Summits",
     category: "General Awareness",
@@ -12427,6 +12618,13 @@ export const searchTopics: SearchTopic[] = [
     parent: "Acts › Official Language Act 1963",
     keywords:
       "acts official language act 1963 target for completion of hindi training 2035 Target for Completion of Hindi Training 2035 prabodh praveen pragya parangat hindi typing stenography",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/teaching-allowance",
+    title: "Teaching Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances teaching allowance Teaching Allowance",
   },
   {
     href: "/general-awareness/states-information/telangana",
@@ -12662,6 +12860,20 @@ export const searchTopics: SearchTopic[] = [
     parent: "Topics › Establishment Rules",
     keywords:
       "topics establishment rules transfers Transfers joining time mutual periodical request permanent temporary",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/transport-allowance",
+    title: "Transport Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances TPTA transport allowance Transport Allowance",
+  },
+  {
+    href: "/quizzes/establishment-rules/railway-allowances/travelling-allowance",
+    title: "Travelling Allowance",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Railway Allowances",
+    keywords: "quizzes establishment rules railway allowances TA travelling allowance Travelling Allowance",
   },
   {
     href: "/general-awareness/states-information/tripura",

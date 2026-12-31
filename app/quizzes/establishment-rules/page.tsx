@@ -52,6 +52,15 @@ const rules = [
     description: 'Standards of conduct and behavior expected from railway service employees'
   },
   {
+    href: '/quizzes/establishment-rules/deputation',
+    title: 'Deputation',
+    year: 'Deputation',
+    icon: '🔄',
+    color: 'from-sky-500 to-indigo-600',
+    hoverColor: 'from-sky-600 to-indigo-700',
+    description: 'Deputation definition, pay option, duty allowance, leave, tenure, cooling-off, and overstay rules'
+  },
+  {
     href: '/quizzes/establishment-rules/compassionate-grounds-appointment',
     title: 'Compassionate Grounds Appointment (CGA)',
     year: 'CGA',
