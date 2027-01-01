@@ -44,6 +44,15 @@ const Acts = () => {
       description: 'Official language policies and regulations'
     },
     {
+      href: '/acts/payment-of-wages-act-1936',
+      title: 'Payment of Wages Act, 1936',
+      year: '1936',
+      icon: '💵',
+      color: 'from-lime-500 to-green-600',
+      hoverColor: 'from-lime-600 to-green-700',
+      description: 'Payment of Wages Act, 1936 – Master Circular. (MC No.59)'
+    },
+    {
       href: '/acts/railway-servants-pass-rules-1986',
       title: 'Railway Servants (Pass) Rules, 1986',
       year: '1986',

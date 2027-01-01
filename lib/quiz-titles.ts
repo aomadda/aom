@@ -236,6 +236,7 @@ const QUIZ_TITLES: Record<string, string> = {
   'occupational-safey-health-and-working-conditions-code-2020':
     'Occupational Safety, Health and Working Conditions Code 2020',
   'payment-of-gratuity-act-1972': 'Payment of Gratuity Act 1972',
+  'payment-of-wages-act-1936': 'Payment of Wages Act 1936',
   deputation: 'Deputation',
   'scouts-and-guides-activities': 'Scouts and Guides Activities',
   'national-and-restricted-holiday': 'National and Restricted Holiday',

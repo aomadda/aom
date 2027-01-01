@@ -8,6 +8,7 @@ import { getTodayRuleOfTheDay } from '@/assets/rule-of-the-day'
 
 export default function RuleOfTheDayPage() {
   const rule = useMemo(() => getTodayRuleOfTheDay(new Date()), [])
+  const year = rule.date.slice(-4)
   const [open, setOpen] = useState(true)
 
   return (
@@ -20,7 +21,7 @@ export default function RuleOfTheDayPage() {
         <div className="mb-8 text-center">
           <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-amber-400/25 bg-amber-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-amber-100">
             <CalendarDays className="h-3.5 w-3.5" />
-            01-01-2026 → 31-12-2026
+            01-01-{year} → 31-12-{year}
           </p>
           <h1 className="text-3xl font-bold tracking-tight text-transparent bg-clip-text bg-linear-to-r from-amber-100 via-orange-100 to-yellow-100 sm:text-4xl">
             Rule of the Day

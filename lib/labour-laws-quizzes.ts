@@ -91,6 +91,14 @@ export const LABOUR_LAWS_QUIZZES = [
     description: 'Practice Payment of Gratuity Act 1972 questions',
   },
   {
+    slug: 'payment-of-wages-act-1936',
+    title: 'Payment of Wages Act 1936',
+    icon: '💵',
+    color: 'from-lime-500 to-emerald-600',
+    description:
+      'Practice Payment of Wages Act 1936 questions on deductions, festival advance, inspectors, and Master Circular No. 59/2000',
+  },
+  {
     slug: 'right-to-information-act-2005',
     title: 'Right to Information Act 2005',
     icon: '📄',

@@ -6966,7 +6966,7 @@ export const searchTopics: SearchTopic[] = [
     category: "Quizzes",
     parent: "Quizzes › Establishment Rules",
     keywords:
-      "quizzes establishment rules labour laws acts rules codes Labour Laws, Acts, Rules and Codes wages social security gratuity pension CGEGIS Factories Act Industrial Disputes",
+      "quizzes establishment rules labour laws acts rules codes Labour Laws, Acts, Rules and Codes wages social security gratuity pension CGEGIS Factories Act Industrial Disputes Payment of Wages Act 1936",
   },
   {
     href: "/general-awareness/states-information/lakshadweep",
@@ -7944,6 +7944,22 @@ export const searchTopics: SearchTopic[] = [
     category: "Study Topics",
     parent: "Topics › Establishment Rules",
     keywords: "topics establishment rules payment of wages Payment of Wages",
+  },
+  {
+    href: "/quizzes/establishment-rules/labour-laws-acts-rules-codes/payment-of-wages-act-1936",
+    title: "Payment of Wages Act 1936",
+    category: "Quizzes",
+    parent: "Quizzes › Establishment Rules › Labour Laws, Acts, Rules and Codes",
+    keywords:
+      "quizzes establishment rules labour laws payment of wages act 1936 Payment of Wages Act 1936 deductions festival advance inspectors master circular MC No.59",
+  },
+  {
+    href: "/acts/payment-of-wages-act-1936",
+    title: "Payment of Wages Act, 1936",
+    category: "Acts & Rules",
+    parent: "Acts",
+    keywords:
+      "acts payment of wages act 1936 Payment of Wages Act 1936 master circular MC No.59 PW Act",
   },
   {
     href: "/general-awareness/awards/peace-service-awards",

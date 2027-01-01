@@ -17,15 +17,15 @@ function RuleLink({
   return (
     <Link
       href={`/acts/general-and-subsidiary-rules/${item.slug}`}
-      className={`group flex min-w-0 flex-1 flex-col rounded-2xl border border-white/10 bg-white/5 p-4 transition hover:border-emerald-300/40 hover:bg-white/10 ${
+      className={`group flex min-w-0 flex-1 flex-col rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-sky-300 hover:shadow-md ${
         isNext ? 'items-end text-right' : ''
       }`}
     >
-      <span className="text-xs font-semibold tracking-wide text-emerald-300 uppercase">
+      <span className="text-xs font-semibold tracking-wide text-sky-800 uppercase">
         {isNext ? 'Next rule' : 'Previous rule'}
       </span>
-      <span className="mt-2 text-sm font-semibold text-cyan-200">{item.rule}</span>
-      <span className="mt-1 line-clamp-2 text-sm text-white">{item.title}</span>
+      <span className="mt-2 text-sm font-semibold text-indigo-700">{item.rule}</span>
+      <span className="mt-1 line-clamp-2 text-sm text-slate-800">{item.title}</span>
     </Link>
   )
 }
@@ -34,76 +34,43 @@ export default function GeneralRuleArticle({ rule }: { rule: GeneralRulePage }) 
   const { previous, next } = generalRuleNeighbors(rule.slug)
 
   return (
-    <div
-      className="min-h-screen"
-      style={{
-        background: 'linear-gradient(to bottom right, #0f172a, #134e4a, #0f172a)',
-      }}
-    >
-      <div className="pointer-events-none fixed inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 h-80 w-80 rounded-full bg-emerald-500 opacity-20 mix-blend-multiply blur-xl" />
-        <div className="absolute -bottom-40 -left-40 h-80 w-80 rounded-full bg-cyan-500 opacity-20 mix-blend-multiply blur-xl" />
-      </div>
-
-      <div className="relative z-10 mx-auto max-w-4xl px-4 py-8 sm:py-12">
-        <Link
-          href="/acts/general-and-subsidiary-rules"
-          className="inline-flex items-center text-sm font-medium text-emerald-200 transition hover:text-white"
-        >
-          <svg className="mr-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-          </svg>
-          Back to General & Subsidiary Rules
-        </Link>
-
-        <article className="mt-6 overflow-hidden rounded-3xl border border-white/10 bg-white/5 shadow-2xl shadow-black/30 backdrop-blur-md">
-          <header className="relative border-b border-white/10 px-5 py-7 sm:px-8">
-            <div
-              className="absolute top-6 right-6 flex h-10 w-10 items-center justify-center rounded-full text-sm font-bold text-white shadow-lg"
-              style={{ background: 'linear-gradient(to right, #10b981, #06b6d4)' }}
-            >
-              {rule.number}
-            </div>
-            <p className="pr-14 text-xs font-semibold tracking-[0.18em] text-emerald-300 uppercase">
-              Chapter
-            </p>
-            <p className="mt-2 text-sm leading-relaxed text-gray-300">{rule.chapter}</p>
-            <p className="mt-6 text-xs font-semibold tracking-[0.18em] text-emerald-300 uppercase">
-              Title
-            </p>
-            <h1 className="mt-2 pr-14 text-2xl leading-tight font-bold text-white sm:text-4xl">
+    <div className="min-h-screen bg-slate-50 px-4 py-10 text-slate-800 sm:px-6">
+      <div className="mx-auto max-w-4xl">
+        <header className="rounded-2xl bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-7 shadow-md sm:px-8">
+          <div className="flex items-start justify-between gap-3">
+            <h1 className="text-2xl font-bold leading-snug text-white sm:text-3xl">
               {rule.title}
             </h1>
-            <p className="mt-6 text-xs font-semibold tracking-[0.18em] text-emerald-300 uppercase">
-              Rule
-            </p>
-            <p className="mt-2 text-lg font-semibold tracking-wide text-cyan-300">{rule.rule}</p>
-          </header>
-
-          <div className="px-5 py-7 sm:px-8">
-            <p className="text-xs font-semibold tracking-[0.18em] text-emerald-300 uppercase">
-              Description
-            </p>
-            <DescriptionBlock description={rule.description} />
+            <span className="inline-flex h-8 min-w-8 shrink-0 items-center justify-center rounded-full bg-white/15 px-2 text-sm font-bold text-white">
+              {rule.number}
+            </span>
           </div>
-        </article>
+        </header>
 
-        <div className="mt-6 flex flex-col gap-3">
+        <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <h2 className="text-[15px] font-semibold leading-7 text-sky-800">
+            {rule.chapter}
+          </h2>
+
+          <h3 className="mt-4 text-[15px] font-semibold leading-7 text-slate-900">
+            {rule.rule} - {rule.title}
+          </h3>
+
+          <DescriptionBlock description={rule.description} variant="chapters" />
+        </section>
+
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+          {previous ? <RuleLink item={previous} direction="previous" /> : null}
           {next ? <RuleLink item={next} direction="next" /> : null}
-          {previous ? (
-            <Link
-              href={`/acts/general-and-subsidiary-rules/${previous.slug}`}
-              className="inline-flex w-full items-center justify-between gap-3 rounded-full bg-linear-to-r from-emerald-400 to-cyan-400 px-5 py-3 text-sm font-bold text-slate-950 shadow-md transition hover:brightness-105"
-            >
-              <span className="inline-flex items-center gap-2">
-                <span aria-hidden="true">←</span>
-                Previous rule
-              </span>
-              <span className="min-w-0 truncate text-right font-semibold">
-                {previous.rule}
-              </span>
-            </Link>
-          ) : null}
+        </div>
+
+        <div className="mt-8 flex justify-center">
+          <Link
+            href="/acts/general-and-subsidiary-rules"
+            className="inline-flex items-center justify-center rounded-full bg-linear-to-r from-sky-600 via-indigo-600 to-violet-600 px-6 py-3 text-center text-sm font-semibold text-white shadow-md transition hover:brightness-110"
+          >
+            Back to General & Subsidiary Rules
+          </Link>
         </div>
       </div>
     </div>

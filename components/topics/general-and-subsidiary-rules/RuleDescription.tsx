@@ -135,8 +135,8 @@ function splitSentences(text: string) {
   return merged.length > 1 ? merged : [cleaned]
 }
 
-function parseDescription(description: string): DescriptionPart[] {
-  const normalized = liftBareMarkers(description).trim()
+function parseDescription(description: string, skipLift = false): DescriptionPart[] {
+  const normalized = (skipLift ? description : liftBareMarkers(description)).trim()
   if (!normalized) return []
 
   const parts = normalized
@@ -185,6 +185,54 @@ function parseDescription(description: string): DescriptionPart[] {
   }
 
   return result
+}
+
+type DescriptionVariant = 'dark' | 'chapters'
+
+const chapterColors = [
+  'bg-rose-600',
+  'bg-sky-600',
+  'bg-emerald-600',
+  'bg-amber-600',
+  'bg-violet-600',
+  'bg-cyan-700',
+  'bg-orange-600',
+  'bg-teal-700',
+  'bg-fuchsia-700',
+]
+
+const chapterBorders = [
+  'border-rose-500',
+  'border-sky-500',
+  'border-emerald-500',
+  'border-amber-500',
+  'border-violet-500',
+  'border-cyan-600',
+  'border-orange-500',
+  'border-teal-600',
+  'border-fuchsia-600',
+]
+
+function chapterColor(index: number) {
+  return chapterColors[index % chapterColors.length]
+}
+
+function chapterBorder(index: number) {
+  return chapterBorders[index % chapterBorders.length]
+}
+
+function prepareChaptersDescription(description: string) {
+  return description
+    .replace(/\r\n/g, '\n')
+    .replace(
+      /\s+(?=\((?:\d+(?:\.\d+)?|[a-z]|i{1,3}|iv|vi{0,3}|ix|xi{0,3}|xiv|xv)\))/gi,
+      '\n',
+    )
+    .replace(/(?<=[–—:;])\s+(?=[a-z]\.\s)/gi, '\n')
+    .replace(
+      /(?<=[–—:;])\s+(?=(?:i|ii|iii|iv|v|vi|vii|viii|ix|x|xi|xii|xiii|xiv|xv)\.\s)/gi,
+      '\n',
+    )
 }
 
 function stepTone(kind: DescriptionKind | 'plain') {
@@ -268,12 +316,66 @@ function markerStyles(kind: DescriptionKind) {
   }
 }
 
-export default function DescriptionBlock({ description }: { description: string }) {
-  const parts = parseDescription(description)
+export default function DescriptionBlock({
+  description,
+  variant = 'dark',
+}: {
+  description: string
+  variant?: DescriptionVariant
+}) {
+  const isChapters = variant === 'chapters'
+  const parts = parseDescription(
+    isChapters ? prepareChaptersDescription(description) : description,
+    isChapters,
+  )
 
   if (parts.length === 0) {
     return (
-      <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-gray-300">{description}</p>
+      <p
+        className={
+          isChapters
+            ? 'mt-3 whitespace-pre-line text-[15px] leading-7'
+            : 'mt-2 whitespace-pre-line text-sm leading-relaxed text-gray-300'
+        }
+      >
+        {description}
+      </p>
+    )
+  }
+
+  if (isChapters) {
+    return (
+      <div className="mt-3 space-y-3">
+        {parts.map((part, index) => {
+          if (part.kind === 'plain') {
+            return (
+              <p key={`plain-${index}`} className="text-[15px] leading-7">
+                {part.text}
+              </p>
+            )
+          }
+
+          const isNestedList = part.kind === 'letter' || part.kind === 'roman' || part.depth > 0
+          const color = chapterColor(index)
+          const border = chapterBorder(index)
+
+          return (
+            <div
+              key={`${part.kind}-${part.marker}-${index}`}
+              className={isNestedList ? `border-l-4 pl-4 ${border}` : undefined}
+            >
+              <div className="flex items-start gap-2">
+                <span
+                  className={`mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-full px-2 text-xs font-bold whitespace-nowrap text-white ${color}`}
+                >
+                  {part.marker}
+                </span>
+                <p className="min-w-0 flex-1 text-[15px] leading-7">{part.text}</p>
+              </div>
+            </div>
+          )
+        })}
+      </div>
     )
   }
 
